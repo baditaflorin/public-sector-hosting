@@ -1,6 +1,6 @@
 # Public-sector web hosting: tier 2 (indicative)
 
-**Coverage first:** as of 2026-12-04, 140,787 tier-2 domains were found in 239 country groups, and 132,118 (93.8%) have a hosting network measured. The rest could not be measured (the lookup got no answer); coverage differs a little by country, see `share_measured_pct`. 135 country groups have 30 or more measured domains, so only those are published.
+**Coverage first:** as of 2026-12-04, 140,791 tier-2 domains were found in 230 country groups, and 136,149 (96.7%) have a hosting network measured. The rest could not be measured (the lookup got no answer); coverage differs a little by country, see `share_measured_pct`. 138 country groups have 30 or more measured domains, so only those are published.
 
 ## What tier 2 is
 
@@ -14,16 +14,16 @@ On 2026-12-04, 200 measured tier-2 domains drawn at random were looked up again 
 
 ## Files
 
-- `data/tier2-countries.csv`: one row per country (all 239), with `status` = `published`, `too_few_to_say` or `not_a_country`.
+- `data/tier2-countries.csv`: one row per country (all 230), with `status` = `published`, `too_few_to_say` or `not_a_country`.
 - `data/tier2-networks.csv`: for published countries, the ten biggest hosting networks and their share of that country's measured tier-2 domains.
 - `data/tier2.json`: the same, in one file, with the metadata.
 
-The columns mean the same as in `countries.csv` of the suffix tier, except `tier2_domains_found` (domains in tier 2 for that country). Country names are normalised: different spellings of one country (for example "Russia" and "Russian Federation") are merged. Labels that are not a single country (regions, multi-country groups, unrecognised names) are folded into one row, `(other: regional or multi-country labels, unrecognised names)`, which carries counts only (`not_a_country`) and no shares. The country is DomainScope's own assignment.
+The columns mean the same as in `countries.csv` of the suffix tier, except `tier2_domains_found` (domains in tier 2 for that country). Different spellings of one country (for example "Russia" and "Russian Federation", or "Moldova" and "Republic of Moldova") are united under one ISO 3166-1 code (`country_code`) and one name, the same name the suffix tier uses, so the two tiers join on `country_code` (it is empty only for territories without an ISO code). Labels that are not a single country (regions, multi-country groups, unrecognised names) are folded into one row, `(other: regional or multi-country labels, unrecognised names)`, which carries counts only (`not_a_country`) and no shares. The country is DomainScope's own assignment.
 
 ## Read the numbers with care
 
 - **Indicative, not checked.** Produced by DomainScope's own fleet of automated services. Indicative: not independently checked and can be wrong.
-- **Coverage is high but not complete.** About 93.8% of tier-2 domains have a measured network; the rest did not answer, and sites that do not answer may differ from those that do. See `share_measured_pct` per country.
+- **Coverage is high but not complete.** About 96.7% of tier-2 domains have a measured network; the rest did not answer, and sites that do not answer may differ from those that do. See `share_measured_pct` per country.
 - **A CDN hides the real host**, and **the CDN share is a lower bound** (a CDN check that gave no answer counts as not behind a CDN). Read `big3_us_networks_pct` together with `behind_cdn_pct`.
 - **Country is DomainScope's own assignment** and can differ from where a body is based; a few countries are under- or over-counted because of it.
 - **One point in time.** Everything is a snapshot on 2026-12-04. Hosting changes.
@@ -33,140 +33,143 @@ The columns mean the same as in `countries.csv` of the suffix tier, except `tier
 | Country | Measured of found | On Cloudflare / Amazon / Microsoft | Behind a CDN |
 |---|---|---|---|
 | Albania | 41 of 41 | 41.5% | 43.9% |
-| Algeria | 149 of 157 | 8.7% | 10.1% |
+| Algeria | 155 of 157 | 8.4% | 9.7% |
 | Andorra | 45 of 46 | 24.4% | 17.8% |
 | Angola | 44 of 45 | 22.7% | 15.9% |
-| Argentina | 442 of 476 | 26.7% | 21.0% |
-| Armenia | 129 of 135 | 34.1% | 27.9% |
-| Aruba | 32 of 35 | 46.9% | 21.9% |
-| Australia | 853 of 914 | 58.3% | 46.4% |
-| Austria | 1,291 of 1,370 | 31.4% | 4.1% |
-| Azerbaijan | 107 of 112 | 47.7% | 39.3% |
-| Bangladesh | 184 of 197 | 31.5% | 29.3% |
-| Belarus | 1,013 of 1,028 | 1.0% | 0.6% |
-| Belgium | 1,321 of 1,399 | 20.1% | 12.3% |
-| Benin | 74 of 75 | 17.6% | 17.6% |
-| Bermuda | 32 of 35 | 28.1% | 28.1% |
+| Argentina | 465 of 476 | 25.8% | 20.0% |
+| Armenia | 130 of 135 | 33.8% | 27.7% |
+| Aruba | 34 of 35 | 47.1% | 20.6% |
+| Australia | 886 of 914 | 57.2% | 45.3% |
+| Austria | 1,341 of 1,371 | 30.9% | 4.0% |
+| Azerbaijan | 109 of 112 | 46.8% | 38.5% |
+| Bangladesh | 191 of 197 | 30.4% | 28.3% |
+| Belarus | 1,025 of 1,029 | 1.0% | 0.6% |
+| Belgium | 1,354 of 1,399 | 19.6% | 12.0% |
+| Benin | 75 of 75 | 17.3% | 17.3% |
+| Bermuda | 34 of 35 | 26.5% | 26.5% |
 | Bolivia | 48 of 49 | 31.2% | 25.0% |
-| Bosnia and Herzegovina | 405 of 428 | 15.8% | 15.1% |
-| Brazil | 1,601 of 1,698 | 32.0% | 32.4% |
-| Bulgaria | 623 of 660 | 19.6% | 15.7% |
+| Bosnia and Herzegovina | 416 of 428 | 15.6% | 14.9% |
+| Brazil | 1,662 of 1,698 | 31.2% | 31.2% |
+| Bulgaria | 639 of 660 | 19.1% | 15.3% |
 | Burkina Faso | 55 of 56 | 7.3% | 3.6% |
-| Cameroon | 100 of 104 | 9.0% | 7.0% |
-| Canada | 3,636 of 3,823 | 44.5% | 29.0% |
-| Cayman Islands | 30 of 33 | 30.0% | 13.3% |
-| Chile | 861 of 892 | 25.7% | 15.4% |
-| China | 654 of 792 | 3.8% | 2.0% |
-| Colombia | 418 of 445 | 25.8% | 21.5% |
-| Costa Rica | 47 of 52 | 25.5% | 21.3% |
-| Croatia | 977 of 1,025 | 9.8% | 6.9% |
-| Cyprus | 48 of 51 | 64.6% | 64.6% |
-| Czech Republic | 3,176 of 3,393 | 6.1% | 2.5% |
+| Cabo Verde | 30 of 31 | 16.7% | 6.7% |
+| Cameroon | 101 of 104 | 8.9% | 6.9% |
+| Canada | 3,726 of 3,823 | 44.0% | 28.3% |
+| Cayman Islands | 32 of 33 | 31.2% | 12.5% |
+| Chile | 881 of 892 | 25.2% | 15.1% |
+| China | 676 of 792 | 3.7% | 1.9% |
+| Colombia | 430 of 445 | 25.8% | 20.9% |
+| Costa Rica | 49 of 52 | 24.5% | 20.4% |
+| Croatia | 1,007 of 1,025 | 9.6% | 6.8% |
+| Cyprus | 51 of 51 | 62.7% | 62.7% |
+| Czechia | 3,279 of 3,393 | 6.0% | 2.4% |
 | Côte d'Ivoire | 139 of 143 | 14.4% | 17.3% |
-| Democratic Republic of the Congo | 88 of 93 | 17.0% | 15.9% |
-| Denmark | 710 of 739 | 22.3% | 10.3% |
+| Democratic Republic of the Congo | 91 of 93 | 17.6% | 15.4% |
+| Denmark | 725 of 739 | 22.2% | 10.1% |
 | Dominican Republic | 49 of 51 | 53.1% | 40.8% |
-| Ecuador | 59 of 63 | 32.2% | 28.8% |
-| Egypt | 97 of 106 | 25.8% | 20.6% |
-| Estonia | 340 of 354 | 43.2% | 35.3% |
+| Ecuador | 61 of 63 | 32.8% | 29.5% |
+| Egypt | 100 of 106 | 25.0% | 20.0% |
+| Estonia | 349 of 354 | 42.4% | 34.7% |
 | Ethiopia | 35 of 37 | 17.1% | 14.3% |
-| European Union | 93 of 99 | 31.2% | 16.1% |
-| Faroe Islands | 66 of 70 | 51.5% | 4.5% |
-| Finland | 690 of 733 | 23.5% | 28.3% |
-| France | 14,421 of 15,166 | 6.8% | 4.9% |
+| European Union | 96 of 99 | 31.2% | 15.6% |
+| Faroe Islands | 69 of 70 | 50.7% | 4.3% |
+| Finland | 714 of 733 | 23.2% | 27.5% |
+| France | 14,759 of 15,184 | 6.7% | 4.8% |
 | French Polynesia | 31 of 32 | 25.8% | 19.4% |
-| Georgia | 86 of 92 | 16.3% | 11.6% |
-| Germany | 10,793 of 11,405 | 3.9% | 3.5% |
-| Ghana | 71 of 77 | 26.8% | 23.9% |
-| Greece | 734 of 777 | 26.4% | 15.3% |
+| Georgia | 100 of 104 | 16.0% | 11.0% |
+| Germany | 11,160 of 11,405 | 3.9% | 3.4% |
+| Ghana | 73 of 77 | 26.0% | 23.3% |
+| Greece | 765 of 777 | 25.6% | 14.6% |
 | Greenland | 32 of 32 | 34.4% | 25.0% |
-| Guatemala | 45 of 48 | 31.1% | 26.7% |
-| Honduras | 36 of 42 | 27.8% | 27.8% |
-| Hong Kong | 106 of 114 | 40.6% | 31.1% |
-| Hungary | 1,564 of 1,646 | 4.7% | 2.9% |
-| Iceland | 194 of 201 | 70.1% | 40.7% |
-| India | 4,163 of 4,431 | 21.7% | 14.7% |
-| Indonesia | 1,365 of 1,865 | 40.5% | 30.8% |
-| Iran | 454 of 483 | 0.7% | 0.9% |
+| Guatemala | 48 of 48 | 33.3% | 25.0% |
+| Honduras | 38 of 42 | 26.3% | 26.3% |
+| Hong Kong | 108 of 114 | 39.8% | 30.6% |
+| Hungary | 1,627 of 1,646 | 4.6% | 2.9% |
+| Iceland | 195 of 201 | 69.7% | 40.5% |
+| India | 4,323 of 4,431 | 21.1% | 14.2% |
+| Indonesia | 1,417 of 1,865 | 39.0% | 29.7% |
+| Iran | 474 of 483 | 0.6% | 0.8% |
 | Iraq | 58 of 62 | 56.9% | 39.7% |
-| Ireland | 413 of 442 | 52.1% | 27.8% |
-| Israel | 188 of 199 | 48.4% | 46.8% |
-| Italy | 2,268 of 2,398 | 14.2% | 7.4% |
-| Jamaica | 34 of 40 | 32.4% | 26.5% |
-| Japan | 4,953 of 5,292 | 10.0% | 6.7% |
-| Jordan | 40 of 41 | 45.0% | 30.0% |
-| Kazakhstan | 421 of 451 | 8.3% | 7.1% |
-| Kenya | 118 of 127 | 14.4% | 14.4% |
+| Ireland | 426 of 442 | 51.6% | 27.0% |
+| Israel | 192 of 199 | 47.4% | 45.8% |
+| Italy | 2,363 of 2,398 | 14.0% | 7.1% |
+| Jamaica | 36 of 40 | 30.6% | 25.0% |
+| Japan | 5,200 of 5,292 | 9.8% | 6.4% |
+| Jordan | 41 of 41 | 43.9% | 29.3% |
+| Kazakhstan | 439 of 451 | 8.0% | 6.8% |
+| Kenya | 121 of 127 | 14.0% | 14.0% |
 | Kosovo | 41 of 44 | 41.5% | 41.5% |
-| Kuwait | 30 of 34 | 30.0% | 26.7% |
+| Kuwait | 31 of 34 | 29.0% | 25.8% |
 | Kyrgyzstan | 70 of 70 | 12.9% | 12.9% |
-| Latvia | 216 of 230 | 22.7% | 14.8% |
-| Liechtenstein | 35 of 37 | 22.9% | 0.0% |
-| Lithuania | 342 of 359 | 12.9% | 11.7% |
-| Luxembourg | 207 of 214 | 12.1% | 15.0% |
-| Madagascar | 32 of 38 | 15.6% | 12.5% |
-| Malaysia | 308 of 321 | 34.4% | 30.2% |
-| Mali | 32 of 33 | 15.6% | 12.5% |
-| Malta | 45 of 49 | 57.8% | 55.6% |
-| Mauritania | 30 of 34 | 30.0% | 30.0% |
-| Mauritius | 43 of 44 | 37.2% | 25.6% |
-| Mexico | 706 of 757 | 26.9% | 23.9% |
-| Moldova | 392 of 410 | 8.4% | 6.9% |
+| Latvia | 226 of 230 | 21.7% | 14.2% |
+| Liechtenstein | 37 of 37 | 21.6% | 0.0% |
+| Lithuania | 350 of 359 | 12.6% | 11.4% |
+| Luxembourg | 212 of 214 | 12.3% | 15.1% |
+| Madagascar | 38 of 38 | 13.2% | 10.5% |
+| Malawi | 30 of 32 | 6.7% | 6.7% |
+| Malaysia | 311 of 321 | 34.1% | 29.9% |
+| Mali | 33 of 33 | 15.2% | 12.1% |
+| Malta | 47 of 49 | 57.4% | 53.2% |
+| Mauritania | 31 of 34 | 29.0% | 29.0% |
+| Mauritius | 44 of 44 | 36.4% | 25.0% |
+| Mexico | 734 of 757 | 26.0% | 23.0% |
+| Moldova | 408 of 414 | 8.6% | 6.9% |
 | Monaco | 43 of 44 | 4.7% | 9.3% |
-| Mongolia | 60 of 61 | 28.3% | 26.7% |
-| Montenegro | 106 of 112 | 21.7% | 16.0% |
-| Morocco | 187 of 193 | 40.1% | 34.2% |
+| Mongolia | 61 of 61 | 27.9% | 26.2% |
+| Montenegro | 110 of 112 | 20.9% | 15.5% |
+| Morocco | 191 of 193 | 39.8% | 34.0% |
 | Myanmar | 30 of 34 | 46.7% | 50.0% |
 | Namibia | 30 of 30 | 0.0% | 3.3% |
-| Nepal | 51 of 59 | 21.6% | 25.5% |
-| Netherlands | 1,698 of 1,758 | 22.0% | 8.1% |
-| New Zealand | 214 of 227 | 57.9% | 38.3% |
-| Nigeria | 291 of 314 | 26.5% | 23.0% |
-| North Macedonia | 73 of 78 | 23.3% | 19.2% |
-| Norway | 630 of 650 | 28.6% | 30.6% |
-| Oman | 36 of 44 | 27.8% | 25.0% |
-| Pakistan | 287 of 302 | 28.6% | 24.7% |
-| Palestine | 56 of 60 | 30.4% | 25.0% |
-| Panama | 35 of 39 | 34.3% | 25.7% |
-| Peru | 165 of 178 | 18.8% | 15.8% |
-| Philippines | 355 of 394 | 36.1% | 31.0% |
-| Poland | 2,998 of 3,144 | 3.7% | 3.5% |
-| Portugal | 1,042 of 1,094 | 10.7% | 7.3% |
-| Qatar | 45 of 46 | 53.3% | 28.9% |
-| Romania | 3,283 of 3,361 | 7.8% | 6.6% |
-| Russia | 6,394 of 6,758 | 1.3% | 1.0% |
-| Rwanda | 33 of 37 | 21.2% | 15.2% |
-| San Marino | 30 of 33 | 10.0% | 3.3% |
-| Saudi Arabia | 145 of 157 | 25.5% | 20.0% |
-| Senegal | 94 of 101 | 17.0% | 14.9% |
-| Serbia | 548 of 585 | 6.8% | 5.8% |
-| Seychelles | 32 of 34 | 25.0% | 21.9% |
-| Singapore | 118 of 127 | 61.0% | 57.6% |
-| Slovakia | 1,411 of 1,475 | 3.8% | 2.7% |
-| Slovenia | 468 of 490 | 5.1% | 4.1% |
-| South Africa | 256 of 274 | 21.1% | 14.1% |
-| South Korea | 1,105 of 1,178 | 9.1% | 7.5% |
-| Spain | 6,387 of 6,939 | 8.0% | 5.4% |
-| Sri Lanka | 107 of 118 | 25.2% | 24.3% |
-| Sweden | 985 of 1,038 | 9.3% | 11.9% |
-| Switzerland | 3,347 of 3,473 | 5.9% | 6.2% |
-| Taiwan | 211 of 220 | 35.5% | 28.4% |
-| Tajikistan | 58 of 65 | 3.4% | 3.4% |
-| Thailand | 376 of 416 | 32.7% | 26.1% |
+| Nepal | 55 of 59 | 20.0% | 23.6% |
+| Netherlands | 1,732 of 1,758 | 21.8% | 8.0% |
+| New Zealand | 220 of 227 | 57.3% | 37.3% |
+| Nigeria | 305 of 314 | 25.2% | 22.0% |
+| North Macedonia | 78 of 78 | 21.8% | 17.9% |
+| Norway | 638 of 650 | 28.7% | 30.3% |
+| Oman | 40 of 44 | 25.0% | 22.5% |
+| Pakistan | 293 of 302 | 28.0% | 24.2% |
+| Palestine | 57 of 60 | 29.8% | 24.6% |
+| Panama | 38 of 39 | 31.6% | 23.7% |
+| Peru | 176 of 178 | 17.6% | 14.8% |
+| Philippines | 366 of 394 | 35.0% | 30.1% |
+| Poland | 3,095 of 3,145 | 3.6% | 3.4% |
+| Portugal | 1,070 of 1,094 | 10.5% | 7.2% |
+| Qatar | 46 of 46 | 54.3% | 28.3% |
+| Romania | 3,333 of 3,361 | 7.7% | 6.5% |
+| Russia | 6,676 of 6,758 | 1.3% | 1.0% |
+| Rwanda | 34 of 37 | 20.6% | 14.7% |
+| San Marino | 32 of 33 | 9.4% | 3.1% |
+| Saudi Arabia | 150 of 157 | 24.7% | 19.3% |
+| Senegal | 98 of 101 | 16.3% | 14.3% |
+| Serbia | 568 of 585 | 6.5% | 5.6% |
+| Seychelles | 33 of 34 | 24.2% | 21.2% |
+| Singapore | 120 of 127 | 60.8% | 58.3% |
+| Slovakia | 1,462 of 1,475 | 3.7% | 2.6% |
+| Slovenia | 482 of 490 | 5.0% | 3.9% |
+| South Africa | 273 of 274 | 20.1% | 13.2% |
+| South Korea | 1,156 of 1,178 | 8.8% | 7.2% |
+| Spain | 6,566 of 6,939 | 7.9% | 5.3% |
+| Sri Lanka | 114 of 118 | 25.4% | 22.8% |
+| Sweden | 1,022 of 1,038 | 9.3% | 11.7% |
+| Switzerland | 3,423 of 3,473 | 5.9% | 6.2% |
+| Taiwan | 216 of 220 | 34.7% | 27.8% |
+| Tajikistan | 62 of 65 | 3.2% | 3.2% |
+| Thailand | 392 of 416 | 31.4% | 25.0% |
+| The Bahamas | 30 of 30 | 26.7% | 30.0% |
 | The Gambia | 31 of 31 | 41.9% | 12.9% |
-| Togo | 36 of 39 | 19.4% | 22.2% |
-| Tunisia | 64 of 68 | 9.4% | 9.4% |
-| Turkey | 1,067 of 1,147 | 18.7% | 16.1% |
-| Ukraine | 544 of 594 | 21.9% | 21.1% |
-| United Arab Emirates | 219 of 231 | 47.9% | 34.7% |
-| United Kingdom | 3,242 of 3,446 | 41.7% | 25.6% |
-| United States | 24,550 of 26,469 | 44.9% | 31.4% |
-| Uruguay | 153 of 167 | 9.8% | 6.5% |
-| Uzbekistan | 259 of 277 | 7.7% | 7.3% |
+| Togo | 38 of 39 | 18.4% | 21.1% |
+| Tunisia | 65 of 68 | 9.2% | 9.2% |
+| Turkey | 1,110 of 1,147 | 18.1% | 15.5% |
+| Ukraine | 576 of 594 | 20.7% | 20.0% |
+| United Arab Emirates | 226 of 231 | 47.3% | 33.6% |
+| United Kingdom | 3,357 of 3,467 | 41.1% | 24.9% |
+| United States | 25,123 of 26,469 | 44.4% | 30.9% |
+| Uruguay | 161 of 167 | 9.3% | 6.2% |
+| Uzbekistan | 273 of 277 | 7.3% | 7.0% |
 | Venezuela | 55 of 59 | 36.4% | 36.4% |
-| Vietnam | 656 of 712 | 14.3% | 12.3% |
+| Vietnam | 700 of 712 | 13.4% | 11.6% |
 | Yemen | 60 of 61 | 35.0% | 28.3% |
-| Zimbabwe | 81 of 85 | 28.4% | 21.0% |
+| Zimbabwe | 83 of 85 | 28.9% | 20.5% |
 
 ## Licence and attribution
 
