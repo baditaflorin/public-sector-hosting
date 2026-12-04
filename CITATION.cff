@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Public-sector web hosting"
+version: v0
+date-released: 2026-12-04
+license: CC-BY-4.0
+url: "https://github.com/baditaflorin/public-sector-hosting"
+repository: "https://github.com/baditaflorin/public-sector-hosting"
+abstract: "How public-sector websites are hosted, by country: the biggest hosting networks, the share on Cloudflare, Amazon or Microsoft networks, and the share behind a content delivery network. Country-level aggregates only; no individual domain is listed. Two tiers, kept apart: official government suffixes, and an indicative second tier."
+authors:
+  - name: "DomainScope"
+    website: "https://domainscope.scrapetheworld.org"
+keywords:
+  - hosting
+  - public sector
+  - digital sovereignty
+  - open data

@@ -129,6 +129,10 @@ By domain suffix, so anyone can check it: `.gov`, `.gov.xx`, `.gob.xx`, `.gouv.x
 | Vietnam | 493 of 546 | 2.2% | 2.4% |
 | Zimbabwe | 49 of 51 | 4.1% | 4.1% |
 
+## Cross-check of the measured network
+
+On 2026-12-04, 200 measured domains drawn at random from this tier were looked up again from outside DomainScope: each name was resolved with a public resolver and its address mapped to a network in an independent public routing source. Of the 199 that could be re-checked, 192 (96.5%) matched the network in this dataset exactly, 5 more had moved to another network since the measurement (so 99.0% matched or had moved), and 2 (1.0%) differed. This checks the measured network only. A sample of 200 gives a rough figure, not a guarantee for every country.
+
 ## A second tier, kept apart
 
 `TIER2.md` covers public bodies that do not use an official government suffix, found a different way and therefore less certain. Its files carry the prefix `tier2-`, it has its own counts and its own coverage, and it is never added to, merged with or ranked against the suffix tier above.

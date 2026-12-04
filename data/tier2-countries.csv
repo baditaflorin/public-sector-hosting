@@ -1,362 +1,240 @@
 country,status,tier2_domains_found,domains_measured,share_measured_pct,big3_us_networks_pct,behind_cdn_pct
-United States,published,26454,11638,44.0,46.7,25.0
-France,published,15165,10123,66.8,6.6,4.0
-Germany,published,11405,7347,64.4,3.3,2.3
-Spain,published,6939,4070,58.7,7.5,3.7
-Canada,published,3822,2252,58.9,46.3,25.2
-Russia,published,6699,1959,29.2,2.0,0.9
-Czech Republic,published,3392,1679,49.5,6.0,1.4
-Switzerland,published,3473,1582,45.6,4.2,3.0
-United Kingdom,published,3438,1449,42.1,43.3,20.6
-Japan,published,5292,1249,23.6,11.4,6.2
-Poland,published,3144,1249,39.7,3.1,2.4
-India,published,4431,1195,27.0,17.2,9.0
-Romania,published,3361,1186,35.3,6.7,2.9
-Italy,published,2398,983,41.0,17.0,7.4
-Netherlands,published,1754,910,51.9,22.4,6.5
-Austria,published,1369,831,60.7,33.6,2.4
-Belgium,published,1399,812,58.0,22.3,11.2
-Hungary,published,1646,782,47.5,4.3,1.9
-Sweden,published,1038,647,62.3,7.9,8.5
-Slovakia,published,1473,634,43.0,3.2,1.7
-Croatia,published,1025,532,51.9,11.7,6.2
-Portugal,published,1094,438,40.0,12.1,6.6
-Finland,published,733,428,58.4,24.3,22.9
-Denmark,published,739,371,50.2,24.8,9.7
-Turkey,published,1141,369,32.3,19.2,10.0
-Australia,published,914,368,40.3,58.7,39.4
-Greece,published,777,343,44.1,25.9,12.8
-Norway,published,650,334,51.4,27.8,27.5
-China,published,791,320,40.5,3.8,0.3
-Chile,published,892,302,33.9,28.5,9.9
-Ireland,published,442,272,61.5,57.7,22.8
-Bulgaria,published,660,266,40.3,25.9,16.5
-Slovenia,published,490,257,52.4,3.9,1.6
-Indonesia,published,1865,252,13.5,61.9,14.3
-Brazil,published,1698,236,13.9,28.4,17.8
-South Korea,published,1149,224,19.5,2.7,0.9
-Serbia,published,585,223,38.1,8.5,5.8
-Estonia,published,354,195,55.1,55.4,38.5
-Mexico,published,757,183,24.2,32.8,19.7
-Bosnia and Herzegovina,published,425,167,39.3,18.6,14.4
-Vietnam,published,712,159,22.3,13.8,5.7
-Luxembourg,published,214,150,70.1,8.0,9.3
-Iceland,published,201,149,74.1,72.5,36.9
-Ukraine,published,594,137,23.1,26.3,16.8
-South Africa,published,274,134,48.9,18.7,9.0
-Latvia,published,230,121,52.6,15.7,5.0
-Argentina,published,476,114,23.9,33.3,16.7
-Belarus,published,1028,112,10.9,2.7,0.9
-New Zealand,published,227,111,48.9,62.2,29.7
-Iran,published,482,106,22.0,0.0,0.0
-Kazakhstan,published,451,105,23.3,9.5,4.8
-Malaysia,published,321,105,32.7,35.2,21.9
-United Arab Emirates,published,231,99,42.9,50.5,33.3
-Thailand,published,416,95,22.8,41.1,21.1
-Uruguay,published,167,91,54.5,9.9,4.4
-Lithuania,published,359,90,25.1,22.2,15.6
-Uzbekistan,published,277,82,29.6,1.2,1.2
-Philippines,published,394,80,20.3,36.2,22.5
-Armenia,published,135,71,52.6,35.2,22.5
-Morocco,published,193,69,35.8,36.2,23.2
-Moldova,published,374,64,17.1,10.9,6.2
-Nigeria,published,314,64,20.4,21.9,15.6
-Colombia,published,445,61,13.7,41.0,19.7
-Taiwan,published,220,61,27.7,34.4,18.0
-Hong Kong,published,113,56,49.6,37.5,19.6
-Saudi Arabia,published,156,56,35.9,30.4,17.9
-Israel,published,198,55,27.8,60.0,36.4
-Georgia,published,92,54,58.7,13.0,5.6
-Singapore,published,127,51,40.2,56.9,51.0
-Pakistan,published,302,50,16.6,38.0,20.0
-Montenegro,published,112,46,41.1,19.6,8.7
-European Union,published,97,44,45.4,38.6,11.4
-Faroe Islands,published,70,40,57.1,42.5,2.5
-Azerbaijan,published,112,38,33.9,47.4,26.3
-Tunisia,published,68,36,52.9,11.1,8.3
-Kenya,published,127,35,27.6,11.4,8.6
-Russian Federation,published,59,35,59.3,2.9,2.9
-Algeria,published,157,34,21.7,8.8,5.9
-Egypt,published,105,34,32.4,17.6,11.8
-Ghana,published,77,33,42.9,21.2,12.1
-Peru,published,178,30,16.9,30.0,16.7
-Bangladesh,too_few_to_say,197,24,12.2,,
-Côte d'Ivoire,too_few_to_say,137,25,18.2,,
-Sri Lanka,too_few_to_say,118,27,22.9,,
-Senegal,too_few_to_say,101,27,26.7,,
-Cameroon,too_few_to_say,93,28,30.1,,
-Democratic Republic of the Congo,too_few_to_say,93,23,24.7,,
-Zimbabwe,too_few_to_say,85,21,24.7,,
-Benin,too_few_to_say,74,28,37.8,,
-Tajikistan,too_few_to_say,65,24,36.9,,
-Kyrgyzstan,too_few_to_say,64,20,31.2,,
-Ecuador,too_few_to_say,63,15,23.8,,
-Iraq,too_few_to_say,62,22,35.5,,
-Mongolia,too_few_to_say,61,24,39.3,,
-Yemen,too_few_to_say,60,15,25.0,,
-Nepal,too_few_to_say,59,17,28.8,,
-Venezuela,too_few_to_say,59,18,30.5,,
-Palestine,too_few_to_say,58,27,46.6,,
-Burkina Faso,too_few_to_say,56,18,32.1,,
-North Macedonia,too_few_to_say,54,23,42.6,,
-Costa Rica,too_few_to_say,52,15,28.8,,
-Cyprus,too_few_to_say,51,21,41.2,,
-Dominican Republic,too_few_to_say,51,9,17.6,,
-Bolivia,too_few_to_say,49,14,28.6,,
-Malta,too_few_to_say,49,19,38.8,,
-Guatemala,too_few_to_say,48,11,22.9,,
-Andorra,too_few_to_say,46,26,56.5,,
-Qatar,too_few_to_say,46,27,58.7,,
-Angola,too_few_to_say,44,9,20.5,,
-Kosovo,too_few_to_say,44,22,50.0,,
-Mauritius,too_few_to_say,44,18,40.9,,
-Oman,too_few_to_say,44,17,38.6,,
-Monaco,too_few_to_say,43,27,62.8,,
-Honduras,too_few_to_say,42,19,45.2,,
-Albania,too_few_to_say,41,14,34.1,,
-Jordan,too_few_to_say,41,21,51.2,,
-Jamaica,too_few_to_say,40,13,32.5,,
-Europe,too_few_to_say,39,22,56.4,,
-Panama,too_few_to_say,39,15,38.5,,
-Togo,too_few_to_say,39,11,28.2,,
-Madagascar,too_few_to_say,38,9,23.7,,
-Ethiopia,too_few_to_say,37,15,40.5,,
-Liechtenstein,too_few_to_say,37,26,70.3,,
-Rwanda,too_few_to_say,37,11,29.7,,
-Republic of Moldova,too_few_to_say,36,10,27.8,,
-Aruba,too_few_to_say,35,20,57.1,,
-Bermuda,too_few_to_say,35,18,51.4,,
-Kuwait,too_few_to_say,34,14,41.2,,
-Mauritania,too_few_to_say,34,9,26.5,,
-Myanmar,too_few_to_say,34,9,26.5,,
-Seychelles,too_few_to_say,34,24,70.6,,
-Cayman Islands,too_few_to_say,33,22,66.7,,
-Mali,too_few_to_say,33,15,45.5,,
-San Marino,too_few_to_say,33,23,69.7,,
-Greenland,too_few_to_say,32,23,71.9,,
-Malawi,too_few_to_say,32,10,31.2,,
-French Polynesia,too_few_to_say,31,14,45.2,,
-Namibia,too_few_to_say,30,21,70.0,,
-Libya,too_few_to_say,29,8,27.6,,
-New Caledonia,too_few_to_say,29,15,51.7,,
-(no country),too_few_to_say,27,4,14.8,,
-Cambodia,too_few_to_say,26,12,46.2,,
-Fiji,too_few_to_say,26,9,34.6,,
-Trinidad and Tobago,too_few_to_say,26,12,46.2,,
-Belize,too_few_to_say,25,10,40.0,,
-Cabo Verde,too_few_to_say,25,15,60.0,,
-Puerto Rico,too_few_to_say,25,8,32.0,,
-Bahrain,too_few_to_say,24,9,37.5,,
-Curaçao,too_few_to_say,24,11,45.8,,
-Gabon,too_few_to_say,24,9,37.5,,
-Jersey,too_few_to_say,24,15,62.5,,
-The Bahamas,too_few_to_say,24,13,54.2,,
-The Gambia,too_few_to_say,23,18,78.3,,
-Uganda,too_few_to_say,23,12,52.2,,
-Antigua and Barbuda,too_few_to_say,22,13,59.1,,
-Barbados,too_few_to_say,22,14,63.6,,
-Isle of Man,too_few_to_say,22,15,68.2,,
-Lebanon,too_few_to_say,22,10,45.5,,
-Niger,too_few_to_say,22,9,40.9,,
-Suriname,too_few_to_say,22,9,40.9,,
-Gibraltar,too_few_to_say,21,13,61.9,,
-Tanzania,too_few_to_say,21,8,38.1,,
-Burundi,too_few_to_say,20,9,45.0,,
-Grenada,too_few_to_say,20,8,40.0,,
-Guinea,too_few_to_say,20,8,40.0,,
-Paraguay,too_few_to_say,20,7,35.0,,
-Syria,too_few_to_say,20,3,15.0,,
-Guernsey,too_few_to_say,19,13,68.4,,
-Saint Kitts and Nevis,too_few_to_say,18,11,61.1,,
-Djibouti,too_few_to_say,17,10,58.8,,
-Guinea-Bissau,too_few_to_say,17,9,52.9,,
-Maldives,too_few_to_say,17,6,35.3,,
-Republic of North Macedonia,too_few_to_say,17,2,11.8,,
-Somalia,too_few_to_say,17,5,29.4,,
-Chad,too_few_to_say,16,9,56.2,,
-El Salvador,too_few_to_say,16,8,50.0,,
-Haiti,too_few_to_say,16,6,37.5,,
-Liberia,too_few_to_say,16,4,25.0,,
-Bhutan,too_few_to_say,15,5,33.3,,
-"Korea, Republic of",too_few_to_say,15,9,60.0,,
-Sudan,too_few_to_say,15,5,33.3,,
-Cuba,too_few_to_say,14,10,71.4,,
-Republic of the Congo,too_few_to_say,14,8,57.1,,
-United States of America,too_few_to_say,14,10,71.4,,
-Guyana,too_few_to_say,13,6,46.2,,
-Nicaragua,too_few_to_say,13,4,30.8,,
-Papua New Guinea,too_few_to_say,13,3,23.1,,
-Saint Lucia,too_few_to_say,13,6,46.2,,
-Sierra Leone,too_few_to_say,13,4,30.8,,
-Afghanistan,too_few_to_say,12,6,50.0,,
-Palau,too_few_to_say,12,8,66.7,,
-Zambia,too_few_to_say,12,5,41.7,,
-Botswana,too_few_to_say,11,5,45.5,,
-Cameroun,too_few_to_say,11,1,9.1,,
-Dominica,too_few_to_say,11,3,27.3,,
-Republic of Korea,too_few_to_say,11,0,0.0,,
-Timor-Leste,too_few_to_say,11,7,63.6,,
-British Virgin Islands,too_few_to_say,10,5,50.0,,
-Martinique,too_few_to_say,10,2,20.0,,
-Turks and Caicos Islands,too_few_to_say,10,8,80.0,,
-Vatican City,too_few_to_say,10,7,70.0,,
-Åland Islands,too_few_to_say,10,3,30.0,,
-Comoros,too_few_to_say,9,4,44.4,,
-Equatorial Guinea,too_few_to_say,9,5,55.6,,
-Laos,too_few_to_say,9,5,55.6,,
-Anguilla,too_few_to_say,8,5,62.5,,
-Central African Republic,too_few_to_say,8,2,25.0,,
-Gambia,too_few_to_say,8,5,62.5,,
-Marshall Islands,too_few_to_say,8,7,87.5,,
-Samoa,too_few_to_say,8,3,37.5,,
-Scotland,too_few_to_say,8,5,62.5,,
-Sint Maarten,too_few_to_say,8,3,37.5,,
-South Sudan,too_few_to_say,8,5,62.5,,
-São Tomé and Príncipe,too_few_to_say,8,6,75.0,,
-Federated States of Micronesia,too_few_to_say,7,4,57.1,,
-Saint Vincent and the Grenadines,too_few_to_say,7,1,14.3,,
-Somaliland,too_few_to_say,7,4,57.1,,
-Africa,too_few_to_say,6,2,33.3,,
-Bahamas,too_few_to_say,6,1,16.7,,
-Cape Verde,too_few_to_say,6,2,33.3,,
-Congo,too_few_to_say,6,1,16.7,,
-Kyrgyz Republic,too_few_to_say,6,3,50.0,,
-Republic of Congo,too_few_to_say,6,1,16.7,,
-Vanuatu,too_few_to_say,6,3,50.0,,
-American Samoa,too_few_to_say,5,2,40.0,,
+United States,published,26469,24550,92.8,44.9,31.4
+France,published,15166,14421,95.1,6.8,4.9
+Germany,published,11405,10793,94.6,3.9,3.5
+Russia,published,6758,6394,94.6,1.3,1.0
+Spain,published,6939,6387,92.0,8.0,5.4
+Japan,published,5292,4953,93.6,10.0,6.7
+India,published,4431,4163,94.0,21.7,14.7
+Canada,published,3823,3636,95.1,44.5,29.0
+Switzerland,published,3473,3347,96.4,5.9,6.2
+Romania,published,3361,3283,97.7,7.8,6.6
+United Kingdom,published,3446,3242,94.1,41.7,25.6
+Czech Republic,published,3393,3176,93.6,6.1,2.5
+Poland,published,3144,2998,95.4,3.7,3.5
+Italy,published,2398,2268,94.6,14.2,7.4
+Netherlands,published,1758,1698,96.6,22.0,8.1
+Brazil,published,1698,1601,94.3,32.0,32.4
+Hungary,published,1646,1564,95.0,4.7,2.9
+Slovakia,published,1475,1411,95.7,3.8,2.7
+Indonesia,published,1865,1365,73.2,40.5,30.8
+Belgium,published,1399,1321,94.4,20.1,12.3
+Austria,published,1370,1291,94.2,31.4,4.1
+South Korea,published,1178,1105,93.8,9.1,7.5
+Turkey,published,1147,1067,93.0,18.7,16.1
+Portugal,published,1094,1042,95.2,10.7,7.3
+Belarus,published,1028,1013,98.5,1.0,0.6
+Sweden,published,1038,985,94.9,9.3,11.9
+Croatia,published,1025,977,95.3,9.8,6.9
+Chile,published,892,861,96.5,25.7,15.4
+Australia,published,914,853,93.3,58.3,46.4
+Greece,published,777,734,94.5,26.4,15.3
+Denmark,published,739,710,96.1,22.3,10.3
+Mexico,published,757,706,93.3,26.9,23.9
+Finland,published,733,690,94.1,23.5,28.3
+Vietnam,published,712,656,92.1,14.3,12.3
+China,published,792,654,82.6,3.8,2.0
+Norway,published,650,630,96.9,28.6,30.6
+Bulgaria,published,660,623,94.4,19.6,15.7
+Serbia,published,585,548,93.7,6.8,5.8
+Ukraine,published,594,544,91.6,21.9,21.1
+Slovenia,published,490,468,95.5,5.1,4.1
+Iran,published,483,454,94.0,0.7,0.9
+Argentina,published,476,442,92.9,26.7,21.0
+Kazakhstan,published,451,421,93.3,8.3,7.1
+Colombia,published,445,418,93.9,25.8,21.5
+Ireland,published,442,413,93.4,52.1,27.8
+Bosnia and Herzegovina,published,428,405,94.6,15.8,15.1
+Moldova,published,410,392,95.6,8.4,6.9
+Thailand,published,416,376,90.4,32.7,26.1
+Philippines,published,394,355,90.1,36.1,31.0
+Lithuania,published,359,342,95.3,12.9,11.7
+Estonia,published,354,340,96.0,43.2,35.3
+Malaysia,published,321,308,96.0,34.4,30.2
+Nigeria,published,314,291,92.7,26.5,23.0
+Pakistan,published,302,287,95.0,28.6,24.7
+Uzbekistan,published,277,259,93.5,7.7,7.3
+South Africa,published,274,256,93.4,21.1,14.1
+United Arab Emirates,published,231,219,94.8,47.9,34.7
+Latvia,published,230,216,93.9,22.7,14.8
+New Zealand,published,227,214,94.3,57.9,38.3
+Taiwan,published,220,211,95.9,35.5,28.4
+Luxembourg,published,214,207,96.7,12.1,15.0
+Iceland,published,201,194,96.5,70.1,40.7
+Israel,published,199,188,94.5,48.4,46.8
+Morocco,published,193,187,96.9,40.1,34.2
+Bangladesh,published,197,184,93.4,31.5,29.3
+Peru,published,178,165,92.7,18.8,15.8
+Uruguay,published,167,153,91.6,9.8,6.5
+Algeria,published,157,149,94.9,8.7,10.1
+Saudi Arabia,published,157,145,92.4,25.5,20.0
+Côte d'Ivoire,published,143,139,97.2,14.4,17.3
+Armenia,published,135,129,95.6,34.1,27.9
+Kenya,published,127,118,92.9,14.4,14.4
+Singapore,published,127,118,92.9,61.0,57.6
+Azerbaijan,published,112,107,95.5,47.7,39.3
+Sri Lanka,published,118,107,90.7,25.2,24.3
+Hong Kong,published,114,106,93.0,40.6,31.1
+Montenegro,published,112,106,94.6,21.7,16.0
+Cameroon,published,104,100,96.2,9.0,7.0
+Egypt,published,106,97,91.5,25.8,20.6
+Senegal,published,101,94,93.1,17.0,14.9
+European Union,published,99,93,93.9,31.2,16.1
+Democratic Republic of the Congo,published,93,88,94.6,17.0,15.9
+Georgia,published,92,86,93.5,16.3,11.6
+Zimbabwe,published,85,81,95.3,28.4,21.0
+Benin,published,75,74,98.7,17.6,17.6
+North Macedonia,published,78,73,93.6,23.3,19.2
+Ghana,published,77,71,92.2,26.8,23.9
+Kyrgyzstan,published,70,70,100.0,12.9,12.9
+Faroe Islands,published,70,66,94.3,51.5,4.5
+Tunisia,published,68,64,94.1,9.4,9.4
+Mongolia,published,61,60,98.4,28.3,26.7
+Yemen,published,61,60,98.4,35.0,28.3
+Ecuador,published,63,59,93.7,32.2,28.8
+Iraq,published,62,58,93.5,56.9,39.7
+Tajikistan,published,65,58,89.2,3.4,3.4
+Palestine,published,60,56,93.3,30.4,25.0
+Burkina Faso,published,56,55,98.2,7.3,3.6
+Venezuela,published,59,55,93.2,36.4,36.4
+Nepal,published,59,51,86.4,21.6,25.5
+Dominican Republic,published,51,49,96.1,53.1,40.8
+Bolivia,published,49,48,98.0,31.2,25.0
+Cyprus,published,51,48,94.1,64.6,64.6
+Costa Rica,published,52,47,90.4,25.5,21.3
+Andorra,published,46,45,97.8,24.4,17.8
+Guatemala,published,48,45,93.8,31.1,26.7
+Malta,published,49,45,91.8,57.8,55.6
+Qatar,published,46,45,97.8,53.3,28.9
+Angola,published,45,44,97.8,22.7,15.9
+Mauritius,published,44,43,97.7,37.2,25.6
+Monaco,published,44,43,97.7,4.7,9.3
+Albania,published,41,41,100.0,41.5,43.9
+Kosovo,published,44,41,93.2,41.5,41.5
+Jordan,published,41,40,97.6,45.0,30.0
+Honduras,published,42,36,85.7,27.8,27.8
+Oman,published,44,36,81.8,27.8,25.0
+Togo,published,39,36,92.3,19.4,22.2
+Ethiopia,published,37,35,94.6,17.1,14.3
+Liechtenstein,published,37,35,94.6,22.9,0.0
+Panama,published,39,35,89.7,34.3,25.7
+Jamaica,published,40,34,85.0,32.4,26.5
+Rwanda,published,37,33,89.2,21.2,15.2
+Aruba,published,35,32,91.4,46.9,21.9
+Bermuda,published,35,32,91.4,28.1,28.1
+Greenland,published,32,32,100.0,34.4,25.0
+Madagascar,published,38,32,84.2,15.6,12.5
+Mali,published,33,32,97.0,15.6,12.5
+Seychelles,published,34,32,94.1,25.0,21.9
+French Polynesia,published,32,31,96.9,25.8,19.4
+The Gambia,published,31,31,100.0,41.9,12.9
+Cayman Islands,published,33,30,90.9,30.0,13.3
+Kuwait,published,34,30,88.2,30.0,26.7
+Mauritania,published,34,30,88.2,30.0,30.0
+Myanmar,published,34,30,88.2,46.7,50.0
+Namibia,published,30,30,100.0,0.0,3.3
+San Marino,published,33,30,90.9,10.0,3.3
+"(other: regional or multi-country labels, unrecognised names)",not_a_country,132,123,93.2,,
+Malawi,too_few_to_say,32,28,87.5,,
+Cabo Verde,too_few_to_say,31,29,93.5,,
+The Bahamas,too_few_to_say,30,29,96.7,,
+Libya,too_few_to_say,29,24,82.8,,
+New Caledonia,too_few_to_say,29,28,96.6,,
+Republic of the Congo,too_few_to_say,28,27,96.4,,
+Bahrain,too_few_to_say,26,24,92.3,,
+Cambodia,too_few_to_say,26,23,88.5,,
+Fiji,too_few_to_say,26,25,96.2,,
+Trinidad and Tobago,too_few_to_say,26,25,96.2,,
+Belize,too_few_to_say,25,22,88.0,,
+Puerto Rico,too_few_to_say,25,22,88.0,,
+Curaçao,too_few_to_say,24,19,79.2,,
+Gabon,too_few_to_say,24,24,100.0,,
+Jersey,too_few_to_say,24,23,95.8,,
+Syria,too_few_to_say,24,24,100.0,,
+Uganda,too_few_to_say,23,23,100.0,,
+Antigua and Barbuda,too_few_to_say,22,21,95.5,,
+Barbados,too_few_to_say,22,19,86.4,,
+Isle of Man,too_few_to_say,22,19,86.4,,
+Lebanon,too_few_to_say,22,20,90.9,,
+Niger,too_few_to_say,22,20,90.9,,
+Suriname,too_few_to_say,22,21,95.5,,
+Tanzania,too_few_to_say,22,21,95.5,,
+Chad,too_few_to_say,21,21,100.0,,
+Gibraltar,too_few_to_say,21,19,90.5,,
+Burundi,too_few_to_say,20,19,95.0,,
+Grenada,too_few_to_say,20,18,90.0,,
+Guinea,too_few_to_say,20,19,95.0,,
+Paraguay,too_few_to_say,20,20,100.0,,
+Guernsey,too_few_to_say,19,18,94.7,,
+Saint Kitts and Nevis,too_few_to_say,19,18,94.7,,
+Djibouti,too_few_to_say,17,16,94.1,,
+Guinea-Bissau,too_few_to_say,17,16,94.1,,
+Maldives,too_few_to_say,17,16,94.1,,
+Somalia,too_few_to_say,17,16,94.1,,
+El Salvador,too_few_to_say,16,16,100.0,,
+Haiti,too_few_to_say,16,15,93.8,,
+Liberia,too_few_to_say,16,13,81.2,,
+Bhutan,too_few_to_say,15,12,80.0,,
+Sudan,too_few_to_say,15,12,80.0,,
+Comoros,too_few_to_say,14,12,85.7,,
+Cuba,too_few_to_say,14,12,85.7,,
+Guyana,too_few_to_say,13,13,100.0,,
+Nicaragua,too_few_to_say,13,12,92.3,,
+Palau,too_few_to_say,13,13,100.0,,
+Papua New Guinea,too_few_to_say,13,11,84.6,,
+Saint Lucia,too_few_to_say,13,12,92.3,,
+Sierra Leone,too_few_to_say,13,10,76.9,,
+Afghanistan,too_few_to_say,12,11,91.7,,
+Dominica,too_few_to_say,12,11,91.7,,
+Timor-Leste,too_few_to_say,12,12,100.0,,
+Federated States of Micronesia,too_few_to_say,12,12,100.0,,
+Laos,too_few_to_say,12,12,100.0,,
+Zambia,too_few_to_say,12,10,83.3,,
+Åland Islands,too_few_to_say,11,8,72.7,,
+Botswana,too_few_to_say,11,10,90.9,,
+Equatorial Guinea,too_few_to_say,11,11,100.0,,
+Vatican City,too_few_to_say,11,11,100.0,,
+British Virgin Islands,too_few_to_say,10,10,100.0,,
+Martinique,too_few_to_say,10,10,100.0,,
+Turks and Caicos Islands,too_few_to_say,10,9,90.0,,
+Central African Republic,too_few_to_say,9,9,100.0,,
+São Tomé and Príncipe,too_few_to_say,9,9,100.0,,
+Anguilla,too_few_to_say,8,8,100.0,,
+Marshall Islands,too_few_to_say,8,8,100.0,,
+Saint Vincent and the Grenadines,too_few_to_say,8,8,100.0,,
+Samoa,too_few_to_say,8,7,87.5,,
+Sint Maarten,too_few_to_say,8,7,87.5,,
+South Sudan,too_few_to_say,8,7,87.5,,
+Abkhazia,too_few_to_say,7,5,71.4,,
+Brunei,too_few_to_say,7,7,100.0,,
+Somaliland,too_few_to_say,7,6,85.7,,
+Macao,too_few_to_say,6,6,100.0,,
+Vanuatu,too_few_to_say,6,6,100.0,,
+American Samoa,too_few_to_say,5,4,80.0,,
 Guadeloupe,too_few_to_say,5,5,100.0,,
-Micronesia,too_few_to_say,5,1,20.0,,
-Mozambique,too_few_to_say,5,3,60.0,,
+Mozambique,too_few_to_say,5,5,100.0,,
 Niue,too_few_to_say,5,4,80.0,,
-South Ossetia,too_few_to_say,5,1,20.0,,
-Tchad,too_few_to_say,5,3,60.0,,
-Union of the Comoros,too_few_to_say,5,3,60.0,,
-Abkhazia,too_few_to_say,4,0,0.0,,
-Brunei Darussalam,too_few_to_say,4,3,75.0,,
-International,too_few_to_say,4,2,50.0,,
-Macedonia,too_few_to_say,4,3,75.0,,
-Montserrat,too_few_to_say,4,3,75.0,,
+Turkish Republic of Northern Cyprus,too_few_to_say,5,4,80.0,,
+South Ossetia,too_few_to_say,5,4,80.0,,
+Montserrat,too_few_to_say,4,4,100.0,,
 Netherlands Antilles,too_few_to_say,4,4,100.0,,
-Syrian Arab Republic,too_few_to_say,4,2,50.0,,
-The Netherlands,too_few_to_say,4,1,25.0,,
-Tuvalu,too_few_to_say,4,3,75.0,,
-Türkiye,too_few_to_say,4,1,25.0,,
-Brunei,too_few_to_say,3,1,33.3,,
-Central America,too_few_to_say,3,2,66.7,,
-Cote d'Ivoire,too_few_to_say,3,1,33.3,,
-Eritrea,too_few_to_say,3,1,33.3,,
-Ivory Coast,too_few_to_say,3,0,0.0,,
-Macao,too_few_to_say,3,1,33.3,,
-Republic of Abkhazia,too_few_to_say,3,1,33.3,,
-Solomon Islands,too_few_to_say,3,2,66.7,,
-Bosnia & Herzegovina,too_few_to_say,2,1,50.0,,
-Caribbean Community (CARICOM),too_few_to_say,2,1,50.0,,
-Channel Islands,too_few_to_say,2,1,50.0,,
-Chechnya,too_few_to_say,2,2,100.0,,
-Cook Islands,too_few_to_say,2,1,50.0,,
-Eswatini,too_few_to_say,2,2,100.0,,
-Global,too_few_to_say,2,2,100.0,,
-Kingdom of Bahrain,too_few_to_say,2,2,100.0,,
-Lao PDR,too_few_to_say,2,1,50.0,,
+Transnistria,too_few_to_say,4,4,100.0,,
+Tuvalu,too_few_to_say,4,4,100.0,,
+Eritrea,too_few_to_say,3,3,100.0,,
+Eswatini,too_few_to_say,3,3,100.0,,
+Solomon Islands,too_few_to_say,3,3,100.0,,
+Cook Islands,too_few_to_say,2,2,100.0,,
 Lesotho,too_few_to_say,2,2,100.0,,
-"Nordic Countries (Denmark, Finland, Iceland, Norway, Sweden)",too_few_to_say,2,2,100.0,,
-Northern Cyprus,too_few_to_say,2,0,0.0,,
-Pridnestrovian Moldavian Republic,too_few_to_say,2,1,50.0,,
-Republic of Macedonia,too_few_to_say,2,1,50.0,,
-Slovak Republic,too_few_to_say,2,1,50.0,,
-South America,too_few_to_say,2,2,100.0,,
-South_Korea,too_few_to_say,2,1,50.0,,
-State of Palestine,too_few_to_say,2,1,50.0,,
-Tonga,too_few_to_say,2,1,50.0,,
-Turkish Republic of Northern Cyprus,too_few_to_say,2,0,0.0,,
+Tonga,too_few_to_say,2,2,100.0,,
 Turkmenistan,too_few_to_say,2,2,100.0,,
-Unknown,too_few_to_say,2,1,50.0,,
 Wallis and Futuna,too_few_to_say,2,2,100.0,,
-ASEAN,too_few_to_say,1,1,100.0,,
-African Union,too_few_to_say,1,1,100.0,,
-African Union (Pan-African),too_few_to_say,1,0,0.0,,
-Aland Islands,too_few_to_say,1,0,0.0,,
 Alderney,too_few_to_say,1,1,100.0,,
-Arab Republic of Egypt,too_few_to_say,1,0,0.0,,
-Belarus and Russia,too_few_to_say,1,1,100.0,,
-Belgium and Netherlands,too_few_to_say,1,1,100.0,,
-Benelux Union,too_few_to_say,1,0,0.0,,
-Birdland,too_few_to_say,1,0,0.0,,
-Bosnia_and_Herzegovina,too_few_to_say,1,0,0.0,,
-Caribbean,too_few_to_say,1,1,100.0,,
-China (Macao SAR),too_few_to_say,1,1,100.0,,
-Commonwealth of Dominica,too_few_to_say,1,1,100.0,,
-Congo (Brazzaville),too_few_to_say,1,1,100.0,,
-Czechia,too_few_to_say,1,0,0.0,,
-Donetsk People's Republic (self-declared),too_few_to_say,1,0,0.0,,
-Dutch Caribbean,too_few_to_say,1,1,100.0,,
-East Africa,too_few_to_say,1,1,100.0,,
-East Timor,too_few_to_say,1,0,0.0,,
-Eastern Caribbean,too_few_to_say,1,1,100.0,,
-"Estonia, Finland, Latvia, Sweden",too_few_to_say,1,0,0.0,,
-Estonian-Latvian,too_few_to_say,1,0,0.0,,
-European Union (Multi-country),too_few_to_say,1,0,0.0,,
-European_Union,too_few_to_say,1,0,0.0,,
 Falkland Islands,too_few_to_say,1,1,100.0,,
 French Guiana,too_few_to_say,1,0,0.0,,
-French_Polynesia,too_few_to_say,1,0,0.0,,
-Greece-Cyprus,too_few_to_say,1,0,0.0,,
-Guinea Ecuatorial,too_few_to_say,1,0,0.0,,
-Gulf Cooperation Council (GCC),too_few_to_say,1,0,0.0,,
-Gulf Cooperation Council (GCC) member states,too_few_to_say,1,0,0.0,,
-Holy See,too_few_to_say,1,1,100.0,,
-Hong Kong SAR,too_few_to_say,1,0,0.0,,
-International (Federation),too_few_to_say,1,0,0.0,,
-Iran (Islamic Republic of),too_few_to_say,1,1,100.0,,
-Kingdom of Saudi Arabia,too_few_to_say,1,1,100.0,,
 Kiribati,too_few_to_say,1,1,100.0,,
-Lao People's Democratic Republic,too_few_to_say,1,0,0.0,,
-Latin America and Caribbean,too_few_to_say,1,1,100.0,,
-Macao Special Administrative Region,too_few_to_say,1,0,0.0,,
-Macau,too_few_to_say,1,0,0.0,,
-Macedonia (Republic of North),too_few_to_say,1,0,0.0,,
 Mayotte,too_few_to_say,1,1,100.0,,
-NATO Allied Command Transformation,too_few_to_say,1,1,100.0,,
 Nauru,too_few_to_say,1,1,100.0,,
-Nordic Countries,too_few_to_say,1,1,100.0,,
 North Korea,too_few_to_say,1,1,100.0,,
 Northern Mariana Islands,too_few_to_say,1,1,100.0,,
-People's Republic of China,too_few_to_say,1,0,0.0,,
-Portugal & Spain,too_few_to_say,1,0,0.0,,
-Pridnestrovian Moldavian Republic (Transnistria),too_few_to_say,1,1,100.0,,
-Pridnestrovie (Transnistria),too_few_to_say,1,0,0.0,,
-Principality of Monaco,too_few_to_say,1,0,0.0,,
-Republic of Angola,too_few_to_say,1,1,100.0,,
-Republic of Benin,too_few_to_say,1,1,100.0,,
-Republic of Capricornia,too_few_to_say,1,0,0.0,,
-Republic of Equatorial Guinea,too_few_to_say,1,0,0.0,,
-Republic of Palau,too_few_to_say,1,0,0.0,,
-Republic of Yemen,too_few_to_say,1,0,0.0,,
-Republic of the Congo (Congo-Brazzaville),too_few_to_say,1,0,0.0,,
-Republic of the Congo (Democratic),too_few_to_say,1,0,0.0,,
-Romania-Hungary,too_few_to_say,1,0,0.0,,
-Russia and Belarus,too_few_to_say,1,0,0.0,,
-République Centrafricaine,too_few_to_say,1,1,100.0,,
-Saint Christopher and Nevis,too_few_to_say,1,0,0.0,,
 Saint Martin,too_few_to_say,1,1,100.0,,
-Spain and Portugal (Multi-regional),too_few_to_say,1,0,0.0,,
-Spain-Portugal,too_few_to_say,1,1,100.0,,
-St. Vincent & the Grenadines,too_few_to_say,1,1,100.0,,
-Syldavia,too_few_to_say,1,0,0.0,,
-São Tomé & Príncipe,too_few_to_say,1,1,100.0,,
-Tanzania Zambia,too_few_to_say,1,1,100.0,,
-The Sohnland,too_few_to_say,1,1,100.0,,
-Tukastan,too_few_to_say,1,1,100.0,,
-Turkish Republic of Northern Cyprus (TRNC),too_few_to_say,1,1,100.0,,
-Turkiye,too_few_to_say,1,1,100.0,,
-United Nations,too_few_to_say,1,1,100.0,,
-United Republic of Tanzania,too_few_to_say,1,0,0.0,,
-Verdis,too_few_to_say,1,1,100.0,,
-West Africa,too_few_to_say,1,1,100.0,,
-West Africa (Regional),too_few_to_say,1,0,0.0,,
-West African Monetary Union (WAMU),too_few_to_say,1,0,0.0,,
-West African States,too_few_to_say,1,1,100.0,,
-Western Balkans,too_few_to_say,1,0,0.0,,
 Western Sahara,too_few_to_say,1,1,100.0,,
-eSwatini,too_few_to_say,1,0,0.0,,
-Österreich,too_few_to_say,1,1,100.0,,
