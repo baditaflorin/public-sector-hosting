@@ -1,0 +1,6475 @@
+{
+  "dataset": "public-sector-hosting",
+  "version": "v0",
+  "as_of": "2026-12-02",
+  "licence": "CC-BY-4.0",
+  "attribution": "DomainScope (https://domainscope.scrapetheworld.org)",
+  "quality": "Produced by DomainScope's own fleet of automated services. Indicative: not independently checked and can be wrong.",
+  "min_measured_to_publish": 30,
+  "summary": {
+    "public_domains_found": 59379,
+    "domains_measured": 52816,
+    "share_measured_pct": 88.9,
+    "country_groups": 84,
+    "countries_published": 81,
+    "domains_measured_in_published_countries": 52801
+  },
+  "countries": [
+    {
+      "country_code": "US",
+      "country": "United States (.gov)",
+      "status": "published",
+      "public_domains_found": 10085,
+      "domains_measured": 9732,
+      "share_measured_pct": 96.5,
+      "big3_us_networks_pct": 46.9,
+      "behind_cdn_pct": 31.4,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 1734,
+          "share_pct": 17.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 1361,
+          "share_pct": 14.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS393775",
+          "network": "IP Pathways, LLC",
+          "domains": 923,
+          "share_pct": 9.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 559,
+          "share_pct": 5.7
+        },
+        {
+          "rank": 5,
+          "asn": "AS14618",
+          "network": "Amazon.com, Inc.",
+          "domains": 548,
+          "share_pct": 5.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS209626",
+          "network": "Enflow Enflow B.V.",
+          "domains": 505,
+          "share_pct": 5.2
+        },
+        {
+          "rank": 7,
+          "asn": "AS36489",
+          "network": "IP Pathways, LLC",
+          "domains": 306,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS209242",
+          "network": "CLOUDFLARESPECTRUM Cloudflare London, LLC",
+          "domains": 268,
+          "share_pct": 2.8
+        },
+        {
+          "rank": 9,
+          "asn": "AS32244",
+          "network": "Liquid Web, L.L.C",
+          "domains": 252,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS58182",
+          "network": "wix_com Wix.com Ltd.",
+          "domains": 242,
+          "share_pct": 2.5
+        }
+      ]
+    },
+    {
+      "country_code": "TH",
+      "country": "Thailand",
+      "status": "published",
+      "public_domains_found": 5912,
+      "domains_measured": 5579,
+      "share_measured_pct": 94.4,
+      "big3_us_networks_pct": 46.5,
+      "behind_cdn_pct": 20.8,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 1679,
+          "share_pct": 30.1
+        },
+        {
+          "rank": 2,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 861,
+          "share_pct": 15.4
+        },
+        {
+          "rank": 3,
+          "asn": "AS4765",
+          "network": "Pacific Internet Pte Ltd",
+          "domains": 727,
+          "share_pct": 13.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS56067",
+          "network": "453 Ladplacout Jorakhaebua",
+          "domains": 308,
+          "share_pct": 5.5
+        },
+        {
+          "rank": 5,
+          "asn": "AS45758",
+          "network": "Triple T Broadband Public Company Limited",
+          "domains": 259,
+          "share_pct": 4.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS9335",
+          "network": "National Telecom Public Company Limited",
+          "domains": 238,
+          "share_pct": 4.3
+        },
+        {
+          "rank": 7,
+          "asn": "AS4618",
+          "network": "Internet Thailand Company Limited",
+          "domains": 236,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 8,
+          "asn": "AS59374",
+          "network": "Bangmod Enterprise",
+          "domains": 179,
+          "share_pct": 3.2
+        },
+        {
+          "rank": 9,
+          "asn": "AS56309",
+          "network": "Siamdata Communication Co.,Ltd.",
+          "domains": 170,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 10,
+          "asn": "AS9891",
+          "network": "CS LOXINFO Public Company Limited.",
+          "domains": 170,
+          "share_pct": 3.0
+        }
+      ]
+    },
+    {
+      "country_code": "CO",
+      "country": "Colombia",
+      "status": "published",
+      "public_domains_found": 2610,
+      "domains_measured": 2494,
+      "share_measured_pct": 95.6,
+      "big3_us_networks_pct": 65.1,
+      "behind_cdn_pct": 7.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 1366,
+          "share_pct": 54.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 169,
+          "share_pct": 6.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS13489",
+          "network": "UNE EPM TELECOMUNICACIONES S.A.",
+          "domains": 158,
+          "share_pct": 6.3
+        },
+        {
+          "rank": 4,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 86,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 5,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 81,
+          "share_pct": 3.2
+        },
+        {
+          "rank": 6,
+          "asn": "AS36454",
+          "network": "WHG-DAL WHG Hosting Services Ltd",
+          "domains": 60,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 7,
+          "asn": "AS19429",
+          "network": "ETB - Colombia",
+          "domains": 46,
+          "share_pct": 1.8
+        },
+        {
+          "rank": 8,
+          "asn": "AS14618",
+          "network": "Amazon.com, Inc.",
+          "domains": 43,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 9,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 40,
+          "share_pct": 1.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 39,
+          "share_pct": 1.6
+        }
+      ]
+    },
+    {
+      "country_code": "IN",
+      "country": "India",
+      "status": "published",
+      "public_domains_found": 2579,
+      "domains_measured": 2323,
+      "share_measured_pct": 90.1,
+      "big3_us_networks_pct": 10.8,
+      "behind_cdn_pct": 2.3,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS4758",
+          "network": "National Informatics Centre",
+          "domains": 1148,
+          "share_pct": 49.4
+        },
+        {
+          "rank": 2,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 192,
+          "share_pct": 8.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS55824",
+          "network": "NKN Core Network",
+          "domains": 141,
+          "share_pct": 6.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS18229",
+          "network": "CtrlS",
+          "domains": 68,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS9829",
+          "network": "National Internet Backbone",
+          "domains": 67,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS4758",
+          "network": "NICNET-VSNL-BOARDER-AP National Informatics Centre",
+          "domains": 37,
+          "share_pct": 1.6
+        },
+        {
+          "rank": 7,
+          "asn": "AS55741",
+          "network": "West Bengal Electronics Industry Development",
+          "domains": 34,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 31,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS55470",
+          "network": "Cyfuture India Pvt. Ltd.",
+          "domains": 30,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 29,
+          "share_pct": 1.2
+        }
+      ]
+    },
+    {
+      "country_code": "GB",
+      "country": "United Kingdom",
+      "status": "published",
+      "public_domains_found": 2250,
+      "domains_measured": 2116,
+      "share_measured_pct": 94.0,
+      "big3_us_networks_pct": 43.9,
+      "behind_cdn_pct": 33.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 553,
+          "share_pct": 26.1
+        },
+        {
+          "rank": 2,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 228,
+          "share_pct": 10.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS48254",
+          "network": "TWENTYI 20i Limited",
+          "domains": 171,
+          "share_pct": 8.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS12488",
+          "network": "KRYSTAL Krystal Hosting Ltd",
+          "domains": 107,
+          "share_pct": 5.1
+        },
+        {
+          "rank": 5,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 89,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 6,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 82,
+          "share_pct": 3.9
+        },
+        {
+          "rank": 7,
+          "asn": "AS8560",
+          "network": "IONOS-AS IONOS SE",
+          "domains": 80,
+          "share_pct": 3.8
+        },
+        {
+          "rank": 8,
+          "asn": "AS54113",
+          "network": "Fastly, Inc.",
+          "domains": 65,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS51713",
+          "network": "WHG-LON WHG Hosting Services Ltd",
+          "domains": 35,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 10,
+          "asn": "AS15169",
+          "network": "Google LLC",
+          "domains": 31,
+          "share_pct": 1.5
+        }
+      ]
+    },
+    {
+      "country_code": "MX",
+      "country": "Mexico",
+      "status": "published",
+      "public_domains_found": 2200,
+      "domains_measured": 2005,
+      "share_measured_pct": 91.1,
+      "big3_us_networks_pct": 14.7,
+      "behind_cdn_pct": 11.2,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8151",
+          "network": "UNINET",
+          "domains": 287,
+          "share_pct": 14.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS17378",
+          "network": "TierPoint, LLC",
+          "domains": 208,
+          "share_pct": 10.4
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 170,
+          "share_pct": 8.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 107,
+          "share_pct": 5.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 83,
+          "share_pct": 4.1
+        },
+        {
+          "rank": 6,
+          "asn": "AS36454",
+          "network": "WHG-DAL WHG Hosting Services Ltd",
+          "domains": 78,
+          "share_pct": 3.9
+        },
+        {
+          "rank": 7,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 61,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS8560",
+          "network": "IONOS-AS IONOS SE",
+          "domains": 51,
+          "share_pct": 2.5
+        },
+        {
+          "rank": 9,
+          "asn": "AS14555",
+          "network": "LiquidNet US LLC",
+          "domains": 46,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 45,
+          "share_pct": 2.2
+        }
+      ]
+    },
+    {
+      "country_code": "CN",
+      "country": "China",
+      "status": "published",
+      "public_domains_found": 3473,
+      "domains_measured": 1957,
+      "share_measured_pct": 56.3,
+      "big3_us_networks_pct": 0.1,
+      "behind_cdn_pct": 0.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS4134",
+          "network": "No.31,Jin-rong Street",
+          "domains": 660,
+          "share_pct": 33.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS4837",
+          "network": "CHINA UNICOM China169 Backbone",
+          "domains": 433,
+          "share_pct": 22.1
+        },
+        {
+          "rank": 3,
+          "asn": "AS9808",
+          "network": "China Mobile Communications Group Co., Ltd.",
+          "domains": 197,
+          "share_pct": 10.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS37963",
+          "network": "Hangzhou Alibaba Advertising Co.,Ltd.",
+          "domains": 68,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 5,
+          "asn": "AS138407",
+          "network": "The Internet Data Center of Guizhou Mobile Communication Company Limited",
+          "domains": 66,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 6,
+          "asn": "AS24547",
+          "network": "Hebei Mobile Communication Company Limited",
+          "domains": 26,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 7,
+          "asn": "AS4134",
+          "network": "CHINANET-BACKBONE - No.31,Jin-rong Street, CN",
+          "domains": 23,
+          "share_pct": 1.2
+        },
+        {
+          "rank": 8,
+          "asn": "AS4837",
+          "network": "CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN",
+          "domains": 23,
+          "share_pct": 1.2
+        },
+        {
+          "rank": 9,
+          "asn": "AS4808",
+          "network": "China Unicom Beijing Province Network",
+          "domains": 18,
+          "share_pct": 0.9
+        },
+        {
+          "rank": 10,
+          "asn": "AS132510",
+          "network": "IDC ShanXi China Mobile communications corporation",
+          "domains": 16,
+          "share_pct": 0.8
+        }
+      ]
+    },
+    {
+      "country_code": "UA",
+      "country": "Ukraine",
+      "status": "published",
+      "public_domains_found": 2023,
+      "domains_measured": 1941,
+      "share_measured_pct": 95.9,
+      "big3_us_networks_pct": 62.1,
+      "behind_cdn_pct": 42.2,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 1168,
+          "share_pct": 60.2
+        },
+        {
+          "rank": 2,
+          "asn": "AS200000",
+          "network": "Ukraine-AS Hosting Ukraine LTD",
+          "domains": 73,
+          "share_pct": 3.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS196645",
+          "network": "HOSTPRO-AS HOSTPRO LAB LLC",
+          "domains": 56,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 45,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 40,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 6,
+          "asn": "AS25393",
+          "network": "MIROHOST Internet Invest, Ltd.",
+          "domains": 39,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS20940",
+          "network": "AKAMAI-ASN1 Akamai International B.V.",
+          "domains": 30,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS21096",
+          "network": "DSTSIP-AS The State Cyber Protection Center of the State Service of Special Communication and Information Protection of Ukraine",
+          "domains": 29,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 9,
+          "asn": "AS6849",
+          "network": "UKRTELNET JSC \"Ukrtelecom\"",
+          "domains": 23,
+          "share_pct": 1.2
+        },
+        {
+          "rank": 10,
+          "asn": "AS56851",
+          "network": "VPS-UA-AS PE Skurykhin Mukola Volodumurovuch",
+          "domains": 22,
+          "share_pct": 1.1
+        }
+      ]
+    },
+    {
+      "country_code": "ID",
+      "country": "Indonesia",
+      "status": "published",
+      "public_domains_found": 1790,
+      "domains_measured": 1705,
+      "share_measured_pct": 95.3,
+      "big3_us_networks_pct": 29.0,
+      "behind_cdn_pct": 20.5,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 482,
+          "share_pct": 28.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS132634",
+          "network": "Direktorat E-Goverment Kementerian KOMINFO",
+          "domains": 118,
+          "share_pct": 6.9
+        },
+        {
+          "rank": 3,
+          "asn": "AS131745",
+          "network": "PT. Cybertechtonic Pratama",
+          "domains": 107,
+          "share_pct": 6.3
+        },
+        {
+          "rank": 4,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 85,
+          "share_pct": 5.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS58487",
+          "network": "CV. Rumahweb Indonesia",
+          "domains": 84,
+          "share_pct": 4.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS136170",
+          "network": "PT. EXABYTES NETWORK INDONESIA",
+          "domains": 62,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 7,
+          "asn": "AS133800",
+          "network": "PT Biznet Gio Nusantara",
+          "domains": 48,
+          "share_pct": 2.8
+        },
+        {
+          "rank": 8,
+          "asn": "AS55688",
+          "network": "PT. Beon Intermedia",
+          "domains": 40,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS7713",
+          "network": "PT Telekomunikasi Indonesia",
+          "domains": 37,
+          "share_pct": 2.2
+        },
+        {
+          "rank": 10,
+          "asn": "AS131775",
+          "network": "PT. Jupiter Jala Arta",
+          "domains": 32,
+          "share_pct": 1.9
+        }
+      ]
+    },
+    {
+      "country_code": "AR",
+      "country": "Argentina",
+      "status": "published",
+      "public_domains_found": 1861,
+      "domains_measured": 1661,
+      "share_measured_pct": 89.3,
+      "big3_us_networks_pct": 19.1,
+      "behind_cdn_pct": 13.8,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS27823",
+          "network": "Dattatec.com",
+          "domains": 312,
+          "share_pct": 18.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 225,
+          "share_pct": 13.5
+        },
+        {
+          "rank": 3,
+          "asn": "AS7303",
+          "network": "Telecom Argentina S.A.",
+          "domains": 119,
+          "share_pct": 7.2
+        },
+        {
+          "rank": 4,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 102,
+          "share_pct": 6.1
+        },
+        {
+          "rank": 5,
+          "asn": "AS52361",
+          "network": "ARSAT - Empresa Argentina de Soluciones Satelitales S.A.",
+          "domains": 92,
+          "share_pct": 5.5
+        },
+        {
+          "rank": 6,
+          "asn": "AS10834",
+          "network": "Telefonica de Argentina",
+          "domains": 56,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 7,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 45,
+          "share_pct": 2.7
+        },
+        {
+          "rank": 8,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 45,
+          "share_pct": 2.7
+        },
+        {
+          "rank": 9,
+          "asn": "AS14618",
+          "network": "Amazon.com, Inc.",
+          "domains": 35,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 10,
+          "asn": "AS11664",
+          "network": "Techtel LMDS Comunicaciones Interactivas S.A.",
+          "domains": 30,
+          "share_pct": 1.8
+        }
+      ]
+    },
+    {
+      "country_code": "TR",
+      "country": "Turkey",
+      "status": "published",
+      "public_domains_found": 1673,
+      "domains_measured": 1553,
+      "share_measured_pct": 92.8,
+      "big3_us_networks_pct": 3.3,
+      "behind_cdn_pct": 2.4,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS209171",
+          "network": "icisleri Turkiye Cumhuriyeti Icisleri Bakanligi",
+          "domains": 1020,
+          "share_pct": 65.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS9121",
+          "network": "TTNet Turk Telekomunikasyon Anonim Sirketi",
+          "domains": 235,
+          "share_pct": 15.1
+        },
+        {
+          "rank": 3,
+          "asn": "AS34984",
+          "network": "TELLCOM-AS Superonline Iletisim Hizmetleri A.S.",
+          "domains": 62,
+          "share_pct": 4.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 43,
+          "share_pct": 2.8
+        },
+        {
+          "rank": 5,
+          "asn": "AS8517",
+          "network": "ULAKNET National Academic Network and Information Center",
+          "domains": 21,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 6,
+          "asn": "AS12735",
+          "network": "ASTurkNet TurkNet Iletisim Hizmetleri A.S.",
+          "domains": 12,
+          "share_pct": 0.8
+        },
+        {
+          "rank": 7,
+          "asn": "AS47524",
+          "network": "AS-TURKSAT Turksat Uydu Haberlesme Kablo TV ve Isletme A.S.",
+          "domains": 12,
+          "share_pct": 0.8
+        },
+        {
+          "rank": 8,
+          "asn": "AS34619",
+          "network": "CIZGI CIZGI TELEKOMUNIKASYON ANONIM SIRKETI",
+          "domains": 11,
+          "share_pct": 0.7
+        },
+        {
+          "rank": 9,
+          "asn": "AS209171",
+          "network": "icisleri - Turkiye Cumhuriyeti Icisleri Bakanligi, TR",
+          "domains": 9,
+          "share_pct": 0.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 8,
+          "share_pct": 0.5
+        }
+      ]
+    },
+    {
+      "country_code": "NP",
+      "country": "Nepal",
+      "status": "published",
+      "public_domains_found": 1159,
+      "domains_measured": 1146,
+      "share_measured_pct": 98.9,
+      "big3_us_networks_pct": 0.3,
+      "behind_cdn_pct": 0.2,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS45353",
+          "network": "NITC: IT Agency of Government of Nepal",
+          "domains": 610,
+          "share_pct": 53.2
+        },
+        {
+          "rank": 2,
+          "asn": "AS131341",
+          "network": "Department of Information Technology, Government of Nepal",
+          "domains": 390,
+          "share_pct": 34.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS46606",
+          "network": "Unified Layer",
+          "domains": 25,
+          "share_pct": 2.2
+        },
+        {
+          "rank": 4,
+          "asn": "AS63410",
+          "network": "PrivateSystems Networks",
+          "domains": 16,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 5,
+          "asn": "AS131341",
+          "network": "DOITGON-AS-AP Department of Information Technology, Government of Nepal",
+          "domains": 10,
+          "share_pct": 0.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS17501",
+          "network": "WorldLink Communications Pvt Ltd",
+          "domains": 10,
+          "share_pct": 0.9
+        },
+        {
+          "rank": 7,
+          "asn": "AS131341",
+          "network": "DOITGON-AS-AP - Department of Information Technology, Government of Nepal, NP",
+          "domains": 9,
+          "share_pct": 0.8
+        },
+        {
+          "rank": 8,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 7,
+          "share_pct": 0.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS45353",
+          "network": "NITC-AS-AP NITC: IT Agency of Government of Nepal",
+          "domains": 7,
+          "share_pct": 0.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 6,
+          "share_pct": 0.5
+        }
+      ]
+    },
+    {
+      "country_code": "BD",
+      "country": "Bangladesh",
+      "status": "published",
+      "public_domains_found": 1110,
+      "domains_measured": 1038,
+      "share_measured_pct": 93.5,
+      "big3_us_networks_pct": 15.5,
+      "behind_cdn_pct": 9.9,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS54253",
+          "network": "Oracle Corporation",
+          "domains": 452,
+          "share_pct": 43.5
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 124,
+          "share_pct": 11.9
+        },
+        {
+          "rank": 3,
+          "asn": "AS63932",
+          "network": "Bangladesh Computer Council",
+          "domains": 82,
+          "share_pct": 7.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 64,
+          "share_pct": 6.2
+        },
+        {
+          "rank": 5,
+          "asn": "AS394380",
+          "network": "Leaseweb USA, Inc.",
+          "domains": 25,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 6,
+          "asn": "AS13335",
+          "network": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "domains": 16,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS140068",
+          "network": "Code For Host Inc Ltd",
+          "domains": 16,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 16,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 9,
+          "asn": "AS204800",
+          "network": "WHG-SGP WHG Hosting Services Ltd",
+          "domains": 15,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 10,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 13,
+          "share_pct": 1.3
+        }
+      ]
+    },
+    {
+      "country_code": "KR",
+      "country": "South Korea",
+      "status": "published",
+      "public_domains_found": 1129,
+      "domains_measured": 1005,
+      "share_measured_pct": 89.0,
+      "big3_us_networks_pct": 0.3,
+      "behind_cdn_pct": 0.3,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS17841",
+          "network": "NATIONAL INFORMATION RESOURCES SERVICE",
+          "domains": 550,
+          "share_pct": 54.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS4766",
+          "network": "Korea Telecom",
+          "domains": 123,
+          "share_pct": 12.2
+        },
+        {
+          "rank": 3,
+          "asn": "AS45974",
+          "network": "NHNCLOUD",
+          "domains": 44,
+          "share_pct": 4.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS135354",
+          "network": "NAVER BUSINESS PLATFORM ASIA PACIFIC PTE. LTD.",
+          "domains": 30,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS3786",
+          "network": "LG DACOM Corporation",
+          "domains": 29,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS9528",
+          "network": "Chungcheongbuk-do Education Research and Information Institute",
+          "domains": 20,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS9647",
+          "network": "Seoul Metropolitan Government",
+          "domains": 20,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS45985",
+          "network": "SamsungSDS Inc.",
+          "domains": 17,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 9,
+          "asn": "AS45400",
+          "network": "Korea Telecom",
+          "domains": 16,
+          "share_pct": 1.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS9316",
+          "network": "DACOM-PUBNETPLUS",
+          "domains": 16,
+          "share_pct": 1.6
+        }
+      ]
+    },
+    {
+      "country_code": "PH",
+      "country": "Philippines",
+      "status": "published",
+      "public_domains_found": 987,
+      "domains_measured": 919,
+      "share_measured_pct": 93.1,
+      "big3_us_networks_pct": 54.3,
+      "behind_cdn_pct": 30.4,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 299,
+          "share_pct": 32.5
+        },
+        {
+          "rank": 2,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 147,
+          "share_pct": 16.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 48,
+          "share_pct": 5.2
+        },
+        {
+          "rank": 4,
+          "asn": "AS15169",
+          "network": "Google LLC",
+          "domains": 44,
+          "share_pct": 4.8
+        },
+        {
+          "rank": 5,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 34,
+          "share_pct": 3.7
+        },
+        {
+          "rank": 6,
+          "asn": "AS9299",
+          "network": "Philippine Long Distance Telephone Company",
+          "domains": 28,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 26,
+          "share_pct": 2.8
+        },
+        {
+          "rank": 8,
+          "asn": "AS6939",
+          "network": "Hurricane Electric LLC",
+          "domains": 19,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS26496",
+          "network": "GoDaddy.com, LLC",
+          "domains": 17,
+          "share_pct": 1.8
+        },
+        {
+          "rank": 10,
+          "asn": "AS17452",
+          "network": "Bitstop Inc",
+          "domains": 15,
+          "share_pct": 1.6
+        }
+      ]
+    },
+    {
+      "country_code": "AT",
+      "country": "Austria",
+      "status": "published",
+      "public_domains_found": 958,
+      "domains_measured": 902,
+      "share_measured_pct": 94.2,
+      "big3_us_networks_pct": 41.2,
+      "behind_cdn_pct": 1.4,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 263,
+          "share_pct": 29.2
+        },
+        {
+          "rank": 2,
+          "asn": "AS21013",
+          "network": "ITANDTEL-AS eww ag",
+          "domains": 97,
+          "share_pct": 10.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 72,
+          "share_pct": 8.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS6798",
+          "network": "NET4YOU-AS Net4You Internet GmbH",
+          "domains": 49,
+          "share_pct": 5.4
+        },
+        {
+          "rank": 5,
+          "asn": "AS41915",
+          "network": "LFRZ Land-, forst- und wasserwirtschaftliches Rechenzentrum GmbH",
+          "domains": 40,
+          "share_pct": 4.4
+        },
+        {
+          "rank": 6,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 34,
+          "share_pct": 3.8
+        },
+        {
+          "rank": 7,
+          "asn": "AS21499",
+          "network": "GODADDY-SXB Host Europe GmbH",
+          "domains": 32,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS8075",
+          "network": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+          "domains": 32,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 9,
+          "asn": "AS8692",
+          "network": "BRZ Bundesrechenzentrum GmbH",
+          "domains": 28,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 10,
+          "asn": "AS197540",
+          "network": "netcup-AS netcup GmbH",
+          "domains": 26,
+          "share_pct": 2.9
+        }
+      ]
+    },
+    {
+      "country_code": "PE",
+      "country": "Peru",
+      "status": "published",
+      "public_domains_found": 1019,
+      "domains_measured": 870,
+      "share_measured_pct": 85.4,
+      "big3_us_networks_pct": 9.4,
+      "behind_cdn_pct": 5.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS23352",
+          "network": "DEFT.COM",
+          "domains": 74,
+          "share_pct": 8.5
+        },
+        {
+          "rank": 2,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 71,
+          "share_pct": 8.2
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 60,
+          "share_pct": 6.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS3132",
+          "network": "Red Cientifica Peruana",
+          "domains": 50,
+          "share_pct": 5.7
+        },
+        {
+          "rank": 5,
+          "asn": "AS12252",
+          "network": "America Movil Peru S.A.C.",
+          "domains": 48,
+          "share_pct": 5.5
+        },
+        {
+          "rank": 6,
+          "asn": "AS40021",
+          "network": "Contabo Inc.",
+          "domains": 37,
+          "share_pct": 4.3
+        },
+        {
+          "rank": 7,
+          "asn": "AS27843",
+          "network": "ON EMPRESAS S.A.C.",
+          "domains": 34,
+          "share_pct": 3.9
+        },
+        {
+          "rank": 8,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 31,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS51167",
+          "network": "CONTABO Contabo GmbH",
+          "domains": 26,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 10,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 24,
+          "share_pct": 2.8
+        }
+      ]
+    },
+    {
+      "country_code": "EC",
+      "country": "Ecuador",
+      "status": "published",
+      "public_domains_found": 800,
+      "domains_measured": 716,
+      "share_measured_pct": 89.5,
+      "big3_us_networks_pct": 8.9,
+      "behind_cdn_pct": 5.9,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS28006",
+          "network": "CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP",
+          "domains": 142,
+          "share_pct": 19.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 78,
+          "share_pct": 10.9
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 57,
+          "share_pct": 8.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS267881",
+          "network": "SAOREDES CIA. LTDA. (SAOHOSTING)",
+          "domains": 41,
+          "share_pct": 5.7
+        },
+        {
+          "rank": 5,
+          "asn": "AS32613",
+          "network": "Leaseweb Canada Inc.",
+          "domains": 35,
+          "share_pct": 4.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS26042",
+          "network": "FiberState, LLC",
+          "domains": 30,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 7,
+          "asn": "AS23352",
+          "network": "DEFT.COM",
+          "domains": 27,
+          "share_pct": 3.8
+        },
+        {
+          "rank": 8,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 22,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS63949",
+          "network": "Akamai Connected Cloud",
+          "domains": 22,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 10,
+          "asn": "AS19318",
+          "network": "Interserver, Inc",
+          "domains": 21,
+          "share_pct": 2.9
+        }
+      ]
+    },
+    {
+      "country_code": "AU",
+      "country": "Australia",
+      "status": "published",
+      "public_domains_found": 649,
+      "domains_measured": 600,
+      "share_measured_pct": 92.4,
+      "big3_us_networks_pct": 70.8,
+      "behind_cdn_pct": 32.5,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 314,
+          "share_pct": 52.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 67,
+          "share_pct": 11.2
+        },
+        {
+          "rank": 3,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 33,
+          "share_pct": 5.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS20940",
+          "network": "AKAMAI-ASN1 Akamai International B.V.",
+          "domains": 23,
+          "share_pct": 3.8
+        },
+        {
+          "rank": 5,
+          "asn": "AS35280",
+          "network": "F5 F5 Networks SARL",
+          "domains": 19,
+          "share_pct": 3.2
+        },
+        {
+          "rank": 6,
+          "asn": "AS54113",
+          "network": "Fastly, Inc.",
+          "domains": 18,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS55532",
+          "network": "Squiz Pty Ltd",
+          "domains": 18,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS140637",
+          "network": "Macquarie Technology Operations Pty Limited",
+          "domains": 15,
+          "share_pct": 2.5
+        },
+        {
+          "rank": 9,
+          "asn": "AS19551",
+          "network": "Incapsula Inc",
+          "domains": 14,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS9555",
+          "network": "Verizon Australia PTY Limited",
+          "domains": 10,
+          "share_pct": 1.7
+        }
+      ]
+    },
+    {
+      "country_code": "MY",
+      "country": "Malaysia",
+      "status": "published",
+      "public_domains_found": 719,
+      "domains_measured": 545,
+      "share_measured_pct": 75.8,
+      "big3_us_networks_pct": 17.1,
+      "behind_cdn_pct": 11.6,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS141201",
+          "network": "Jabatan Digital Negara (JDN)",
+          "domains": 120,
+          "share_pct": 22.0
+        },
+        {
+          "rank": 2,
+          "asn": "AS4788",
+          "network": "TM TECHNOLOGY SERVICES SDN. BHD.",
+          "domains": 79,
+          "share_pct": 14.5
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 70,
+          "share_pct": 12.8
+        },
+        {
+          "rank": 4,
+          "asn": "AS17564",
+          "network": "GITN (M) Sdn. Bhd.",
+          "domains": 55,
+          "share_pct": 10.1
+        },
+        {
+          "rank": 5,
+          "asn": "AS46015",
+          "network": "Exa Bytes Network Sdn.Bhd.",
+          "domains": 36,
+          "share_pct": 6.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 14,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 7,
+          "asn": "AS45352",
+          "network": "IP ServerOne Solutions Sdn Bhd",
+          "domains": 14,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 8,
+          "asn": "AS45839",
+          "network": "Shinjiru Technology Sdn Bhd",
+          "domains": 14,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS9930",
+          "network": "TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah Alam Selangor, Malaysia",
+          "domains": 12,
+          "share_pct": 2.2
+        },
+        {
+          "rank": 10,
+          "asn": "AS132241",
+          "network": "SKSA TECHNOLOGY SDN BHD",
+          "domains": 9,
+          "share_pct": 1.7
+        }
+      ]
+    },
+    {
+      "country_code": "NG",
+      "country": "Nigeria",
+      "status": "published",
+      "public_domains_found": 557,
+      "domains_measured": 514,
+      "share_measured_pct": 92.3,
+      "big3_us_networks_pct": 21.0,
+      "behind_cdn_pct": 14.4,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS37018",
+          "network": "Galaxy Backbone PLC",
+          "domains": 141,
+          "share_pct": 27.4
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 77,
+          "share_pct": 15.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 25,
+          "share_pct": 4.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS397423",
+          "network": "Tier.Net Technologies LLC",
+          "domains": 23,
+          "share_pct": 4.5
+        },
+        {
+          "rank": 5,
+          "asn": "AS22612",
+          "network": "Namecheap, Inc.",
+          "domains": 19,
+          "share_pct": 3.7
+        },
+        {
+          "rank": 6,
+          "asn": "AS396073",
+          "network": "Majestic Hosting Solutions, LLC",
+          "domains": 18,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 17,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 15,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 9,
+          "asn": "AS329184",
+          "network": "Host Africa (Pty) Ltd",
+          "domains": 10,
+          "share_pct": 1.9
+        },
+        {
+          "rank": 10,
+          "asn": "AS19437",
+          "network": "SECURED SERVERS LLC",
+          "domains": 9,
+          "share_pct": 1.8
+        }
+      ]
+    },
+    {
+      "country_code": "PK",
+      "country": "Pakistan",
+      "status": "published",
+      "public_domains_found": 523,
+      "domains_measured": 498,
+      "share_measured_pct": 95.2,
+      "big3_us_networks_pct": 17.1,
+      "behind_cdn_pct": 14.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS9541",
+          "network": "Cyber Internet Services (Pvt) Ltd.",
+          "domains": 108,
+          "share_pct": 21.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS23888",
+          "network": "National Telecommunication Corporation HQ,",
+          "domains": 101,
+          "share_pct": 20.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 84,
+          "share_pct": 16.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS7590",
+          "network": "Commission on Science and Technology for",
+          "domains": 33,
+          "share_pct": 6.6
+        },
+        {
+          "rank": 5,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 24,
+          "share_pct": 4.8
+        },
+        {
+          "rank": 6,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 17,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 7,
+          "asn": "AS59323",
+          "network": "Punjab Information Technology Board",
+          "domains": 15,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS17557",
+          "network": "Pakistan Telecommunication Company Limited",
+          "domains": 12,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 9,
+          "asn": "AS23674",
+          "network": "Nayatel (Pvt) Ltd",
+          "domains": 12,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 10,
+          "asn": "AS46475",
+          "network": "Limestone Networks, Inc.",
+          "domains": 10,
+          "share_pct": 2.0
+        }
+      ]
+    },
+    {
+      "country_code": "VN",
+      "country": "Vietnam",
+      "status": "published",
+      "public_domains_found": 546,
+      "domains_measured": 493,
+      "share_measured_pct": 90.3,
+      "big3_us_networks_pct": 2.2,
+      "behind_cdn_pct": 2.4,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS45899",
+          "network": "VNPT Corp",
+          "domains": 85,
+          "share_pct": 17.2
+        },
+        {
+          "rank": 2,
+          "asn": "AS135905",
+          "network": "VIETNAM POSTS AND TELECOMMUNICATIONS GROUP",
+          "domains": 66,
+          "share_pct": 13.4
+        },
+        {
+          "rank": 3,
+          "asn": "AS7552",
+          "network": "Viettel Group",
+          "domains": 42,
+          "share_pct": 8.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS18403",
+          "network": "FPT Telecom Company",
+          "domains": 25,
+          "share_pct": 5.1
+        },
+        {
+          "rank": 5,
+          "asn": "AS45544",
+          "network": "SUPERDATA-VN",
+          "domains": 23,
+          "share_pct": 4.7
+        },
+        {
+          "rank": 6,
+          "asn": "AS131353",
+          "network": "NhanHoa Software company",
+          "domains": 17,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 7,
+          "asn": "AS38731",
+          "network": "Vietel - CHT Compamy Ltd",
+          "domains": 15,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS45903",
+          "network": "CMC Telecom Infrastructure Company",
+          "domains": 14,
+          "share_pct": 2.8
+        },
+        {
+          "rank": 9,
+          "asn": "AS135967",
+          "network": "Bach Kim Network solutions Join stock company",
+          "domains": 9,
+          "share_pct": 1.8
+        },
+        {
+          "rank": 10,
+          "asn": "AS45538",
+          "network": "ODS Joint Stock Company",
+          "domains": 9,
+          "share_pct": 1.8
+        }
+      ]
+    },
+    {
+      "country_code": "KE",
+      "country": "Kenya",
+      "status": "published",
+      "public_domains_found": 442,
+      "domains_measured": 417,
+      "share_measured_pct": 94.3,
+      "big3_us_networks_pct": 8.4,
+      "behind_cdn_pct": 8.6,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS328847",
+          "network": "THE KONZA TECHNOPOLIS DEVELOPMENT AUTHORITY",
+          "domains": 132,
+          "share_pct": 31.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS37219",
+          "network": "Information and Communications Technology Authority",
+          "domains": 39,
+          "share_pct": 9.4
+        },
+        {
+          "rank": 3,
+          "asn": "AS37061",
+          "network": "Safaricom Limited",
+          "domains": 35,
+          "share_pct": 8.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 32,
+          "share_pct": 7.7
+        },
+        {
+          "rank": 5,
+          "asn": "AS329184",
+          "network": "Host Africa (Pty) Ltd",
+          "domains": 24,
+          "share_pct": 5.8
+        },
+        {
+          "rank": 6,
+          "asn": "AS36914",
+          "network": "Kenya Education Network",
+          "domains": 14,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 7,
+          "asn": "AS12455",
+          "network": "Kenyan Post & Telecommunications Company / Telkom Kenya Ltd",
+          "domains": 10,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 8,
+          "asn": "AS28753",
+          "network": "LEASEWEB-DE-FRA-10 Leaseweb Deutschland GmbH",
+          "domains": 10,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 9,
+          "asn": "AS30148",
+          "network": "Sucuri",
+          "domains": 9,
+          "share_pct": 2.2
+        },
+        {
+          "rank": 10,
+          "asn": "AS329026",
+          "network": "Kenyaweb.com Limited",
+          "domains": 8,
+          "share_pct": 1.9
+        }
+      ]
+    },
+    {
+      "country_code": "BR",
+      "country": "Brazil",
+      "status": "published",
+      "public_domains_found": 507,
+      "domains_measured": 409,
+      "share_measured_pct": 80.7,
+      "big3_us_networks_pct": 23.7,
+      "behind_cdn_pct": 12.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS10954",
+          "network": "SERVICO FEDERAL DE PROCESSAMENTO DE DADOS - SERPRO",
+          "domains": 71,
+          "share_pct": 17.4
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 45,
+          "share_pct": 11.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 35,
+          "share_pct": 8.6
+        },
+        {
+          "rank": 4,
+          "asn": "AS1916",
+          "network": "Rede Nacional de Ensino e Pesquisa",
+          "domains": 17,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 5,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 16,
+          "share_pct": 3.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 15,
+          "share_pct": 3.7
+        },
+        {
+          "rank": 7,
+          "asn": "AS27715",
+          "network": "Locaweb Servicos de Internet S/A",
+          "domains": 13,
+          "share_pct": 3.2
+        },
+        {
+          "rank": 8,
+          "asn": "AS4230",
+          "network": "CLARO S.A.",
+          "domains": 12,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 9,
+          "asn": "AS136907",
+          "network": "HUAWEI CLOUDS",
+          "domains": 11,
+          "share_pct": 2.7
+        },
+        {
+          "rank": 10,
+          "asn": "AS266031",
+          "network": "PRESIDENCIA DA REPUBLICA",
+          "domains": 10,
+          "share_pct": 2.4
+        }
+      ]
+    },
+    {
+      "country_code": "DO",
+      "country": "Dominican Republic",
+      "status": "published",
+      "public_domains_found": 406,
+      "domains_measured": 396,
+      "share_measured_pct": 97.5,
+      "big3_us_networks_pct": 66.9,
+      "behind_cdn_pct": 43.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 234,
+          "share_pct": 59.1
+        },
+        {
+          "rank": 2,
+          "asn": "AS34309",
+          "network": "LINK11 Link11 GmbH",
+          "domains": 55,
+          "share_pct": 13.9
+        },
+        {
+          "rank": 3,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 28,
+          "share_pct": 7.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS6400",
+          "network": "Compania Dominicana de Telefonos S. A.",
+          "domains": 10,
+          "share_pct": 2.5
+        },
+        {
+          "rank": 5,
+          "asn": "AS398101",
+          "network": "GoDaddy.com, LLC",
+          "domains": 6,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 6,
+          "asn": "AS22612",
+          "network": "Namecheap, Inc.",
+          "domains": 4,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS28118",
+          "network": "ALTICE DOMINICANA S.A.",
+          "domains": 4,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 4,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 9,
+          "asn": "AS52471",
+          "network": "COLUMBUS NETWORKS DOMINICANA, S.A.",
+          "domains": 4,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 10,
+          "asn": "AS23352",
+          "network": "DEFT.COM",
+          "domains": 3,
+          "share_pct": 0.8
+        }
+      ]
+    },
+    {
+      "country_code": "PL",
+      "country": "Poland",
+      "status": "published",
+      "public_domains_found": 429,
+      "domains_measured": 395,
+      "share_measured_pct": 92.1,
+      "big3_us_networks_pct": 6.8,
+      "behind_cdn_pct": 15.2,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS19551",
+          "network": "Incapsula Inc",
+          "domains": 50,
+          "share_pct": 12.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS200244",
+          "network": "COI-Cloud Centralny Osrodek Informatyki",
+          "domains": 34,
+          "share_pct": 8.6
+        },
+        {
+          "rank": 3,
+          "asn": "AS29522",
+          "network": "CF-KRK Cyber_Folks S.A.",
+          "domains": 28,
+          "share_pct": 7.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS199953",
+          "network": "COI Centralny Osrodek Informatyki",
+          "domains": 17,
+          "share_pct": 4.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS12824",
+          "network": "HOMEPL-AS home.pl sp. z o.o.",
+          "domains": 15,
+          "share_pct": 3.8
+        },
+        {
+          "rank": 6,
+          "asn": "AS8308",
+          "network": "PANSTWOWY INSTYTUT BADAWCZY",
+          "domains": 15,
+          "share_pct": 3.8
+        },
+        {
+          "rank": 7,
+          "asn": "AS20853",
+          "network": "ETOP-AS eTOP sp. z o.o.",
+          "domains": 13,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS12741",
+          "network": "AS-NETIA Netia SA",
+          "domains": 12,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 9,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 12,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 10,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 12,
+          "share_pct": 3.0
+        }
+      ]
+    },
+    {
+      "country_code": "NZ",
+      "country": "New Zealand",
+      "status": "published",
+      "public_domains_found": 431,
+      "domains_measured": 388,
+      "share_measured_pct": 90.0,
+      "big3_us_networks_pct": 51.3,
+      "behind_cdn_pct": 40.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS19551",
+          "network": "Incapsula Inc",
+          "domains": 112,
+          "share_pct": 28.9
+        },
+        {
+          "rank": 2,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 111,
+          "share_pct": 28.6
+        },
+        {
+          "rank": 3,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 43,
+          "share_pct": 11.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 41,
+          "share_pct": 10.6
+        },
+        {
+          "rank": 5,
+          "asn": "AS55532",
+          "network": "Squiz Pty Ltd",
+          "domains": 21,
+          "share_pct": 5.4
+        },
+        {
+          "rank": 6,
+          "asn": "AS45179",
+          "network": "SiteHost New Zealand",
+          "domains": 8,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 7,
+          "asn": "AS139828",
+          "network": "Ministry of Social Development",
+          "domains": 5,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 5,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS24226",
+          "network": "Catalyst.Net Ltd",
+          "domains": 4,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 10,
+          "asn": "AS2635",
+          "network": "Automattic, Inc",
+          "domains": 3,
+          "share_pct": 0.8
+        }
+      ]
+    },
+    {
+      "country_code": "GR",
+      "country": "Greece",
+      "status": "published",
+      "public_domains_found": 414,
+      "domains_measured": 386,
+      "share_measured_pct": 93.2,
+      "big3_us_networks_pct": 38.1,
+      "behind_cdn_pct": 11.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 112,
+          "share_pct": 29.0
+        },
+        {
+          "rank": 2,
+          "asn": "AS35506",
+          "network": "SYZEFXIS INFORMATION SOCIETY S.A.",
+          "domains": 63,
+          "share_pct": 16.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 40,
+          "share_pct": 10.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 27,
+          "share_pct": 7.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS5408",
+          "network": "GR-NET National Infrastructures for Research and Technology S.A.",
+          "domains": 25,
+          "share_pct": 6.5
+        },
+        {
+          "rank": 6,
+          "asn": "AS6799",
+          "network": "OTENET-GR Ote SA (Hellenic Telecommunications Organisation)",
+          "domains": 18,
+          "share_pct": 4.7
+        },
+        {
+          "rank": 7,
+          "asn": "AS34762",
+          "network": "COMBELL-AS Combell NV",
+          "domains": 12,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS3329",
+          "network": "HOL-GR Vodafone-panafon Hellenic Telecommunications Company SA",
+          "domains": 8,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS47521",
+          "network": "IpHost IpHost P.C.",
+          "domains": 7,
+          "share_pct": 1.8
+        },
+        {
+          "rank": 10,
+          "asn": "AS20473",
+          "network": "The Constant Company, LLC",
+          "domains": 6,
+          "share_pct": 1.6
+        }
+      ]
+    },
+    {
+      "country_code": "FR",
+      "country": "France",
+      "status": "published",
+      "public_domains_found": 425,
+      "domains_measured": 360,
+      "share_measured_pct": 84.7,
+      "big3_us_networks_pct": 6.1,
+      "behind_cdn_pct": 13.6,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS15557",
+          "network": "SFR SA",
+          "domains": 106,
+          "share_pct": 29.4
+        },
+        {
+          "rank": 2,
+          "asn": "AS35625",
+          "network": "EUROFIBER-FRANCE Eurofiber France SAS",
+          "domains": 29,
+          "share_pct": 8.1
+        },
+        {
+          "rank": 3,
+          "asn": "AS12601",
+          "network": "CEGEDIM Cegedim.Cloud SASU",
+          "domains": 28,
+          "share_pct": 7.8
+        },
+        {
+          "rank": 4,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 28,
+          "share_pct": 7.8
+        },
+        {
+          "rank": 5,
+          "asn": "AS19551",
+          "network": "Incapsula Inc",
+          "domains": 24,
+          "share_pct": 6.7
+        },
+        {
+          "rank": 6,
+          "asn": "AS50624",
+          "network": "OUTSCALE Outscale SASU",
+          "domains": 22,
+          "share_pct": 6.1
+        },
+        {
+          "rank": 7,
+          "asn": "AS29169",
+          "network": "GANDI-AS GANDI SAS",
+          "domains": 16,
+          "share_pct": 4.4
+        },
+        {
+          "rank": 8,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 13,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS60855",
+          "network": "DISIC-RIE-AS LA DIRECTION INTERMINISTERIELLE DU NUMERIQUE",
+          "domains": 13,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS34177",
+          "network": "CELESTE-AS Celeste SAS",
+          "domains": 10,
+          "share_pct": 2.8
+        }
+      ]
+    },
+    {
+      "country_code": "HK",
+      "country": "Hong Kong",
+      "status": "published",
+      "public_domains_found": 400,
+      "domains_measured": 348,
+      "share_measured_pct": 87.0,
+      "big3_us_networks_pct": 5.2,
+      "behind_cdn_pct": 37.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS132203",
+          "network": "Tencent Building, Kejizhongyi Avenue",
+          "domains": 211,
+          "share_pct": 60.6
+        },
+        {
+          "rank": 2,
+          "asn": "AS136907",
+          "network": "HUAWEI CLOUDS",
+          "domains": 82,
+          "share_pct": 23.6
+        },
+        {
+          "rank": 3,
+          "asn": "AS9732",
+          "network": "Digital Policy Office, HKSARG",
+          "domains": 13,
+          "share_pct": 3.7
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 11,
+          "share_pct": 3.2
+        },
+        {
+          "rank": 5,
+          "asn": "AS4646",
+          "network": "SunnyVision Limited",
+          "domains": 9,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS132203",
+          "network": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN",
+          "domains": 4,
+          "share_pct": 1.1
+        },
+        {
+          "rank": 7,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 4,
+          "share_pct": 1.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS134963",
+          "network": "Alibaba Cloud (Singapore) Private Limited",
+          "domains": 2,
+          "share_pct": 0.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 0.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS45102",
+          "network": "Alibaba (US) Technology Co., Ltd.",
+          "domains": 2,
+          "share_pct": 0.6
+        }
+      ]
+    },
+    {
+      "country_code": "AE",
+      "country": "United Arab Emirates",
+      "status": "published",
+      "public_domains_found": 362,
+      "domains_measured": 318,
+      "share_measured_pct": 87.8,
+      "big3_us_networks_pct": 24.2,
+      "behind_cdn_pct": 13.5,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS5384",
+          "network": "EMIRATES-INTERNET EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC",
+          "domains": 90,
+          "share_pct": 28.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS201678",
+          "network": "ADNET Abu Dhabi Digital Authority",
+          "domains": 48,
+          "share_pct": 15.1
+        },
+        {
+          "rank": 3,
+          "asn": "AS202024",
+          "network": "FEDnetAS1 TELECOMMUNICATIONS AND DIGITAL GOVERNMENT REGULATORY AUTHORITY",
+          "domains": 43,
+          "share_pct": 13.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 39,
+          "share_pct": 12.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 33,
+          "share_pct": 10.4
+        },
+        {
+          "rank": 6,
+          "asn": "AS204206",
+          "network": "GIN-INT-AS Digital Dubai Government Establishment",
+          "domains": 15,
+          "share_pct": 4.7
+        },
+        {
+          "rank": 7,
+          "asn": "AS15802",
+          "network": "DU-AS1 Emirates Integrated Telecommunications Company PJSC",
+          "domains": 13,
+          "share_pct": 4.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS20940",
+          "network": "AKAMAI-ASN1 Akamai International B.V.",
+          "domains": 5,
+          "share_pct": 1.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS19551",
+          "network": "Incapsula Inc",
+          "domains": 4,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 0.6
+        }
+      ]
+    },
+    {
+      "country_code": "SG",
+      "country": "Singapore",
+      "status": "published",
+      "public_domains_found": 356,
+      "domains_measured": 311,
+      "share_measured_pct": 87.4,
+      "big3_us_networks_pct": 86.8,
+      "behind_cdn_pct": 73.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 238,
+          "share_pct": 76.5
+        },
+        {
+          "rank": 2,
+          "asn": "AS19551",
+          "network": "Incapsula Inc",
+          "domains": 25,
+          "share_pct": 8.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 20,
+          "share_pct": 6.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS209242",
+          "network": "CLOUDFLARESPECTRUM Cloudflare London, LLC",
+          "domains": 6,
+          "share_pct": 1.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS16509",
+          "network": "AMAZON-02 - Amazon.com, Inc., US",
+          "domains": 4,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 6,
+          "asn": "AS16625",
+          "network": "Akamai Technologies, Inc.",
+          "domains": 3,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS19324",
+          "network": "Dosarrest Internet Security LTD",
+          "domains": 3,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 3,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 9,
+          "asn": "AS1299",
+          "network": "TWELVE99 Arelion Sweden AB",
+          "domains": 1,
+          "share_pct": 0.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS13335",
+          "network": "",
+          "domains": 1,
+          "share_pct": 0.3
+        }
+      ]
+    },
+    {
+      "country_code": "CL",
+      "country": "Chile",
+      "status": "published",
+      "public_domains_found": 409,
+      "domains_measured": 288,
+      "share_measured_pct": 70.4,
+      "big3_us_networks_pct": 28.5,
+      "behind_cdn_pct": 11.8,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS17147",
+          "network": "Ministerio del Interior y de Seguridad Publica - Gobierno de Chile",
+          "domains": 78,
+          "share_pct": 27.1
+        },
+        {
+          "rank": 2,
+          "asn": "AS6471",
+          "network": "ENTEL CHILE S.A.",
+          "domains": 47,
+          "share_pct": 16.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 38,
+          "share_pct": 13.2
+        },
+        {
+          "rank": 4,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 18,
+          "share_pct": 6.2
+        },
+        {
+          "rank": 5,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 16,
+          "share_pct": 5.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS136907",
+          "network": "HUAWEI CLOUDS",
+          "domains": 12,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 7,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 10,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS14618",
+          "network": "Amazon.com, Inc.",
+          "domains": 7,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 9,
+          "asn": "AS262237",
+          "network": "Orbyta S.A.",
+          "domains": 5,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 10,
+          "asn": "AS14259",
+          "network": "Gtd Internet S.A.",
+          "domains": 4,
+          "share_pct": 1.4
+        }
+      ]
+    },
+    {
+      "country_code": "LK",
+      "country": "Sri Lanka",
+      "status": "published",
+      "public_domains_found": 297,
+      "domains_measured": 285,
+      "share_measured_pct": 96.0,
+      "big3_us_networks_pct": 9.1,
+      "behind_cdn_pct": 4.9,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS132124",
+          "network": "Information and Communication Technology Agency of Sri Lanka",
+          "domains": 78,
+          "share_pct": 27.4
+        },
+        {
+          "rank": 2,
+          "asn": "AS9329",
+          "network": "Sri Lanka Telecom Internet",
+          "domains": 68,
+          "share_pct": 23.9
+        },
+        {
+          "rank": 3,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 30,
+          "share_pct": 10.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 15,
+          "share_pct": 5.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 8,
+          "share_pct": 2.8
+        },
+        {
+          "rank": 6,
+          "asn": "AS22612",
+          "network": "Namecheap, Inc.",
+          "domains": 7,
+          "share_pct": 2.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS5087",
+          "network": "Lanka Communication Services",
+          "domains": 6,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS54456",
+          "network": "CloudAccess.net, LLC",
+          "domains": 6,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 4,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 10,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 4,
+          "share_pct": 1.4
+        }
+      ]
+    },
+    {
+      "country_code": "CA",
+      "country": "Canada",
+      "status": "published",
+      "public_domains_found": 308,
+      "domains_measured": 264,
+      "share_measured_pct": 85.7,
+      "big3_us_networks_pct": 22.0,
+      "behind_cdn_pct": 15.9,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS2675",
+          "network": "Shared Services Canada",
+          "domains": 171,
+          "share_pct": 64.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 43,
+          "share_pct": 16.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 6,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 4,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 6,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS2665",
+          "network": "Shared Services Canada",
+          "domains": 5,
+          "share_pct": 1.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS8075",
+          "network": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+          "domains": 4,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 3,
+          "share_pct": 1.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 3,
+          "share_pct": 1.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS2675",
+          "network": "CDAGOVN - Shared Services Canada, CA",
+          "domains": 3,
+          "share_pct": 1.1
+        },
+        {
+          "rank": 10,
+          "asn": "AS29988",
+          "network": "Rogers Communications Canada Inc.",
+          "domains": 3,
+          "share_pct": 1.1
+        }
+      ]
+    },
+    {
+      "country_code": "GH",
+      "country": "Ghana",
+      "status": "published",
+      "public_domains_found": 270,
+      "domains_measured": 261,
+      "share_measured_pct": 96.7,
+      "big3_us_networks_pct": 4.6,
+      "behind_cdn_pct": 0.8,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS37313",
+          "network": "Ghana Government (Ministry of Communications)",
+          "domains": 192,
+          "share_pct": 73.6
+        },
+        {
+          "rank": 2,
+          "asn": "AS46606",
+          "network": "Unified Layer",
+          "domains": 10,
+          "share_pct": 3.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 5,
+          "share_pct": 1.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 5,
+          "share_pct": 1.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 4,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 6,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 4,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS22612",
+          "network": "Namecheap, Inc.",
+          "domains": 3,
+          "share_pct": 1.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 3,
+          "share_pct": 1.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 2,
+          "share_pct": 0.8
+        },
+        {
+          "rank": 10,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 2,
+          "share_pct": 0.8
+        }
+      ]
+    },
+    {
+      "country_code": "SA",
+      "country": "Saudi Arabia",
+      "status": "published",
+      "public_domains_found": 312,
+      "domains_measured": 260,
+      "share_measured_pct": 83.3,
+      "big3_us_networks_pct": 8.5,
+      "behind_cdn_pct": 7.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS209342",
+          "network": "NIC-SDAIA-Deem NIC (National Information Center)- SDAIA ( Saudi Data and Artificial Intelligence Authority )",
+          "domains": 58,
+          "share_pct": 22.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 21,
+          "share_pct": 8.1
+        },
+        {
+          "rank": 3,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 19,
+          "share_pct": 7.3
+        },
+        {
+          "rank": 4,
+          "asn": "AS45102",
+          "network": "Alibaba (US) Technology Co., Ltd.",
+          "domains": 19,
+          "share_pct": 7.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS210275",
+          "network": "SITCO-AS Saudi Information Technology Company CJSC",
+          "domains": 16,
+          "share_pct": 6.2
+        },
+        {
+          "rank": 6,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 13,
+          "share_pct": 5.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS35819",
+          "network": "Mobily-AS Etihad Etisalat, a joint stock company",
+          "domains": 13,
+          "share_pct": 5.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS25233",
+          "network": "AWALNET-ASN ARABIAN INTERNET & COMMUNICATIONS SERVICES CO.LTD",
+          "domains": 12,
+          "share_pct": 4.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS8895",
+          "network": "ISU King Abdul Aziz City for Science and Technology",
+          "domains": 11,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 10,
+          "asn": "AS201771",
+          "network": "NDC-CLOUD ARABIAN INTERNET & COMMUNICATIONS SERVICES CO.LTD",
+          "domains": 9,
+          "share_pct": 3.5
+        }
+      ]
+    },
+    {
+      "country_code": "ZA",
+      "country": "South Africa",
+      "status": "published",
+      "public_domains_found": 422,
+      "domains_measured": 257,
+      "share_measured_pct": 60.9,
+      "big3_us_networks_pct": 13.7,
+      "behind_cdn_pct": 3.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS37153",
+          "network": "Xneelo (Pty) Ltd",
+          "domains": 55,
+          "share_pct": 21.5
+        },
+        {
+          "rank": 2,
+          "asn": "AS37611",
+          "network": "AFRIHOST SP (PTY) LTD",
+          "domains": 32,
+          "share_pct": 12.5
+        },
+        {
+          "rank": 3,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 24,
+          "share_pct": 9.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS37130",
+          "network": "State Information Technology Agency SOC Ltd",
+          "domains": 23,
+          "share_pct": 9.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS327979",
+          "network": "DIAMATRIX C.C",
+          "domains": 15,
+          "share_pct": 5.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS5713",
+          "network": "Telkom SA Ltd.",
+          "domains": 14,
+          "share_pct": 5.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS36943",
+          "network": "1 GRID (PTY) LTD",
+          "domains": 9,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 7,
+          "share_pct": 2.7
+        },
+        {
+          "rank": 9,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 7,
+          "share_pct": 2.7
+        },
+        {
+          "rank": 10,
+          "asn": "AS36994",
+          "network": "Vodacom",
+          "domains": 7,
+          "share_pct": 2.7
+        }
+      ]
+    },
+    {
+      "country_code": "EG",
+      "country": "Egypt",
+      "status": "published",
+      "public_domains_found": 270,
+      "domains_measured": 242,
+      "share_measured_pct": 89.6,
+      "big3_us_networks_pct": 23.1,
+      "behind_cdn_pct": 6.6,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8452",
+          "network": "IDDQD-AS",
+          "domains": 79,
+          "share_pct": 32.6
+        },
+        {
+          "rank": 2,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 32,
+          "share_pct": 13.2
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 20,
+          "share_pct": 8.3
+        },
+        {
+          "rank": 4,
+          "asn": "AS6127",
+          "network": "IDSC",
+          "domains": 20,
+          "share_pct": 8.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS31065",
+          "network": "Ministry of Communications and Information Technology",
+          "domains": 17,
+          "share_pct": 7.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS37193",
+          "network": "e-finance",
+          "domains": 11,
+          "share_pct": 4.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS24863",
+          "network": "Link Egypt (Link.NET)",
+          "domains": 10,
+          "share_pct": 4.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 5,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS36992",
+          "network": "ETISALAT MISR",
+          "domains": 4,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 10,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 3,
+          "share_pct": 1.2
+        }
+      ]
+    },
+    {
+      "country_code": "PY",
+      "country": "Paraguay",
+      "status": "published",
+      "public_domains_found": 257,
+      "domains_measured": 242,
+      "share_measured_pct": 94.2,
+      "big3_us_networks_pct": 13.2,
+      "behind_cdn_pct": 10.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS264705",
+          "network": "Secretaria Nacional de Tecnologias de la Informacion y Comunicaciones",
+          "domains": 77,
+          "share_pct": 31.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 25,
+          "share_pct": 10.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS27768",
+          "network": "COMPANIA PARAGUAYA DE COMUNICACIONES S.A. (COPACO S.A.)",
+          "domains": 17,
+          "share_pct": 7.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS46606",
+          "network": "Unified Layer",
+          "domains": 16,
+          "share_pct": 6.6
+        },
+        {
+          "rank": 5,
+          "asn": "AS27866",
+          "network": "COMPANIA PARAGUAYA DE COMUNICACIONES S.A. (COPACO S.A.)",
+          "domains": 12,
+          "share_pct": 5.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 11,
+          "share_pct": 4.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 10,
+          "share_pct": 4.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS23201",
+          "network": "Telecel S.A.",
+          "domains": 9,
+          "share_pct": 3.7
+        },
+        {
+          "rank": 9,
+          "asn": "AS23352",
+          "network": "DEFT.COM",
+          "domains": 7,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 10,
+          "asn": "AS28103",
+          "network": "TECNOLOGIA EN ELECTRONICA E INFORMATICA SOCIEDAD ANONIMA (T.E.I.S.A)",
+          "domains": 5,
+          "share_pct": 2.1
+        }
+      ]
+    },
+    {
+      "country_code": "JP",
+      "country": "Japan",
+      "status": "published",
+      "public_domains_found": 526,
+      "domains_measured": 241,
+      "share_measured_pct": 45.8,
+      "big3_us_networks_pct": 29.0,
+      "behind_cdn_pct": 16.6,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 61,
+          "share_pct": 25.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS131965",
+          "network": "Xserver Inc.",
+          "domains": 34,
+          "share_pct": 14.1
+        },
+        {
+          "rank": 3,
+          "asn": "AS9371",
+          "network": "SAKURA Internet Inc.",
+          "domains": 30,
+          "share_pct": 12.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS9370",
+          "network": "SAKURA Internet Inc.",
+          "domains": 16,
+          "share_pct": 6.6
+        },
+        {
+          "rank": 5,
+          "asn": "AS4713",
+          "network": "NTT DOCOMO BUSINESS,Inc.",
+          "domains": 11,
+          "share_pct": 4.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS7684",
+          "network": "SAKURA Internet Inc.",
+          "domains": 11,
+          "share_pct": 4.6
+        },
+        {
+          "rank": 7,
+          "asn": "AS7506",
+          "network": "GMO Internet, Inc.",
+          "domains": 7,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 8,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 5,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 5,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 10,
+          "asn": "AS4694",
+          "network": "IDC Frontier Inc.",
+          "domains": 5,
+          "share_pct": 2.1
+        }
+      ]
+    },
+    {
+      "country_code": "GT",
+      "country": "Guatemala",
+      "status": "published",
+      "public_domains_found": 244,
+      "domains_measured": 238,
+      "share_measured_pct": 97.5,
+      "big3_us_networks_pct": 38.2,
+      "behind_cdn_pct": 29.4,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 78,
+          "share_pct": 32.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 12,
+          "share_pct": 5.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 12,
+          "share_pct": 5.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS33182",
+          "network": "HostDime.com, Inc.",
+          "domains": 10,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 5,
+          "asn": "AS55293",
+          "network": "A2 Hosting, Inc.",
+          "domains": 10,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 6,
+          "asn": "AS19318",
+          "network": "Interserver, Inc",
+          "domains": 9,
+          "share_pct": 3.8
+        },
+        {
+          "rank": 7,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 8,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 8,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 7,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 9,
+          "asn": "AS40021",
+          "network": "Contabo Inc.",
+          "domains": 7,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 10,
+          "asn": "AS32613",
+          "network": "Leaseweb Canada Inc.",
+          "domains": 6,
+          "share_pct": 2.5
+        }
+      ]
+    },
+    {
+      "country_code": "BO",
+      "country": "Bolivia",
+      "status": "published",
+      "public_domains_found": 249,
+      "domains_measured": 220,
+      "share_measured_pct": 88.4,
+      "big3_us_networks_pct": 16.8,
+      "behind_cdn_pct": 9.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS6568",
+          "network": "EMPRESA NACIONAL DE TELECOMUNICACIONES SOCIEDAD ANONIMA",
+          "domains": 47,
+          "share_pct": 21.4
+        },
+        {
+          "rank": 2,
+          "asn": "AS26210",
+          "network": "AXS Bolivia S. A.",
+          "domains": 39,
+          "share_pct": 17.7
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 35,
+          "share_pct": 15.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS22541",
+          "network": "MEGALINK S.R.L.",
+          "domains": 12,
+          "share_pct": 5.5
+        },
+        {
+          "rank": 5,
+          "asn": "AS271906",
+          "network": "WebLink SRL",
+          "domains": 8,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS19318",
+          "network": "Interserver, Inc",
+          "domains": 5,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 7,
+          "asn": "AS22612",
+          "network": "Namecheap, Inc.",
+          "domains": 5,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS32244",
+          "network": "Liquid Web, L.L.C",
+          "domains": 5,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 5,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS23352",
+          "network": "DEFT.COM",
+          "domains": 4,
+          "share_pct": 1.8
+        }
+      ]
+    },
+    {
+      "country_code": "CR",
+      "country": "Costa Rica",
+      "status": "published",
+      "public_domains_found": 233,
+      "domains_measured": 215,
+      "share_measured_pct": 92.3,
+      "big3_us_networks_pct": 38.6,
+      "behind_cdn_pct": 26.5,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 66,
+          "share_pct": 30.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS11830",
+          "network": "Instituto Costarricense de Electricidad y Telecom.",
+          "domains": 25,
+          "share_pct": 11.6
+        },
+        {
+          "rank": 3,
+          "asn": "AS263713",
+          "network": "Server Lodge S.A.",
+          "domains": 23,
+          "share_pct": 10.7
+        },
+        {
+          "rank": 4,
+          "asn": "AS3790",
+          "network": "RADIOGRAFICA COSTARRICENSE",
+          "domains": 11,
+          "share_pct": 5.1
+        },
+        {
+          "rank": 5,
+          "asn": "AS40021",
+          "network": "Contabo Inc.",
+          "domains": 7,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 6,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 6,
+          "share_pct": 2.8
+        },
+        {
+          "rank": 7,
+          "asn": "AS14618",
+          "network": "Amazon.com, Inc.",
+          "domains": 5,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 5,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS36444",
+          "network": "Liquid Web, L.L.C",
+          "domains": 5,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 4,
+          "share_pct": 1.9
+        }
+      ]
+    },
+    {
+      "country_code": "MN",
+      "country": "Mongolia",
+      "status": "published",
+      "public_domains_found": 197,
+      "domains_measured": 193,
+      "share_measured_pct": 98.0,
+      "big3_us_networks_pct": 1.0,
+      "behind_cdn_pct": 1.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS56301",
+          "network": "National Data Center building",
+          "domains": 148,
+          "share_pct": 76.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS17882",
+          "network": "UNIVISION LLC",
+          "domains": 15,
+          "share_pct": 7.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS63949",
+          "network": "Akamai Connected Cloud",
+          "domains": 8,
+          "share_pct": 4.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS56301",
+          "network": "MN-NDC-MN National Data Center building",
+          "domains": 4,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 5,
+          "asn": "AS133453",
+          "network": "Mogul Service LLC",
+          "domains": 3,
+          "share_pct": 1.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS56301",
+          "network": "MN-NDC-MN - National Data Center building, MN",
+          "domains": 3,
+          "share_pct": 1.6
+        },
+        {
+          "rank": 7,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 2,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 2,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 9,
+          "asn": "AS9484",
+          "network": "Mobinet LLC. AS Mobinet Internet Service Provider",
+          "domains": 2,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 10,
+          "asn": "AS137511",
+          "network": "Civil Aviation Authority of Mongolia",
+          "domains": 1,
+          "share_pct": 0.5
+        }
+      ]
+    },
+    {
+      "country_code": "TW",
+      "country": "Taiwan",
+      "status": "published",
+      "public_domains_found": 636,
+      "domains_measured": 188,
+      "share_measured_pct": 29.6,
+      "big3_us_networks_pct": 6.4,
+      "behind_cdn_pct": 7.4,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS4782",
+          "network": "Data Communication Business Group",
+          "domains": 131,
+          "share_pct": 69.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS3462",
+          "network": "Data Communication Business Group",
+          "domains": 15,
+          "share_pct": 8.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 9,
+          "share_pct": 4.8
+        },
+        {
+          "rank": 4,
+          "asn": "AS131149",
+          "network": "Yuan-Jhen Info., Co., Ltd",
+          "domains": 7,
+          "share_pct": 3.7
+        },
+        {
+          "rank": 5,
+          "asn": "AS1659",
+          "network": "Taiwan Academic Network (TANet) Information Center",
+          "domains": 5,
+          "share_pct": 2.7
+        },
+        {
+          "rank": 6,
+          "asn": "AS9919",
+          "network": "New Century InfoComm Tech Co., Ltd.",
+          "domains": 4,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 7,
+          "asn": "AS13335",
+          "network": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "domains": 2,
+          "share_pct": 1.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS131149",
+          "network": "YUANJHEN-AS-TW - Yuan-Jhen Info., Co., Ltd, TW",
+          "domains": 1,
+          "share_pct": 0.5
+        },
+        {
+          "rank": 9,
+          "asn": "AS131660",
+          "network": "Data Communication Business Group,",
+          "domains": 1,
+          "share_pct": 0.5
+        },
+        {
+          "rank": 10,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 1,
+          "share_pct": 0.5
+        }
+      ]
+    },
+    {
+      "country_code": "CZ",
+      "country": "Czechia",
+      "status": "published",
+      "public_domains_found": 185,
+      "domains_measured": 180,
+      "share_measured_pct": 97.3,
+      "big3_us_networks_pct": 16.7,
+      "behind_cdn_pct": 11.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS48298",
+          "network": "GOVCZ MINISTERSTVO VNITRA CR",
+          "domains": 25,
+          "share_pct": 13.9
+        },
+        {
+          "rank": 2,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 19,
+          "share_pct": 10.6
+        },
+        {
+          "rank": 3,
+          "asn": "AS13036",
+          "network": "TMOBILE-CZ T-Mobile Czech Republic a.s.",
+          "domains": 17,
+          "share_pct": 9.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS24971",
+          "network": "MASTER-AS MasterDC s.r.o.",
+          "domains": 7,
+          "share_pct": 3.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS51013",
+          "network": "WEBSUPPORT-SRO-SK-AS WebSupport s.r.o.",
+          "domains": 7,
+          "share_pct": 3.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS2852",
+          "network": "CESNET2 CESNET z.s.p.o.",
+          "domains": 6,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 7,
+          "asn": "AS35280",
+          "network": "F5 F5 Networks SARL",
+          "domains": 6,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS6855",
+          "network": "SK-TELEKOM Slovak Telekom, a.s.",
+          "domains": 6,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS215711",
+          "network": "MZE The Ministry of Agriculture of the Czech Republic",
+          "domains": 5,
+          "share_pct": 2.8
+        },
+        {
+          "rank": 10,
+          "asn": "AS39392",
+          "network": "SuperNetwork SH.cz s.r.o.",
+          "domains": 5,
+          "share_pct": 2.8
+        }
+      ]
+    },
+    {
+      "country_code": "CH",
+      "country": "Switzerland",
+      "status": "published",
+      "public_domains_found": 191,
+      "domains_measured": 178,
+      "share_measured_pct": 93.2,
+      "big3_us_networks_pct": 9.6,
+      "behind_cdn_pct": 7.3,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS3303",
+          "network": "SWISSCOM Swisscom (Schweiz) AG",
+          "domains": 103,
+          "share_pct": 57.9
+        },
+        {
+          "rank": 2,
+          "asn": "AS33845",
+          "network": "SWISSGOV Swiss Federation represented by FOITT",
+          "domains": 26,
+          "share_pct": 14.6
+        },
+        {
+          "rank": 3,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 12,
+          "share_pct": 6.7
+        },
+        {
+          "rank": 4,
+          "asn": "AS9108",
+          "network": "ABXnet Abraxas Informatik AG",
+          "domains": 6,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 5,
+          "asn": "AS198249",
+          "network": "OPSONE Ops One AG",
+          "domains": 4,
+          "share_pct": 2.2
+        },
+        {
+          "rank": 6,
+          "asn": "AS21069",
+          "network": "ASN-METANET METANET AG",
+          "domains": 4,
+          "share_pct": 2.2
+        },
+        {
+          "rank": 7,
+          "asn": "AS20940",
+          "network": "AKAMAI-ASN1 Akamai International B.V.",
+          "domains": 3,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 8,
+          "asn": "AS559",
+          "network": "Switch SWITCH",
+          "domains": 3,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 9,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 3,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 10,
+          "asn": "AS200713",
+          "network": "FREY-AS Zettaplan AG",
+          "domains": 2,
+          "share_pct": 1.1
+        }
+      ]
+    },
+    {
+      "country_code": "KH",
+      "country": "Cambodia",
+      "status": "published",
+      "public_domains_found": 180,
+      "domains_measured": 176,
+      "share_measured_pct": 97.8,
+      "big3_us_networks_pct": 31.8,
+      "behind_cdn_pct": 23.3,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 45,
+          "share_pct": 25.6
+        },
+        {
+          "rank": 2,
+          "asn": "AS35280",
+          "network": "F5 F5 Networks SARL",
+          "domains": 40,
+          "share_pct": 22.7
+        },
+        {
+          "rank": 3,
+          "asn": "AS132599",
+          "network": "Ministry of Posts and Telecommunication",
+          "domains": 20,
+          "share_pct": 11.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 9,
+          "share_pct": 5.1
+        },
+        {
+          "rank": 5,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 8,
+          "share_pct": 4.5
+        },
+        {
+          "rank": 6,
+          "asn": "AS38235",
+          "network": "ANGKOR DATA COMMUNICATION",
+          "domains": 4,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 7,
+          "asn": "AS38901",
+          "network": "EZECOM CO., LTD.",
+          "domains": 4,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS135380",
+          "network": "Ministry of Industry Science Technology and Innovation",
+          "domains": 3,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 9,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 3,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 10,
+          "asn": "AS131207",
+          "network": "SINET, Cambodia's specialist Internet and Telecom Service Provider.",
+          "domains": 2,
+          "share_pct": 1.1
+        }
+      ]
+    },
+    {
+      "country_code": "JO",
+      "country": "Jordan",
+      "status": "published",
+      "public_domains_found": 165,
+      "domains_measured": 161,
+      "share_measured_pct": 97.6,
+      "big3_us_networks_pct": 6.8,
+      "behind_cdn_pct": 1.2,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8934",
+          "network": "NITC National Information Technology Center",
+          "domains": 132,
+          "share_pct": 82.0
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 6,
+          "share_pct": 3.7
+        },
+        {
+          "rank": 3,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 4,
+          "share_pct": 2.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 3,
+          "share_pct": 1.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS51167",
+          "network": "CONTABO Contabo GmbH",
+          "domains": 3,
+          "share_pct": 1.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS8376",
+          "network": "Jordan Data Communications Company LLC",
+          "domains": 2,
+          "share_pct": 1.2
+        },
+        {
+          "rank": 7,
+          "asn": "AS9038",
+          "network": "BAT-AS9038 Al Bahrainia al Urdunia Liltaknia Wa Alitisalat Plc. Co",
+          "domains": 2,
+          "share_pct": 1.2
+        },
+        {
+          "rank": 8,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 1,
+          "share_pct": 0.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS22611",
+          "network": "InMotion Hosting, Inc.",
+          "domains": 1,
+          "share_pct": 0.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 1,
+          "share_pct": 0.6
+        }
+      ]
+    },
+    {
+      "country_code": "PT",
+      "country": "Portugal",
+      "status": "published",
+      "public_domains_found": 188,
+      "domains_measured": 151,
+      "share_measured_pct": 80.3,
+      "big3_us_networks_pct": 17.9,
+      "behind_cdn_pct": 4.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 19,
+          "share_pct": 12.6
+        },
+        {
+          "rank": 2,
+          "asn": "AS15525",
+          "network": "SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.",
+          "domains": 18,
+          "share_pct": 11.9
+        },
+        {
+          "rank": 3,
+          "asn": "AS24768",
+          "network": "ALMOUROLTEC ALMOUROLTEC SERVICOS DE INFORMATICA E INTERNET LDA",
+          "domains": 16,
+          "share_pct": 10.6
+        },
+        {
+          "rank": 4,
+          "asn": "AS12353",
+          "network": "Communicacoes Pessoais S.A.",
+          "domains": 12,
+          "share_pct": 7.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS1930",
+          "network": "RCCN Fundacao para a Ciencia e a Tecnologia, I.P.",
+          "domains": 12,
+          "share_pct": 7.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS34762",
+          "network": "COMBELL-AS Combell NV",
+          "domains": 11,
+          "share_pct": 7.3
+        },
+        {
+          "rank": 7,
+          "asn": "AS3243",
+          "network": "SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.",
+          "domains": 7,
+          "share_pct": 4.6
+        },
+        {
+          "rank": 8,
+          "asn": "AS202277",
+          "network": "pt-sge-asn Secretaria-Geral do Governo",
+          "domains": 5,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS207731",
+          "network": "DiamWall DIAMWALL, LDA",
+          "domains": 5,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS35822",
+          "network": "CEGER-AS CEGER",
+          "domains": 5,
+          "share_pct": 3.3
+        }
+      ]
+    },
+    {
+      "country_code": "RU",
+      "country": "Russia",
+      "status": "published",
+      "public_domains_found": 156,
+      "domains_measured": 150,
+      "share_measured_pct": 96.2,
+      "big3_us_networks_pct": 0.0,
+      "behind_cdn_pct": 0.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS43797",
+          "network": "RSNET2-AS The Federal Guard Service of the Russian Federation",
+          "domains": 31,
+          "share_pct": 20.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS12389",
+          "network": "ROSTELECOM-AS PJSC Rostelecom",
+          "domains": 22,
+          "share_pct": 14.7
+        },
+        {
+          "rank": 3,
+          "asn": "AS8291",
+          "network": "RSNET-AS The Federal Guard Service of the Russian Federation",
+          "domains": 22,
+          "share_pct": 14.7
+        },
+        {
+          "rank": 4,
+          "asn": "AS209030",
+          "network": "KL-KDP AO Kaspersky Lab",
+          "domains": 10,
+          "share_pct": 6.7
+        },
+        {
+          "rank": 5,
+          "asn": "AS196747",
+          "network": "Electronic-government PJSC Rostelecom",
+          "domains": 6,
+          "share_pct": 4.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS43298",
+          "network": "StormNetworks Storm Networks LLC",
+          "domains": 3,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS49186",
+          "network": "VOSKHOD-AS Federal State Institution Research and Development Institute \"Voskhod\", FGAU",
+          "domains": 3,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS199922",
+          "network": "PFR-AS PENSION AND SOCIAL INSURANCE FUND OF THE RUSSIAN FEDERATION",
+          "domains": 2,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS3267",
+          "network": "niks SCIENTIFIC RESEARCH INSTITUTE FOR SYSTEM ANALYSIS OF THE NATIONAL RESEARCH CENTRE \"KURCHATOV INSTITUTE\"",
+          "domains": 2,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS34879",
+          "network": "CCT-AS OOO \"Sovremennye setevye tekhnologii\"",
+          "domains": 2,
+          "share_pct": 1.3
+        }
+      ]
+    },
+    {
+      "country_code": "LV",
+      "country": "Latvia",
+      "status": "published",
+      "public_domains_found": 148,
+      "domains_measured": 147,
+      "share_measured_pct": 99.3,
+      "big3_us_networks_pct": 2.0,
+      "behind_cdn_pct": 0.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8194",
+          "network": "VITA VAS \"Latvijas Valsts radio un televizijas centrs\"",
+          "domains": 107,
+          "share_pct": 72.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS34073",
+          "network": "ACAD-NET LR Izglitibas un zinatnes ministrija",
+          "domains": 8,
+          "share_pct": 5.4
+        },
+        {
+          "rank": 3,
+          "asn": "AS201547",
+          "network": "LNB National Library of Latvia",
+          "domains": 5,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS12578",
+          "network": "APOLLO-AS SIA Tet",
+          "domains": 3,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 3,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS210213",
+          "network": "STATE-ICT-AS VAS \"Latvijas Valsts radio un televizijas centrs\"",
+          "domains": 3,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 2,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 8,
+          "asn": "AS2588",
+          "network": "LATNET-AS SIA \"BITE Latvija\"",
+          "domains": 2,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 9,
+          "asn": "AS43513",
+          "network": "NANO-AS Sia Nano IT",
+          "domains": 2,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 10,
+          "asn": "AS5538",
+          "network": "SigmaNet-NIC Institute of Mathematics and Computer Science of University of Latvia",
+          "domains": 2,
+          "share_pct": 1.4
+        }
+      ]
+    },
+    {
+      "country_code": "IT",
+      "country": "Italy",
+      "status": "published",
+      "public_domains_found": 239,
+      "domains_measured": 142,
+      "share_measured_pct": 59.4,
+      "big3_us_networks_pct": 19.0,
+      "behind_cdn_pct": 23.9,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS20746",
+          "network": "ASN-IDC Telecom Italia S.p.A.",
+          "domains": 30,
+          "share_pct": 21.1
+        },
+        {
+          "rank": 2,
+          "asn": "AS20940",
+          "network": "AKAMAI-ASN1 Akamai International B.V.",
+          "domains": 25,
+          "share_pct": 17.6
+        },
+        {
+          "rank": 3,
+          "asn": "AS30722",
+          "network": "VODAFONE-IT-ASN Fastweb SpA",
+          "domains": 14,
+          "share_pct": 9.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 12,
+          "share_pct": 8.5
+        },
+        {
+          "rank": 5,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 8,
+          "share_pct": 5.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 7,
+          "share_pct": 4.9
+        },
+        {
+          "rank": 7,
+          "asn": "AS12874",
+          "network": "FASTWEB Fastweb SpA",
+          "domains": 6,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 8,
+          "asn": "AS31034",
+          "network": "ARUBA-ASN Aruba S.p.A.",
+          "domains": 6,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 9,
+          "asn": "AS25569",
+          "network": "INFOCAMERE-AS InfoCamere SCpA",
+          "domains": 5,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 10,
+          "asn": "AS12637",
+          "network": "SEEWEB SEEWEB s.r.l.",
+          "domains": 4,
+          "share_pct": 2.8
+        }
+      ]
+    },
+    {
+      "country_code": "SV",
+      "country": "El Salvador",
+      "status": "published",
+      "public_domains_found": 156,
+      "domains_measured": 140,
+      "share_measured_pct": 89.7,
+      "big3_us_networks_pct": 79.3,
+      "behind_cdn_pct": 65.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 105,
+          "share_pct": 75.0
+        },
+        {
+          "rank": 2,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 5,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 3,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 4,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 4,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS14754",
+          "network": "TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",
+          "domains": 3,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 6,
+          "asn": "AS14618",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 7,
+          "asn": "AS16592",
+          "network": "ICOMSA S.A. de C.V.",
+          "domains": 2,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 8,
+          "asn": "AS27903",
+          "network": "DIGICEL S.A. DE C.V.",
+          "domains": 2,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 9,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 1,
+          "share_pct": 0.7
+        },
+        {
+          "rank": 10,
+          "asn": "AS142052",
+          "network": "Mempool Space K.K.",
+          "domains": 1,
+          "share_pct": 0.7
+        }
+      ]
+    },
+    {
+      "country_code": "MM",
+      "country": "Myanmar",
+      "status": "published",
+      "public_domains_found": 148,
+      "domains_measured": 136,
+      "share_measured_pct": 91.9,
+      "big3_us_networks_pct": 23.5,
+      "behind_cdn_pct": 14.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS136465",
+          "network": "Dept. of Information Technology & Cyber Security",
+          "domains": 48,
+          "share_pct": 35.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 31,
+          "share_pct": 22.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS9988",
+          "network": "Myanma Posts and Telecommunications",
+          "domains": 20,
+          "share_pct": 14.7
+        },
+        {
+          "rank": 4,
+          "asn": "AS135161",
+          "network": "GMO-Z com NetDesign Holdings Co., Ltd.",
+          "domains": 10,
+          "share_pct": 7.4
+        },
+        {
+          "rank": 5,
+          "asn": "AS135149",
+          "network": "Myanmar Technology Gateway Co., Ltd",
+          "domains": 3,
+          "share_pct": 2.2
+        },
+        {
+          "rank": 6,
+          "asn": "AS138166",
+          "network": "MaxxB Fiber Internet",
+          "domains": 2,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 2,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS30148",
+          "network": "Sucuri",
+          "domains": 2,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 9,
+          "asn": "AS63949",
+          "network": "Akamai Connected Cloud",
+          "domains": 2,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 10,
+          "asn": "AS134739",
+          "network": "AGB Communication Co., Ltd",
+          "domains": 1,
+          "share_pct": 0.7
+        }
+      ]
+    },
+    {
+      "country_code": "PA",
+      "country": "Panama",
+      "status": "published",
+      "public_domains_found": 140,
+      "domains_measured": 136,
+      "share_measured_pct": 97.1,
+      "big3_us_networks_pct": 13.2,
+      "behind_cdn_pct": 8.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS52336",
+          "network": "Autoridad Nacional para la Innovacion Gubernamental",
+          "domains": 53,
+          "share_pct": 39.0
+        },
+        {
+          "rank": 2,
+          "asn": "AS11556",
+          "network": "Cable & Wireless Panama",
+          "domains": 17,
+          "share_pct": 12.5
+        },
+        {
+          "rank": 3,
+          "asn": "AS18809",
+          "network": "Cable Onda",
+          "domains": 13,
+          "share_pct": 9.6
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 9,
+          "share_pct": 6.6
+        },
+        {
+          "rank": 5,
+          "asn": "AS19551",
+          "network": "Incapsula Inc",
+          "domains": 9,
+          "share_pct": 6.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS25773",
+          "network": "RADWARE INC.",
+          "domains": 4,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 7,
+          "asn": "AS52468",
+          "network": "UFINET PANAMA S.A.",
+          "domains": 4,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 8,
+          "asn": "AS262218",
+          "network": "Servicios de Tecnologias de Informacion de Mision Critica, S.A.",
+          "domains": 3,
+          "share_pct": 2.2
+        },
+        {
+          "rank": 9,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 3,
+          "share_pct": 2.2
+        },
+        {
+          "rank": 10,
+          "asn": "AS14618",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 1.5
+        }
+      ]
+    },
+    {
+      "country_code": "ES",
+      "country": "Spain",
+      "status": "published",
+      "public_domains_found": 198,
+      "domains_measured": 134,
+      "share_measured_pct": 67.7,
+      "big3_us_networks_pct": 23.1,
+      "behind_cdn_pct": 25.4,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS200521",
+          "network": "SEAP-AGE Ministerio de Transformacion Digital y de la Funcion Publica",
+          "domains": 61,
+          "share_pct": 45.5
+        },
+        {
+          "rank": 2,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 26,
+          "share_pct": 19.4
+        },
+        {
+          "rank": 3,
+          "asn": "AS19551",
+          "network": "Incapsula Inc",
+          "domains": 7,
+          "share_pct": 5.2
+        },
+        {
+          "rank": 4,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 5,
+          "share_pct": 3.7
+        },
+        {
+          "rank": 5,
+          "asn": "AS8560",
+          "network": "IONOS-AS IONOS SE",
+          "domains": 5,
+          "share_pct": 3.7
+        },
+        {
+          "rank": 6,
+          "asn": "AS3352",
+          "network": "Telefonica_de_EspaNa TELEFONICA DE ESPANA S.A.U.",
+          "domains": 4,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 3,
+          "share_pct": 2.2
+        },
+        {
+          "rank": 8,
+          "asn": "AS12479",
+          "network": "UNI2-AS Orange Espagne SA",
+          "domains": 2,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 9,
+          "asn": "AS3324",
+          "network": "AS3324_FUJITSU_SPAIN Fujitsu Technology Solutions, S.A.",
+          "domains": 2,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 10,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 2,
+          "share_pct": 1.5
+        }
+      ]
+    },
+    {
+      "country_code": "IQ",
+      "country": "Iraq",
+      "status": "published",
+      "public_domains_found": 137,
+      "domains_measured": 133,
+      "share_measured_pct": 97.1,
+      "big3_us_networks_pct": 57.1,
+      "behind_cdn_pct": 28.6,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 71,
+          "share_pct": 53.4
+        },
+        {
+          "rank": 2,
+          "asn": "AS216346",
+          "network": "INDC General Secretariat of the council of Ministers",
+          "domains": 23,
+          "share_pct": 17.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 8,
+          "share_pct": 6.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 4,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 3,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 6,
+          "asn": "AS14618",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS19318",
+          "network": "Interserver, Inc",
+          "domains": 2,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 9,
+          "asn": "AS22612",
+          "network": "Namecheap, Inc.",
+          "domains": 2,
+          "share_pct": 1.5
+        },
+        {
+          "rank": 10,
+          "asn": "AS13335",
+          "network": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "domains": 1,
+          "share_pct": 0.8
+        }
+      ]
+    },
+    {
+      "country_code": "IL",
+      "country": "Israel",
+      "status": "published",
+      "public_domains_found": 139,
+      "domains_measured": 115,
+      "share_measured_pct": 82.7,
+      "big3_us_networks_pct": 10.4,
+      "behind_cdn_pct": 13.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8867",
+          "network": "Israel",
+          "domains": 65,
+          "share_pct": 56.5
+        },
+        {
+          "rank": 2,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 8,
+          "share_pct": 7.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS48851",
+          "network": "radware Radware Ltd",
+          "domains": 7,
+          "share_pct": 6.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 6,
+          "share_pct": 5.2
+        },
+        {
+          "rank": 5,
+          "asn": "AS34309",
+          "network": "LINK11 Link11 GmbH",
+          "domains": 4,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 6,
+          "asn": "AS8551",
+          "network": "BEZEQ-INTERNATIONAL-AS Bezeq International Ltd.",
+          "domains": 4,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS12400",
+          "network": "PARTNER-AS Partner Communications Ltd.",
+          "domains": 3,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 8,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 3,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS14340",
+          "network": "Salesforce.com, Inc.",
+          "domains": 2,
+          "share_pct": 1.7
+        },
+        {
+          "rank": 10,
+          "asn": "AS1680",
+          "network": "Cellcom Fixed Line Communication L.P",
+          "domains": 2,
+          "share_pct": 1.7
+        }
+      ]
+    },
+    {
+      "country_code": "LB",
+      "country": "Lebanon",
+      "status": "published",
+      "public_domains_found": 106,
+      "domains_measured": 101,
+      "share_measured_pct": 95.3,
+      "big3_us_networks_pct": 34.7,
+      "behind_cdn_pct": 27.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 31,
+          "share_pct": 30.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS42003",
+          "network": "OGERONET OGERO",
+          "domains": 16,
+          "share_pct": 15.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS9051",
+          "network": "IncoNet Data Management sal",
+          "domains": 7,
+          "share_pct": 6.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 6,
+          "share_pct": 5.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 4,
+          "share_pct": 4.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS39010",
+          "network": "TERRANET-AS TerraNet sal",
+          "domains": 4,
+          "share_pct": 4.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS42020",
+          "network": "LibanTelecom OGERO",
+          "domains": 4,
+          "share_pct": 4.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS60524",
+          "network": "LAF1 Lebanese Armed Forces",
+          "domains": 3,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 9,
+          "asn": "AS15169",
+          "network": "Google LLC",
+          "domains": 2,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 10,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 2.0
+        }
+      ]
+    },
+    {
+      "country_code": "TN",
+      "country": "Tunisia",
+      "status": "published",
+      "public_domains_found": 183,
+      "domains_measured": 100,
+      "share_measured_pct": 54.6,
+      "big3_us_networks_pct": 1.0,
+      "behind_cdn_pct": 0.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS31245",
+          "network": "Agence Tunisienne Internet - ATI - Agence Tunisienne Internet",
+          "domains": 54,
+          "share_pct": 54.0
+        },
+        {
+          "rank": 2,
+          "asn": "AS2609",
+          "network": "IDDQD-AS",
+          "domains": 17,
+          "share_pct": 17.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS37705",
+          "network": "TOPNET",
+          "domains": 17,
+          "share_pct": 17.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS5438",
+          "network": "ATI-TN Agence Tunisienne d'Internet",
+          "domains": 3,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS2609",
+          "network": "TN-BB-AS Tunisia BackBone AS",
+          "domains": 2,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 1,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS31245",
+          "network": "ATI-ISP",
+          "domains": 1,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 8,
+          "asn": "AS329186",
+          "network": "FOCUS TECHNOLOGY SOLUTIONS",
+          "domains": 1,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 9,
+          "asn": "AS329268",
+          "network": "STE SAFOZI",
+          "domains": 1,
+          "share_pct": 1.0
+        },
+        {
+          "rank": 10,
+          "asn": "AS37709",
+          "network": "Cloud-Temple",
+          "domains": 1,
+          "share_pct": 1.0
+        }
+      ]
+    },
+    {
+      "country_code": "OM",
+      "country": "Oman",
+      "status": "published",
+      "public_domains_found": 100,
+      "domains_measured": 95,
+      "share_measured_pct": 95.0,
+      "big3_us_networks_pct": 4.2,
+      "behind_cdn_pct": 2.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS201684",
+          "network": "ODPASN Oman Data Park SAOC",
+          "domains": 34,
+          "share_pct": 35.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS28885",
+          "network": "OMANTEL-NAP-AS Oman Telecommunications Company (S.A.O.G)",
+          "domains": 23,
+          "share_pct": 24.2
+        },
+        {
+          "rank": 3,
+          "asn": "AS50010",
+          "network": "Nawras-AS Omani Qatari Telecommunication Company SAOC",
+          "domains": 9,
+          "share_pct": 9.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS54253",
+          "network": "Oracle Corporation",
+          "domains": 9,
+          "share_pct": 9.5
+        },
+        {
+          "rank": 5,
+          "asn": "AS15679",
+          "network": "CIS Ministry of Transport, Communication, and Information Technology",
+          "domains": 5,
+          "share_pct": 5.3
+        },
+        {
+          "rank": 6,
+          "asn": "AS204170",
+          "network": "awasr Awaser Oman LLC",
+          "domains": 4,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 7,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 3,
+          "share_pct": 3.2
+        },
+        {
+          "rank": 8,
+          "asn": "AS207865",
+          "network": "pasi Social Protection Fund",
+          "domains": 2,
+          "share_pct": 2.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 1,
+          "share_pct": 1.1
+        },
+        {
+          "rank": 10,
+          "asn": "AS202655",
+          "network": "moe Ministry of Education (MOE)",
+          "domains": 1,
+          "share_pct": 1.1
+        }
+      ]
+    },
+    {
+      "country_code": "KZ",
+      "country": "Kazakhstan",
+      "status": "published",
+      "public_domains_found": 91,
+      "domains_measured": 85,
+      "share_measured_pct": 93.4,
+      "big3_us_networks_pct": 3.5,
+      "behind_cdn_pct": 2.4,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS15549",
+          "network": "National Information Technologies Joint-Stock Company",
+          "domains": 38,
+          "share_pct": 44.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS9198",
+          "network": "KAZTELECOM-AS JSC Kazakhtelecom",
+          "domains": 11,
+          "share_pct": 12.9
+        },
+        {
+          "rank": 3,
+          "asn": "AS48716",
+          "network": "PSKZ-ALA PS Internet Company LLP",
+          "domains": 7,
+          "share_pct": 8.2
+        },
+        {
+          "rank": 4,
+          "asn": "AS41798",
+          "network": "TTC-AS JSC Transtelecom",
+          "domains": 5,
+          "share_pct": 5.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS214839",
+          "network": "efc-kz-as JSC \"Center for Electronic Finance\"",
+          "domains": 4,
+          "share_pct": 4.7
+        },
+        {
+          "rank": 6,
+          "asn": "AS202958",
+          "network": "Hoster-ALM LLP \"Kompaniya Hoster.KZ\"",
+          "domains": 3,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS25548",
+          "network": "Telecom LLP",
+          "domains": 3,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 2,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 9,
+          "asn": "AS205516",
+          "network": "NLS-ASTANA NLS ASTANA LLP",
+          "domains": 2,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 10,
+          "asn": "AS50482",
+          "network": "KAZAKHTELECOM-AS JSC Kazakhtelecom",
+          "domains": 2,
+          "share_pct": 2.4
+        }
+      ]
+    },
+    {
+      "country_code": "MA",
+      "country": "Morocco",
+      "status": "published",
+      "public_domains_found": 104,
+      "domains_measured": 84,
+      "share_measured_pct": 80.8,
+      "big3_us_networks_pct": 31.0,
+      "behind_cdn_pct": 20.2,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 23,
+          "share_pct": 27.4
+        },
+        {
+          "rank": 2,
+          "asn": "AS6713",
+          "network": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM",
+          "domains": 17,
+          "share_pct": 20.2
+        },
+        {
+          "rank": 3,
+          "asn": "AS328066",
+          "network": "MEDAFRICA SYSTEMS",
+          "domains": 9,
+          "share_pct": 10.7
+        },
+        {
+          "rank": 4,
+          "asn": "AS328709",
+          "network": "UM6P - Universite Mohammed VI POLYTECHNIQUE - UM6P",
+          "domains": 5,
+          "share_pct": 6.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS36884",
+          "network": "Wana Corporate",
+          "domains": 5,
+          "share_pct": 6.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS36925",
+          "network": "MEDITELECOM",
+          "domains": 4,
+          "share_pct": 4.8
+        },
+        {
+          "rank": 7,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 3,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 8,
+          "asn": "AS30983",
+          "network": "CNRST (Centre National pour la Recherche Scientifique et Technique)",
+          "domains": 3,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 3,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 2,
+          "share_pct": 2.4
+        }
+      ]
+    },
+    {
+      "country_code": "BH",
+      "country": "Bahrain",
+      "status": "published",
+      "public_domains_found": 84,
+      "domains_measured": 76,
+      "share_measured_pct": 90.5,
+      "big3_us_networks_pct": 82.9,
+      "behind_cdn_pct": 5.3,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 61,
+          "share_pct": 80.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS35019",
+          "network": "BIX-AS Bahrain Internet Exchange",
+          "domains": 9,
+          "share_pct": 11.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS48109",
+          "network": "CIO-AS Information and eGovernment Authority",
+          "domains": 3,
+          "share_pct": 3.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 1,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS16509",
+          "network": "AMAZON-02 - Amazon.com, Inc., US",
+          "domains": 1,
+          "share_pct": 1.3
+        },
+        {
+          "rank": 6,
+          "asn": "AS34119",
+          "network": "WILDCARD-AS Wildcard UK Limited",
+          "domains": 1,
+          "share_pct": 1.3
+        }
+      ]
+    },
+    {
+      "country_code": "QA",
+      "country": "Qatar",
+      "status": "published",
+      "public_domains_found": 83,
+      "domains_measured": 71,
+      "share_measured_pct": 85.5,
+      "big3_us_networks_pct": 47.9,
+      "behind_cdn_pct": 2.8,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 32,
+          "share_pct": 45.1
+        },
+        {
+          "rank": 2,
+          "asn": "AS8781",
+          "network": "QA-ISP Ooredoo Q.S.C.",
+          "domains": 30,
+          "share_pct": 42.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 3,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 2,
+          "share_pct": 2.8
+        },
+        {
+          "rank": 5,
+          "asn": "AS211559",
+          "network": "vodafoneqa-ISP Vodafone Qatar P.Q.S.C",
+          "domains": 1,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 6,
+          "asn": "AS30148",
+          "network": "Sucuri",
+          "domains": 1,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 7,
+          "asn": "AS42298",
+          "network": "GCC-MPLS-peering Ooredoo Q.S.C.",
+          "domains": 1,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 8,
+          "asn": "AS47901",
+          "network": "Meeza MEEZA QSTP-LLC",
+          "domains": 1,
+          "share_pct": 1.4
+        }
+      ]
+    },
+    {
+      "country_code": "RO",
+      "country": "Romania",
+      "status": "published",
+      "public_domains_found": 78,
+      "domains_measured": 71,
+      "share_measured_pct": 91.0,
+      "big3_us_networks_pct": 4.2,
+      "behind_cdn_pct": 4.2,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS31313",
+          "network": "STS Serviciul de Telecomunicatii Speciale",
+          "domains": 52,
+          "share_pct": 73.2
+        },
+        {
+          "rank": 2,
+          "asn": "AS2614",
+          "network": "RoEduNet Agentia de Administrare a Retelei Nationale de Informatica pentru Educatie si Cercetare",
+          "domains": 3,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 3,
+          "asn": "AS31313",
+          "network": "STS - Serviciul de Telecomunicatii Speciale, RO",
+          "domains": 3,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 4,
+          "asn": "AS51970",
+          "network": "UEFISCDI Unitatea Executiva pentru Finantarea Invatamantului Superior a Cercetarii Dezvoltarii si Inovarii",
+          "domains": 3,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 5,
+          "asn": "AS12302",
+          "network": "Vodafone_Ro Vodafone Romania S.A.",
+          "domains": 1,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 6,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 1,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 7,
+          "asn": "AS14618",
+          "network": "Amazon.com, Inc.",
+          "domains": 1,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 8,
+          "asn": "AS209242",
+          "network": "CLOUDFLARESPECTRUM Cloudflare London, LLC",
+          "domains": 1,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 9,
+          "asn": "AS20929",
+          "network": "The Information Technology Division",
+          "domains": 1,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 10,
+          "asn": "AS211462",
+          "network": "GHT-NET Andrei Tiberiu Holt",
+          "domains": 1,
+          "share_pct": 1.4
+        }
+      ]
+    },
+    {
+      "country_code": "HN",
+      "country": "Honduras",
+      "status": "published",
+      "public_domains_found": 77,
+      "domains_measured": 71,
+      "share_measured_pct": 92.2,
+      "big3_us_networks_pct": 19.7,
+      "behind_cdn_pct": 11.3,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS46606",
+          "network": "Unified Layer",
+          "domains": 14,
+          "share_pct": 19.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS7727",
+          "network": "Hondutel",
+          "domains": 12,
+          "share_pct": 16.9
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 7,
+          "share_pct": 9.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS14754",
+          "network": "TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",
+          "domains": 6,
+          "share_pct": 8.5
+        },
+        {
+          "rank": 5,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 6,
+          "share_pct": 8.5
+        },
+        {
+          "rank": 6,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 4,
+          "share_pct": 5.6
+        },
+        {
+          "rank": 7,
+          "asn": "AS19551",
+          "network": "Incapsula Inc",
+          "domains": 3,
+          "share_pct": 4.2
+        },
+        {
+          "rank": 8,
+          "asn": "AS19871",
+          "network": "Network Solutions, LLC",
+          "domains": 2,
+          "share_pct": 2.8
+        },
+        {
+          "rank": 9,
+          "asn": "AS136907",
+          "network": "HUAWEI CLOUDS",
+          "domains": 1,
+          "share_pct": 1.4
+        },
+        {
+          "rank": 10,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 1,
+          "share_pct": 1.4
+        }
+      ]
+    },
+    {
+      "country_code": "KW",
+      "country": "Kuwait",
+      "status": "published",
+      "public_domains_found": 70,
+      "domains_measured": 64,
+      "share_measured_pct": 91.4,
+      "big3_us_networks_pct": 35.9,
+      "behind_cdn_pct": 10.9,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS21050",
+          "network": "FAST-TELCO Fast Communication Company Ltd",
+          "domains": 13,
+          "share_pct": 20.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 12,
+          "share_pct": 18.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 6,
+          "share_pct": 9.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 5,
+          "share_pct": 7.8
+        },
+        {
+          "rank": 5,
+          "asn": "AS3225",
+          "network": "Gulfnet-Kuwait GULFNET COMMUNICATIONS CO. WLL",
+          "domains": 5,
+          "share_pct": 7.8
+        },
+        {
+          "rank": 6,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 4,
+          "share_pct": 6.2
+        },
+        {
+          "rank": 7,
+          "asn": "AS20940",
+          "network": "AKAMAI-ASN1 Akamai International B.V.",
+          "domains": 2,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS29357",
+          "network": "WATANIYATELECOM-AS NATIONAL MOBILE TELECOMMUNICATIONS COMPANY K.S.C.P.",
+          "domains": 2,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS30148",
+          "network": "Sucuri",
+          "domains": 2,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 10,
+          "asn": "AS9155",
+          "network": "Qnet Quality Net General Trading & Contracting Company",
+          "domains": 2,
+          "share_pct": 3.1
+        }
+      ]
+    },
+    {
+      "country_code": "IE",
+      "country": "Ireland",
+      "status": "published",
+      "public_domains_found": 67,
+      "domains_measured": 63,
+      "share_measured_pct": 94.0,
+      "big3_us_networks_pct": 71.4,
+      "behind_cdn_pct": 42.9,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 38,
+          "share_pct": 60.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS63949",
+          "network": "Akamai Connected Cloud",
+          "domains": 6,
+          "share_pct": 9.5
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 4,
+          "share_pct": 6.3
+        },
+        {
+          "rank": 4,
+          "asn": "AS15806",
+          "network": "ORG-IG30-RIPE Irish Government",
+          "domains": 4,
+          "share_pct": 6.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS51677",
+          "network": "HETG-AS Hibernia Services Limited",
+          "domains": 3,
+          "share_pct": 4.8
+        },
+        {
+          "rank": 6,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 3,
+          "share_pct": 4.8
+        },
+        {
+          "rank": 7,
+          "asn": "AS15430",
+          "network": "UNSPECIFIED - European Dynamics S.A., GR",
+          "domains": 1,
+          "share_pct": 1.6
+        },
+        {
+          "rank": 8,
+          "asn": "AS39122",
+          "network": "BLACKNIGHT-AS Blacknight Internet Solutions Limited",
+          "domains": 1,
+          "share_pct": 1.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS49127",
+          "network": "ASIMO-AS Asimo Networks B.V.",
+          "domains": 1,
+          "share_pct": 1.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS54113",
+          "network": "Fastly, Inc.",
+          "domains": 1,
+          "share_pct": 1.6
+        }
+      ]
+    },
+    {
+      "country_code": "NI",
+      "country": "Nicaragua",
+      "status": "published",
+      "public_domains_found": 74,
+      "domains_measured": 58,
+      "share_measured_pct": 78.4,
+      "big3_us_networks_pct": 20.7,
+      "behind_cdn_pct": 12.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 10,
+          "share_pct": 17.2
+        },
+        {
+          "rank": 2,
+          "asn": "AS267797",
+          "network": "EMPRESA NACIONAL DE TRANSMISION ELECTRICA (ENATREL)",
+          "domains": 9,
+          "share_pct": 15.5
+        },
+        {
+          "rank": 3,
+          "asn": "AS263765",
+          "network": "XINWEI INTELCOM.NIC, S.A.",
+          "domains": 7,
+          "share_pct": 12.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS14754",
+          "network": "TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",
+          "domains": 6,
+          "share_pct": 10.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS27742",
+          "network": "Amnet Telecomunicaciones S.A.",
+          "domains": 5,
+          "share_pct": 8.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS23352",
+          "network": "DEFT.COM",
+          "domains": 2,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 7,
+          "asn": "AS25607",
+          "network": "IBW Communications",
+          "domains": 2,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 8,
+          "asn": "AS32475",
+          "network": "Internap Holding LLC",
+          "domains": 2,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 9,
+          "asn": "AS398101",
+          "network": "GoDaddy.com, LLC",
+          "domains": 2,
+          "share_pct": 3.4
+        },
+        {
+          "rank": 10,
+          "asn": "AS52468",
+          "network": "UFINET PANAMA S.A.",
+          "domains": 2,
+          "share_pct": 3.4
+        }
+      ]
+    },
+    {
+      "country_code": "LA",
+      "country": "Laos",
+      "status": "published",
+      "public_domains_found": 63,
+      "domains_measured": 56,
+      "share_measured_pct": 88.9,
+      "big3_us_networks_pct": 12.5,
+      "behind_cdn_pct": 8.9,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS55508",
+          "network": "Lao National Internet Center (LANIC)",
+          "domains": 21,
+          "share_pct": 37.5
+        },
+        {
+          "rank": 2,
+          "asn": "AS135161",
+          "network": "GMO-Z com NetDesign Holdings Co., Ltd.",
+          "domains": 9,
+          "share_pct": 16.1
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 7,
+          "share_pct": 12.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS9873",
+          "network": "Lao Telecom Communication, LTC",
+          "domains": 4,
+          "share_pct": 7.1
+        },
+        {
+          "rank": 5,
+          "asn": "AS10226",
+          "network": "ETL Company Limited",
+          "domains": 2,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 6,
+          "asn": "AS140631",
+          "network": "Global Digital Management Solutions Co Ltd",
+          "domains": 2,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 7,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 2,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 8,
+          "asn": "AS131267",
+          "network": "Star Telecom",
+          "domains": 1,
+          "share_pct": 1.8
+        },
+        {
+          "rank": 9,
+          "asn": "AS135598",
+          "network": "SIBERFY (PRIVATE) LIMITED",
+          "domains": 1,
+          "share_pct": 1.8
+        },
+        {
+          "rank": 10,
+          "asn": "AS136907",
+          "network": "HUAWEI CLOUDS",
+          "domains": 1,
+          "share_pct": 1.8
+        }
+      ]
+    },
+    {
+      "country_code": "DZ",
+      "country": "Algeria",
+      "status": "published",
+      "public_domains_found": 54,
+      "domains_measured": 51,
+      "share_measured_pct": 94.4,
+      "big3_us_networks_pct": 0.0,
+      "behind_cdn_pct": 0.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS36947",
+          "network": "Telecom Algeria",
+          "domains": 39,
+          "share_pct": 76.5
+        },
+        {
+          "rank": 2,
+          "asn": "AS36947",
+          "network": "ALGTEL-AS",
+          "domains": 6,
+          "share_pct": 11.8
+        },
+        {
+          "rank": 3,
+          "asn": "AS3208",
+          "network": "Algerian Academic Research Network",
+          "domains": 2,
+          "share_pct": 3.9
+        },
+        {
+          "rank": 4,
+          "asn": "AS16214",
+          "network": "C.E.R.I.S.T.",
+          "domains": 1,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS327712",
+          "network": "Telecom Algeria",
+          "domains": 1,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS329494",
+          "network": "AYRADE",
+          "domains": 1,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS36891",
+          "network": "Icosnet SPA",
+          "domains": 1,
+          "share_pct": 2.0
+        }
+      ]
+    },
+    {
+      "country_code": "ZW",
+      "country": "Zimbabwe",
+      "status": "published",
+      "public_domains_found": 51,
+      "domains_measured": 49,
+      "share_measured_pct": 96.1,
+      "big3_us_networks_pct": 4.1,
+      "behind_cdn_pct": 4.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS37204",
+          "network": "Telone PVT Ltd",
+          "domains": 43,
+          "share_pct": 87.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 1,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS14670",
+          "network": "WHG-USE1 WHG Hosting Services Ltd",
+          "domains": 1,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 1,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS30148",
+          "network": "Sucuri",
+          "domains": 1,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS37153",
+          "network": "Xneelo (Pty) Ltd",
+          "domains": 1,
+          "share_pct": 2.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 1,
+          "share_pct": 2.0
+        }
+      ]
+    },
+    {
+      "country_code": "MO",
+      "country": "Macao",
+      "status": "published",
+      "public_domains_found": 107,
+      "domains_measured": 43,
+      "share_measured_pct": 40.2,
+      "big3_us_networks_pct": 2.3,
+      "behind_cdn_pct": 2.3,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS4609",
+          "network": "Companhia de Telecomunicacoes de Macau SARL",
+          "domains": 22,
+          "share_pct": 51.2
+        },
+        {
+          "rank": 2,
+          "asn": "AS134963",
+          "network": "Alibaba Cloud (Singapore) Private Limited",
+          "domains": 12,
+          "share_pct": 27.9
+        },
+        {
+          "rank": 3,
+          "asn": "AS133613",
+          "network": "MTel telecommunication company ltd.",
+          "domains": 4,
+          "share_pct": 9.3
+        },
+        {
+          "rank": 4,
+          "asn": "AS13335",
+          "network": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "domains": 1,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS136167",
+          "network": "CHINA TELECOM (MACAU) COMPANY LIMITED",
+          "domains": 1,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 6,
+          "asn": "AS24429",
+          "network": "Zhejiang Taobao Network Co.,Ltd",
+          "domains": 1,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 7,
+          "asn": "AS4609",
+          "network": "CTM-MO Companhia de Telecomunicacoes de Macau SARL",
+          "domains": 1,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS4609",
+          "network": "CTM-MO - Companhia de Telecomunicacoes de Macau SARL, MO",
+          "domains": 1,
+          "share_pct": 2.3
+        }
+      ]
+    },
+    {
+      "country_code": "IR",
+      "country": "Iran",
+      "status": "published",
+      "public_domains_found": 50,
+      "domains_measured": 43,
+      "share_measured_pct": 86.0,
+      "big3_us_networks_pct": 0.0,
+      "behind_cdn_pct": 0.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS58224",
+          "network": "TCI Iran Telecommunication Company PJS",
+          "domains": 10,
+          "share_pct": 23.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS205585",
+          "network": "ARVANCLOUD-CDN-IR Noyan Abr Arvan Co. ( Private Joint Stock)",
+          "domains": 5,
+          "share_pct": 11.6
+        },
+        {
+          "rank": 3,
+          "asn": "AS60148",
+          "network": "ITO-AS Iran Information Technology Company PJSC",
+          "domains": 5,
+          "share_pct": 11.6
+        },
+        {
+          "rank": 4,
+          "asn": "AS42337",
+          "network": "RESPINA-AS Respina Networks & Beyond PJSC",
+          "domains": 3,
+          "share_pct": 7.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS49972",
+          "network": "FANHAB NAMAVARAN e ASR e Novin Information Technology (FANHAB) , Private Joint-Stock Co",
+          "domains": 3,
+          "share_pct": 7.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS204213",
+          "network": "netmihan Netmihan Communication Company Ltd",
+          "domains": 2,
+          "share_pct": 4.7
+        },
+        {
+          "rank": 7,
+          "asn": "AS25184",
+          "network": "AFRANET Afranet",
+          "domains": 2,
+          "share_pct": 4.7
+        },
+        {
+          "rank": 8,
+          "asn": "AS60077",
+          "network": "AT-CLOUD Asre Dadeha Asiatech",
+          "domains": 2,
+          "share_pct": 4.7
+        },
+        {
+          "rank": 9,
+          "asn": "AS201634",
+          "network": "shetaban Mizban Dade Shetaban Co. (Ltd)",
+          "domains": 1,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS202468",
+          "network": "AbrArvan-AS Noyan Abr Arvan Co. ( Private Joint Stock)",
+          "domains": 1,
+          "share_pct": 2.3
+        }
+      ]
+    },
+    {
+      "country_code": "SK",
+      "country": "Slovakia",
+      "status": "published",
+      "public_domains_found": 57,
+      "domains_measured": 41,
+      "share_measured_pct": 71.9,
+      "big3_us_networks_pct": 0.0,
+      "behind_cdn_pct": 0.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS25373",
+          "network": "GOVSK-AS National Agency for Network and Electronic Services",
+          "domains": 41,
+          "share_pct": 100.0
+        }
+      ]
+    },
+    {
+      "country_code": "UZ",
+      "country": "Uzbekistan",
+      "status": "published",
+      "public_domains_found": 38,
+      "domains_measured": 36,
+      "share_measured_pct": 94.7,
+      "big3_us_networks_pct": 0.0,
+      "behind_cdn_pct": 0.0,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS48979",
+          "network": "UZINFOCOM DAVLAT AXBOROT TIZIMLARINI YARATISH VA QO`LLAB QUVATLASH BO`YICHA YAGONA INTEGRATOR-UZINFOCOM LLC",
+          "domains": 16,
+          "share_pct": 44.4
+        },
+        {
+          "rank": 2,
+          "asn": "AS8193",
+          "network": "BRM-AS \"Uzbektelekom\" Joint Stock Company",
+          "domains": 14,
+          "share_pct": 38.9
+        },
+        {
+          "rank": 3,
+          "asn": "AS202660",
+          "network": "BRM-DataCenter \"Uzbektelekom\" Joint Stock Company",
+          "domains": 6,
+          "share_pct": 16.7
+        }
+      ]
+    },
+    {
+      "country_code": "FJ",
+      "country": "Fiji",
+      "status": "published",
+      "public_domains_found": 40,
+      "domains_measured": 30,
+      "share_measured_pct": 75.0,
+      "big3_us_networks_pct": 6.7,
+      "behind_cdn_pct": 16.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS141470",
+          "network": "ITC Services",
+          "domains": 10,
+          "share_pct": 33.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS30148",
+          "network": "Sucuri",
+          "domains": 7,
+          "share_pct": 23.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS18501",
+          "network": "CyberCloud Professionals LLC",
+          "domains": 2,
+          "share_pct": 6.7
+        },
+        {
+          "rank": 4,
+          "asn": "AS26496",
+          "network": "GoDaddy.com, LLC",
+          "domains": 2,
+          "share_pct": 6.7
+        },
+        {
+          "rank": 5,
+          "asn": "AS31898",
+          "network": "Oracle Corporation",
+          "domains": 2,
+          "share_pct": 6.7
+        },
+        {
+          "rank": 6,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 7,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS32475",
+          "network": "Internap Holding LLC",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS46606",
+          "network": "Unified Layer",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 1,
+          "share_pct": 3.3
+        }
+      ]
+    },
+    {
+      "country_code": "LT",
+      "country": "Lithuania",
+      "status": "too_few_to_say",
+      "public_domains_found": 9,
+      "domains_measured": 8,
+      "share_measured_pct": 88.9
+    },
+    {
+      "country_code": "VE",
+      "country": "Venezuela",
+      "status": "too_few_to_say",
+      "public_domains_found": 6,
+      "domains_measured": 4,
+      "share_measured_pct": 66.7
+    },
+    {
+      "country_code": "BG",
+      "country": "Bulgaria",
+      "status": "too_few_to_say",
+      "public_domains_found": 3,
+      "domains_measured": 3,
+      "share_measured_pct": 100.0
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+country_code,country,status,public_domains_found,domains_measured,share_measured_pct,big3_us_networks_pct,behind_cdn_pct
+US,United States (.gov),published,10085,9732,96.5,46.9,31.4
+TH,Thailand,published,5912,5579,94.4,46.5,20.8
+CO,Colombia,published,2610,2494,95.6,65.1,7.1
+IN,India,published,2579,2323,90.1,10.8,2.3
+GB,United Kingdom,published,2250,2116,94.0,43.9,33.1
+MX,Mexico,published,2200,2005,91.1,14.7,11.2
+CN,China,published,3473,1957,56.3,0.1,0.0
+UA,Ukraine,published,2023,1941,95.9,62.1,42.2
+ID,Indonesia,published,1790,1705,95.3,29.0,20.5
+AR,Argentina,published,1861,1661,89.3,19.1,13.8
+TR,Turkey,published,1673,1553,92.8,3.3,2.4
+NP,Nepal,published,1159,1146,98.9,0.3,0.2
+BD,Bangladesh,published,1110,1038,93.5,15.5,9.9
+KR,South Korea,published,1129,1005,89.0,0.3,0.3
+PH,Philippines,published,987,919,93.1,54.3,30.4
+AT,Austria,published,958,902,94.2,41.2,1.4
+PE,Peru,published,1019,870,85.4,9.4,5.7
+EC,Ecuador,published,800,716,89.5,8.9,5.9
+AU,Australia,published,649,600,92.4,70.8,32.5
+MY,Malaysia,published,719,545,75.8,17.1,11.6
+NG,Nigeria,published,557,514,92.3,21.0,14.4
+PK,Pakistan,published,523,498,95.2,17.1,14.1
+VN,Vietnam,published,546,493,90.3,2.2,2.4
+KE,Kenya,published,442,417,94.3,8.4,8.6
+BR,Brazil,published,507,409,80.7,23.7,12.7
+DO,Dominican Republic,published,406,396,97.5,66.9,43.7
+PL,Poland,published,429,395,92.1,6.8,15.2
+NZ,New Zealand,published,431,388,90.0,51.3,40.7
+GR,Greece,published,414,386,93.2,38.1,11.1
+FR,France,published,425,360,84.7,6.1,13.6
+HK,Hong Kong,published,400,348,87.0,5.2,37.1
+AE,United Arab Emirates,published,362,318,87.8,24.2,13.5
+SG,Singapore,published,356,311,87.4,86.8,73.0
+CL,Chile,published,409,288,70.4,28.5,11.8
+LK,Sri Lanka,published,297,285,96.0,9.1,4.9
+CA,Canada,published,308,264,85.7,22.0,15.9
+GH,Ghana,published,270,261,96.7,4.6,0.8
+SA,Saudi Arabia,published,312,260,83.3,8.5,7.7
+ZA,South Africa,published,422,257,60.9,13.7,3.1
+EG,Egypt,published,270,242,89.6,23.1,6.6
+PY,Paraguay,published,257,242,94.2,13.2,10.7
+JP,Japan,published,526,241,45.8,29.0,16.6
+GT,Guatemala,published,244,238,97.5,38.2,29.4
+BO,Bolivia,published,249,220,88.4,16.8,9.1
+CR,Costa Rica,published,233,215,92.3,38.6,26.5
+MN,Mongolia,published,197,193,98.0,1.0,1.0
+TW,Taiwan,published,636,188,29.6,6.4,7.4
+CZ,Czechia,published,185,180,97.3,16.7,11.1
+CH,Switzerland,published,191,178,93.2,9.6,7.3
+KH,Cambodia,published,180,176,97.8,31.8,23.3
+JO,Jordan,published,165,161,97.6,6.8,1.2
+PT,Portugal,published,188,151,80.3,17.9,4.0
+RU,Russia,published,156,150,96.2,0.0,0.0
+LV,Latvia,published,148,147,99.3,2.0,0.0
+IT,Italy,published,239,142,59.4,19.0,23.9
+SV,El Salvador,published,156,140,89.7,79.3,65.7
+MM,Myanmar,published,148,136,91.9,23.5,14.7
+PA,Panama,published,140,136,97.1,13.2,8.1
+ES,Spain,published,198,134,67.7,23.1,25.4
+IQ,Iraq,published,137,133,97.1,57.1,28.6
+IL,Israel,published,139,115,82.7,10.4,13.0
+LB,Lebanon,published,106,101,95.3,34.7,27.7
+TN,Tunisia,published,183,100,54.6,1.0,0.0
+OM,Oman,published,100,95,95.0,4.2,2.1
+KZ,Kazakhstan,published,91,85,93.4,3.5,2.4
+MA,Morocco,published,104,84,80.8,31.0,20.2
+BH,Bahrain,published,84,76,90.5,82.9,5.3
+QA,Qatar,published,83,71,85.5,47.9,2.8
+RO,Romania,published,78,71,91.0,4.2,4.2
+HN,Honduras,published,77,71,92.2,19.7,11.3
+KW,Kuwait,published,70,64,91.4,35.9,10.9
+IE,Ireland,published,67,63,94.0,71.4,42.9
+NI,Nicaragua,published,74,58,78.4,20.7,12.1
+LA,Laos,published,63,56,88.9,12.5,8.9
+DZ,Algeria,published,54,51,94.4,0.0,0.0
+ZW,Zimbabwe,published,51,49,96.1,4.1,4.1
+MO,Macao,published,107,43,40.2,2.3,2.3
+IR,Iran,published,50,43,86.0,0.0,0.0
+SK,Slovakia,published,57,41,71.9,0.0,0.0
+UZ,Uzbekistan,published,38,36,94.7,0.0,0.0
+FJ,Fiji,published,40,30,75.0,6.7,16.7
+LT,Lithuania,too_few_to_say,9,8,88.9,,
+VE,Venezuela,too_few_to_say,6,4,66.7,,
+BG,Bulgaria,too_few_to_say,3,3,100.0,,
