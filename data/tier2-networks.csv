@@ -2,19 +2,19 @@ country_code,country,rank,asn,network,domains,share_of_measured_pct
 US,United States,1,AS13335,"Cloudflare, Inc.",3783,15.1
 US,United States,2,AS16509,"Amazon.com, Inc.",3368,13.4
 US,United States,3,AS14618,"Amazon.com, Inc.",1676,6.7
-US,United States,4,AS209242,"CLOUDFLARESPECTRUM Cloudflare London, LLC",1499,6.0
+US,United States,4,AS209242,"CLOUDFLARESPECTRUM Cloudflare London, LLC",1498,6.0
 US,United States,5,AS393775,"IP Pathways, LLC",1478,5.9
-US,United States,6,AS58182,wix_com Wix.com Ltd.,1088,4.3
+US,United States,6,AS58182,wix_com Wix.com Ltd.,1087,4.3
 US,United States,7,AS32244,"Liquid Web, L.L.C",878,3.5
-US,United States,8,AS8075,Microsoft Corporation,786,3.1
-US,United States,9,AS396982,Google LLC,769,3.1
+US,United States,8,AS8075,Microsoft Corporation,784,3.1
+US,United States,9,AS396982,Google LLC,768,3.1
 US,United States,10,AS53831,"Squarespace, Inc.",731,2.9
 FR,France,1,AS16276,OVH OVH SAS,6647,45.0
 FR,France,2,AS50474,O2SWITCH O2SWITCH SAS,1583,10.7
 FR,France,3,AS8560,IONOS-AS IONOS SE,619,4.2
 FR,France,4,AS13335,"Cloudflare, Inc.",505,3.4
 FR,France,5,AS12876,AS12876 Scaleway SAS,487,3.3
-FR,France,6,AS16509,"Amazon.com, Inc.",445,3.0
+FR,France,6,AS16509,"Amazon.com, Inc.",444,3.0
 FR,France,7,AS29222,Infomaniak-AS Infomaniak Network SA,370,2.5
 FR,France,8,AS29075,IELO IELO-LIAZO SERVICES SAS,284,1.9
 FR,France,9,AS197033,CPRO-AS KOESIO Networks SAS,222,1.5
@@ -191,11 +191,11 @@ ID,Indonesia,9,AS396982,Google LLC,19,1.3
 ID,Indonesia,10,AS133800,PT Biznet Gio Nusantara,17,1.2
 BE,Belgium,1,AS13335,"Cloudflare, Inc.",168,12.4
 BE,Belgium,2,AS42160,LCPDCO DC STAR nv,160,11.8
-BE,Belgium,3,AS34762,COMBELL-AS Combell NV,133,9.8
+BE,Belgium,3,AS34762,COMBELL-AS Combell NV,134,9.9
 BE,Belgium,4,AS16276,OVH OVH SAS,118,8.7
 BE,Belgium,5,AS59943,LEVEL27-AS Level 27 BVBA,94,6.9
 BE,Belgium,6,AS2611,BELNET BELNET,88,6.5
-BE,Belgium,7,AS15383,Paradigm,86,6.4
+BE,Belgium,7,AS15383,Paradigm,86,6.3
 BE,Belgium,8,AS16509,"Amazon.com, Inc.",53,3.9
 BE,Belgium,9,AS8075,Microsoft Corporation,38,2.8
 BE,Belgium,10,AS16326,SMALS-MVM SmalS vzw,33,2.4
@@ -221,13 +221,13 @@ KR,South Korea,9,AS38700,SMILESERV,27,2.3
 KR,South Korea,10,AS20473,"The Constant Company, LLC",16,1.4
 TR,Turkey,1,AS13335,"Cloudflare, Inc.",179,16.1
 TR,Turkey,2,AS42846,guzelhosting GNET Internet Telekomunikasyon A.S.,134,12.1
-TR,Turkey,3,AS9121,TTNet Turk Telekomunikasyon Anonim Sirketi,85,7.7
+TR,Turkey,3,AS9121,TTNet Turk Telekomunikasyon Anonim Sirketi,85,7.6
 TR,Turkey,4,AS34619,CIZGI CIZGI TELEKOMUNIKASYON ANONIM SIRKETI,60,5.4
-TR,Turkey,5,AS42807,AEROTEK-AS CIZGI TELEKOMUNIKASYON ANONIM SIRKETI,55,5.0
+TR,Turkey,5,AS42807,AEROTEK-AS CIZGI TELEKOMUNIKASYON ANONIM SIRKETI,55,4.9
 TR,Turkey,6,AS34984,TELLCOM-AS Superonline Iletisim Hizmetleri A.S.,47,4.2
 TR,Turkey,7,AS51559,NETINTERNET Netinternet Bilisim Teknolojileri AS,31,2.8
 TR,Turkey,8,AS211859,OZKULA Ozkula Internet Hizmetleri Tic. LTD. STI.,29,2.6
-TR,Turkey,9,AS47583,AS-HOSTINGER Hostinger Operations UAB,24,2.2
+TR,Turkey,9,AS47583,AS-HOSTINGER Hostinger Operations UAB,25,2.2
 TR,Turkey,10,AS24940,HETZNER-AS Hetzner Online GmbH,23,2.1
 PT,Portugal,1,AS24768,ALMOUROLTEC ALMOUROLTEC SERVICOS DE INFORMATICA E INTERNET LDA,227,21.2
 PT,Portugal,2,AS34762,COMBELL-AS Combell NV,88,8.2
@@ -369,14 +369,14 @@ NO,Norway,7,AS2116,GlobalConnect-AS2116 GLOBALCONNECT AS,27,4.2
 NO,Norway,8,AS31264,STIM-COMPUTING-AS ADVANIA NORGE AS,23,3.6
 NO,Norway,9,AS224,Sikt - Kunnskapssektorens Tjenesteleverandor,22,3.4
 NO,Norway,10,AS24940,HETZNER-AS Hetzner Online GmbH,19,3.0
-UA,Ukraine,1,AS13335,"Cloudflare, Inc.",104,18.1
+UA,Ukraine,1,AS13335,"Cloudflare, Inc.",104,18.0
 UA,Ukraine,2,AS200000,Ukraine-AS Hosting Ukraine LTD,103,17.9
 UA,Ukraine,3,AS24940,HETZNER-AS Hetzner Online GmbH,36,6.2
 UA,Ukraine,4,AS56851,VPS-UA-AS PE Skurykhin Mukola Volodumurovuch,28,4.9
 UA,Ukraine,5,AS25393,"MIROHOST Internet Invest, Ltd.",22,3.8
 UA,Ukraine,6,AS196645,HOSTPRO-AS HOSTPRO LAB LLC,19,3.3
-UA,Ukraine,7,AS396982,Google LLC,13,2.3
-UA,Ukraine,8,AS197695,"AS-REGRU ""Domain names registrar REG.RU"", Ltd",12,2.1
+UA,Ukraine,7,AS197695,"AS-REGRU ""Domain names registrar REG.RU"", Ltd",13,2.3
+UA,Ukraine,8,AS396982,Google LLC,13,2.3
 UA,Ukraine,9,AS58182,wix_com Wix.com Ltd.,12,2.1
 UA,Ukraine,10,AS47583,AS-HOSTINGER Hostinger Operations UAB,11,1.9
 RS,Serbia,1,AS24940,HETZNER-AS Hetzner Online GmbH,84,14.8
@@ -539,16 +539,6 @@ PK,Pakistan,7,AS7590,Commission on Science and Technology for,8,2.7
 PK,Pakistan,8,AS31898,Oracle Corporation,7,2.4
 PK,Pakistan,9,AS51167,CONTABO Contabo GmbH,6,2.0
 PK,Pakistan,10,AS16276,OVH OVH SAS,5,1.7
-ZA,South Africa,1,AS37153,Xneelo (Pty) Ltd,73,26.7
-ZA,South Africa,2,AS37611,AFRIHOST SP (PTY) LTD,33,12.1
-ZA,South Africa,3,AS13335,"Cloudflare, Inc.",29,10.6
-ZA,South Africa,4,AS327979,DIAMATRIX C.C,21,7.7
-ZA,South Africa,5,AS8075,Microsoft Corporation,13,4.8
-ZA,South Africa,6,AS16509,"Amazon.com, Inc.",12,4.4
-ZA,South Africa,7,AS3741,Dimension Data,8,2.9
-ZA,South Africa,8,AS24940,HETZNER-AS Hetzner Online GmbH,7,2.6
-ZA,South Africa,9,AS14061,"DigitalOcean, LLC",5,1.8
-ZA,South Africa,10,AS328364,Host Africa (Pty) Ltd,4,1.5
 UZ,Uzbekistan,1,AS8193,"BRM-AS ""Uzbektelekom"" Joint Stock Company",70,25.6
 UZ,Uzbekistan,2,AS48979,UZINFOCOM DAVLAT AXBOROT TIZIMLARINI YARATISH VA QO`LLAB QUVATLASH BO`YICHA YAGONA INTEGRATOR-UZINFOCOM LLC,34,12.5
 UZ,Uzbekistan,3,AS35326,"SUVAN-NET ""SUVAN NET"" LLC",32,11.7
@@ -559,16 +549,16 @@ UZ,Uzbekistan,7,AS202660,"BRM-DataCenter ""Uzbektelekom"" Joint Stock Company",1
 UZ,Uzbekistan,8,AS35682,BESTINTERNETSOLUTION-AS BEST INTERNET SOLUTION XK,12,4.4
 UZ,Uzbekistan,9,AS43060,IPLUS-AS IPLUS LLC,7,2.6
 UZ,Uzbekistan,10,AS212860,AIRNET-AS AIRNET llc,6,2.2
-LV,Latvia,1,AS8194,"VITA VAS ""Latvijas Valsts radio un televizijas centrs""",47,20.8
-LV,Latvia,2,AS13335,"Cloudflare, Inc.",39,17.3
-LV,Latvia,3,AS12578,APOLLO-AS SIA Tet,22,9.7
-LV,Latvia,4,AS43513,NANO-AS Sia Nano IT,12,5.3
-LV,Latvia,5,AS12443,Finance Department of Riga State City Municipality,9,4.0
-LV,Latvia,6,AS60781,LEASEWEB-NL-AMS-01 LeaseWeb Netherlands B.V.,9,4.0
-LV,Latvia,7,AS5518,TET_LV SIA Tet,8,3.5
-LV,Latvia,8,AS201547,LNB National Library of Latvia,7,3.1
-LV,Latvia,9,AS8075,Microsoft Corporation,7,3.1
-LV,Latvia,10,AS12993,DEAC-AS Sabiedriba ar ierobezotu atbildibu DELSKA Latvia,6,2.7
+ZA,South Africa,1,AS37153,Xneelo (Pty) Ltd,73,26.7
+ZA,South Africa,2,AS37611,AFRIHOST SP (PTY) LTD,33,12.1
+ZA,South Africa,3,AS13335,"Cloudflare, Inc.",29,10.6
+ZA,South Africa,4,AS327979,DIAMATRIX C.C,21,7.7
+ZA,South Africa,5,AS8075,Microsoft Corporation,13,4.8
+ZA,South Africa,6,AS16509,"Amazon.com, Inc.",12,4.4
+ZA,South Africa,7,AS3741,Dimension Data,8,2.9
+ZA,South Africa,8,AS24940,HETZNER-AS Hetzner Online GmbH,7,2.6
+ZA,South Africa,9,AS14061,"DigitalOcean, LLC",5,1.8
+ZA,South Africa,10,AS328364,Host Africa (Pty) Ltd,4,1.5
 AE,United Arab Emirates,1,AS13335,"Cloudflare, Inc.",47,20.8
 AE,United Arab Emirates,2,AS5384,EMIRATES-INTERNET EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC,27,11.9
 AE,United Arab Emirates,3,AS8075,Microsoft Corporation,25,11.1
@@ -579,6 +569,16 @@ AE,United Arab Emirates,7,AS14061,"DigitalOcean, LLC",7,3.1
 AE,United Arab Emirates,8,AS201678,ADNET Abu Dhabi Digital Authority,6,2.7
 AE,United Arab Emirates,9,AS202024,FEDnetAS1 TELECOMMUNICATIONS AND DIGITAL GOVERNMENT REGULATORY AUTHORITY,6,2.7
 AE,United Arab Emirates,10,AS47583,AS-HOSTINGER Hostinger Operations UAB,6,2.7
+LV,Latvia,1,AS8194,"VITA VAS ""Latvijas Valsts radio un televizijas centrs""",47,20.8
+LV,Latvia,2,AS13335,"Cloudflare, Inc.",39,17.3
+LV,Latvia,3,AS12578,APOLLO-AS SIA Tet,22,9.7
+LV,Latvia,4,AS43513,NANO-AS Sia Nano IT,12,5.3
+LV,Latvia,5,AS12443,Finance Department of Riga State City Municipality,9,4.0
+LV,Latvia,6,AS60781,LEASEWEB-NL-AMS-01 LeaseWeb Netherlands B.V.,9,4.0
+LV,Latvia,7,AS5518,TET_LV SIA Tet,8,3.5
+LV,Latvia,8,AS201547,LNB National Library of Latvia,7,3.1
+LV,Latvia,9,AS8075,Microsoft Corporation,7,3.1
+LV,Latvia,10,AS12993,DEAC-AS Sabiedriba ar ierobezotu atbildibu DELSKA Latvia,6,2.7
 NZ,New Zealand,1,AS16509,"Amazon.com, Inc.",51,23.2
 NZ,New Zealand,2,AS13335,"Cloudflare, Inc.",48,21.8
 NZ,New Zealand,3,AS8075,Microsoft Corporation,23,10.5
@@ -718,7 +718,7 @@ KE,Kenya,6,AS26347,"New Dream Network, LLC",6,5.0
 KE,Kenya,7,AS31898,Oracle Corporation,6,5.0
 KE,Kenya,8,AS329184,Host Africa (Pty) Ltd,6,5.0
 KE,Kenya,9,AS16509,"Amazon.com, Inc.",4,3.3
-KE,Kenya,10,AS36914,"Kenya Education Network - Kenya Education Network, KE",4,3.3
+KE,Kenya,10,AS36914,Kenya Education Network,4,3.3
 SG,Singapore,1,AS16509,"Amazon.com, Inc.",37,30.8
 SG,Singapore,2,AS13335,"Cloudflare, Inc.",32,26.7
 SG,Singapore,3,AS54113,"Fastly, Inc.",12,10.0
@@ -754,21 +754,21 @@ AZ,Azerbaijan,2,AS24940,HETZNER-AS Hetzner Online GmbH,6,5.5
 AZ,Azerbaijan,3,AS206977,azstatenet STATE SERVICE OF SPECIAL COMMUNICATION AND INFORMATION SECURITY OF THE REPUBLIC OF AZERBAIJAN,5,4.6
 AZ,Azerbaijan,4,AS200729,MCIT AzInTelecom LLC,4,3.7
 AZ,Azerbaijan,5,AS29049,Delta-Telecom-AS Delta Telecom Ltd,4,3.7
-AZ,Azerbaijan,6,AS47583,AS-HOSTINGER Hostinger Operations UAB,4,3.7
+AZ,Azerbaijan,6,AS47583,AS-HOSTINGER Hostinger International Limited,4,3.7
 AZ,Azerbaijan,7,AS50673,Serverius-as Serverius Holding B.V.,4,3.7
 AZ,Azerbaijan,8,AS51167,CONTABO Contabo GmbH,4,3.7
 AZ,Azerbaijan,9,AS215148,DT-SMB Delta Telecom Ltd,3,2.8
 AZ,Azerbaijan,10,AS14061,"DigitalOcean, LLC",2,1.8
-HK,Hong Kong,1,AS13335,"Cloudflare, Inc.",28,25.9
-HK,Hong Kong,2,AS132203,"Tencent Building, Kejizhongyi Avenue",17,15.7
-HK,Hong Kong,3,AS16509,"Amazon.com, Inc.",7,6.5
-HK,Hong Kong,4,AS8075,Microsoft Corporation,7,6.5
+HK,Hong Kong,1,AS13335,"Cloudflare, Inc.",28,25.7
+HK,Hong Kong,2,AS132203,"Tencent Building, Kejizhongyi Avenue",17,15.6
+HK,Hong Kong,3,AS16509,"Amazon.com, Inc.",8,7.3
+HK,Hong Kong,4,AS8075,Microsoft Corporation,7,6.4
 HK,Hong Kong,5,AS19551,Incapsula Inc,5,4.6
 HK,Hong Kong,6,AS136907,HUAWEI CLOUDS,4,3.7
 HK,Hong Kong,7,AS14061,"DigitalOcean, LLC",3,2.8
 HK,Hong Kong,8,AS45910,i-System Technology Limited,3,2.8
 HK,Hong Kong,9,AS9732,"Digital Policy Office, HKSARG",3,2.8
-HK,Hong Kong,10,AS10103,HK Broadband Network Ltd.,2,1.9
+HK,Hong Kong,10,AS10103,HK Broadband Network Ltd.,2,1.8
 CM,Cameroon,1,AS15964,CAMTEL,21,20.8
 CM,Cameroon,2,AS47583,AS-HOSTINGER Hostinger Operations UAB,10,9.9
 CM,Cameroon,3,AS51167,CONTABO Contabo GmbH,9,8.9
@@ -779,16 +779,6 @@ CM,Cameroon,7,AS16509,"Amazon.com, Inc.",4,4.0
 CM,Cameroon,8,AS30992,MTN Network Solutions (Cameroon),4,4.0
 CM,Cameroon,9,AS16276,OVH OVH SAS,3,3.0
 CM,Cameroon,10,AS50474,O2SWITCH O2SWITCH SAS,3,3.0
-GE,Georgia,1,AS47810,Proservice Proservice LLC,17,17.0
-GE,Georgia,2,AS13335,"Cloudflare, Inc.",15,15.0
-GE,Georgia,3,AS198561,FAS Legal Entity Under Public Law Financial Analytical Service,6,6.0
-GE,Georgia,4,AS20545,GRENA-AS Georgian Research and Educational Networking Association (GRENA),5,5.0
-GE,Georgia,5,AS57814,Cloud9 Cloud 9 Ltd.,5,5.0
-GE,Georgia,6,AS9123,"TimeWeb-AS JSC ""TIMEWEB""",5,5.0
-GE,Georgia,7,AS24940,HETZNER-AS Hetzner Online GmbH,3,3.0
-GE,Georgia,8,AS35805,"SILKNET-AS JSC ""Silknet""",3,3.0
-GE,Georgia,9,AS57473,"EMIS-AS Education Managment Information System ""EMIS""",3,3.0
-GE,Georgia,10,AS16276,"OVH - OVH SAS, FR",2,2.0
 EG,Egypt,1,AS13335,"Cloudflare, Inc.",15,15.0
 EG,Egypt,2,AS2561,Egyptian Universities Network (EUN),8,8.0
 EG,Egypt,3,AS24940,HETZNER-AS Hetzner Online GmbH,6,6.0
@@ -799,6 +789,16 @@ EG,Egypt,7,AS16509,"Amazon.com, Inc.",4,4.0
 EG,Egypt,8,AS24863,Link Egypt (Link.NET),4,4.0
 EG,Egypt,9,AS25576,AFMIC,4,4.0
 EG,Egypt,10,AS24835,Vodafone Data,3,3.0
+GE,Georgia,1,AS47810,Proservice Proservice LLC,17,17.3
+GE,Georgia,2,AS13335,"Cloudflare, Inc.",15,15.3
+GE,Georgia,3,AS198561,FAS Legal Entity Under Public Law Financial Analytical Service,6,6.1
+GE,Georgia,4,AS20545,GRENA-AS Georgian Research and Educational Networking Association (GRENA),5,5.1
+GE,Georgia,5,AS57814,Cloud9 Cloud 9 Ltd.,5,5.1
+GE,Georgia,6,AS9123,"TimeWeb-AS JSC ""TIMEWEB""",5,5.1
+GE,Georgia,7,AS24940,HETZNER-AS Hetzner Online GmbH,3,3.1
+GE,Georgia,8,AS35805,"SILKNET-AS JSC ""Silknet""",3,3.1
+GE,Georgia,9,AS57473,"EMIS-AS Education Managment Information System ""EMIS""",3,3.1
+GE,Georgia,10,AS16276,"OVH - OVH SAS, FR",2,2.0
 SN,Senegal,1,AS16276,OVH OVH SAS,17,17.3
 SN,Senegal,2,AS46606,Unified Layer,13,13.3
 SN,Senegal,3,AS13335,"Cloudflare, Inc.",9,9.2
@@ -819,16 +819,16 @@ EU,European Union,7,AS2611,BELNET BELNET,3,3.1
 EU,European Union,8,AS53831,"Squarespace, Inc.",3,3.1
 EU,European Union,9,AS59943,LEVEL27-AS Level 27 BVBA,3,3.1
 EU,European Union,10,AS8560,IONOS-AS IONOS SE,3,3.1
-CD,Democratic Republic of the Congo,1,AS13335,"Cloudflare, Inc.",11,12.1
-CD,Democratic Republic of the Congo,2,AS210403,LWS Groupe LWS SARL,8,8.8
-CD,Democratic Republic of the Congo,3,AS24940,HETZNER-AS Hetzner Online GmbH,8,8.8
-CD,Democratic Republic of the Congo,4,AS328442,United SA,7,7.7
-CD,Democratic Republic of the Congo,5,AS47583,AS-HOSTINGER Hostinger Operations UAB,6,6.6
-CD,Democratic Republic of the Congo,6,AS14555,LiquidNet US LLC,4,4.4
-CD,Democratic Republic of the Congo,7,AS16276,OVH OVH SAS,4,4.4
-CD,Democratic Republic of the Congo,8,AS50474,O2SWITCH O2SWITCH SAS,4,4.4
-CD,Democratic Republic of the Congo,9,AS14061,"DigitalOcean, LLC",3,3.3
-CD,Democratic Republic of the Congo,10,AS34762,COMBELL-AS Combell NV,3,3.3
+CD,Democratic Republic of the Congo,1,AS13335,"Cloudflare, Inc.",12,12.6
+CD,Democratic Republic of the Congo,2,AS210403,LWS Groupe LWS SARL,9,9.5
+CD,Democratic Republic of the Congo,3,AS24940,HETZNER-AS Hetzner Online GmbH,8,8.4
+CD,Democratic Republic of the Congo,4,AS328442,United SA,7,7.4
+CD,Democratic Republic of the Congo,5,AS47583,AS-HOSTINGER Hostinger Operations UAB,6,6.3
+CD,Democratic Republic of the Congo,6,AS50474,O2SWITCH O2SWITCH SAS,6,6.3
+CD,Democratic Republic of the Congo,7,AS14555,LiquidNet US LLC,4,4.2
+CD,Democratic Republic of the Congo,8,AS16276,OVH OVH SAS,4,4.2
+CD,Democratic Republic of the Congo,9,AS14061,"DigitalOcean, LLC",3,3.2
+CD,Democratic Republic of the Congo,10,AS34762,COMBELL-AS Combell NV,3,3.2
 ZW,Zimbabwe,1,AS13335,"Cloudflare, Inc.",16,19.3
 ZW,Zimbabwe,2,AS37153,Xneelo (Pty) Ltd,11,13.3
 ZW,Zimbabwe,3,AS8075,Microsoft Corporation,6,7.2
@@ -858,7 +858,7 @@ BJ,Benin,6,AS50474,O2SWITCH O2SWITCH SAS,4,5.3
 BJ,Benin,7,AS53589,PlanetHoster,3,4.0
 BJ,Benin,8,AS210403,LWS Groupe LWS SARL,2,2.7
 BJ,Benin,9,AS29222,Infomaniak-AS Infomaniak Network SA,2,2.7
-BJ,Benin,10,AS47583,AS-HOSTINGER Hostinger International Limited,2,2.7
+BJ,Benin,10,AS47583,AS-HOSTINGER Hostinger Operations UAB,2,2.7
 GH,Ghana,1,AS13335,"Cloudflare, Inc.",16,21.9
 GH,Ghana,2,AS37313,Ghana Government (Ministry of Communications),6,8.2
 GH,Ghana,3,AS31898,Oracle Corporation,5,6.8
@@ -879,16 +879,16 @@ KG,Kyrgyzstan,7,AS12764,AKNET-AS AKNET Ltd.,4,5.7
 KG,Kyrgyzstan,8,AS39819,PROHOSTKG Optima Telecom Ltd.,4,5.7
 KG,Kyrgyzstan,9,AS24940,HETZNER-AS Hetzner Online GmbH,2,2.9
 KG,Kyrgyzstan,10,AS198610,BEGET-AS Beget LLC,1,1.4
-FO,Faroe Islands,1,AS16509,"Amazon.com, Inc.",30,43.5
-FO,Faroe Islands,2,AS14061,"DigitalOcean, LLC",14,20.3
-FO,Faroe Islands,3,AS206928,pf-elektron P/F Elektron,8,11.6
-FO,Faroe Islands,4,AS13335,"Cloudflare, Inc.",3,4.3
-FO,Faroe Islands,5,AS48854,team-blue-denmark team.blue Denmark A/S,3,4.3
-FO,Faroe Islands,6,AS15389,Faroese-Telecom-AS P/F Telefonverkid,2,2.9
-FO,Faroe Islands,7,AS209175,Kringvarp_Foroya Kringvarp Foroya,2,2.9
-FO,Faroe Islands,8,AS209242,"CLOUDFLARESPECTRUM Cloudflare London, LLC",2,2.9
-FO,Faroe Islands,9,AS1835,IDDQD-AS,1,1.4
-FO,Faroe Islands,10,AS24940,HETZNER-AS Hetzner Online GmbH,1,1.4
+FO,Faeroe Islands,1,AS16509,"Amazon.com, Inc.",30,43.5
+FO,Faeroe Islands,2,AS14061,"DigitalOcean, LLC",14,20.3
+FO,Faeroe Islands,3,AS206928,pf-elektron P/F Elektron,8,11.6
+FO,Faeroe Islands,4,AS13335,"Cloudflare, Inc.",3,4.3
+FO,Faeroe Islands,5,AS48854,team-blue-denmark team.blue Denmark A/S,3,4.3
+FO,Faeroe Islands,6,AS15389,Faroese-Telecom-AS P/F Telefonverkid,2,2.9
+FO,Faeroe Islands,7,AS209175,Kringvarp_Foroya Kringvarp Foroya,2,2.9
+FO,Faeroe Islands,8,AS209242,"CLOUDFLARESPECTRUM Cloudflare London, LLC",2,2.9
+FO,Faeroe Islands,9,AS1835,IDDQD-AS,1,1.4
+FO,Faeroe Islands,10,AS24940,HETZNER-AS Hetzner Online GmbH,1,1.4
 TN,Tunisia,1,AS31245,Agence Tunisienne Internet - ATI - Agence Tunisienne Internet,15,23.1
 TN,Tunisia,2,AS2609,IDDQD-AS,11,16.9
 TN,Tunisia,3,AS16276,OVH OVH SAS,8,12.3
@@ -959,21 +959,11 @@ PS,Palestine,7,AS16509,"Amazon.com, Inc.",2,3.5
 PS,Palestine,8,AS209341,WHG-FRA WHG Hosting Services Ltd,2,3.5
 PS,Palestine,9,AS211466,MTDE-PSIX-AS Ministry of Telecommunication & Digital Economy,2,3.5
 PS,Palestine,10,AS22612,"Namecheap, Inc.",2,3.5
-BF,Burkina Faso,1,AS16276,OVH OVH SAS,12,21.8
-BF,Burkina Faso,2,AS327871,Agence Nationale de Promotion des TIC (ANPTIC),5,9.1
-BF,Burkina Faso,3,AS53589,PlanetHoster,5,9.1
-BF,Burkina Faso,4,AS25543,"ONATEL (Office National des Telecommunications, PTT)",4,7.3
-BF,Burkina Faso,5,AS29222,Infomaniak-AS Infomaniak Network SA,4,7.3
-BF,Burkina Faso,6,AS329744,IKA SOLUTION LIMTED,3,5.5
-BF,Burkina Faso,7,AS47583,AS-HOSTINGER Hostinger Operations UAB,3,5.5
-BF,Burkina Faso,8,AS13335,"Cloudflare, Inc.",2,3.6
-BF,Burkina Faso,9,AS16509,"Amazon.com, Inc.",2,3.6
-BF,Burkina Faso,10,AS210403,LWS Groupe LWS SARL,2,3.6
 NP,Nepal,1,AS13335,"Cloudflare, Inc.",9,16.4
 NP,Nepal,2,AS45353,NITC: IT Agency of Government of Nepal,8,14.5
 NP,Nepal,3,AS4007,"Subisu Cablenet (Pvt) Ltd, Baluwatar, Kathmandu, Nepal",3,5.5
 NP,Nepal,4,AS47583,AS-HOSTINGER Hostinger Operations UAB,3,5.5
-NP,Nepal,5,AS16509,"Amazon.com, Inc.",2,3.6
+NP,Nepal,5,AS16509,"AMAZON-02 - Amazon.com, Inc., US",2,3.6
 NP,Nepal,6,AS18222,DATAHUB-AS-AP Data Hub Pvt. Ltd.,2,3.6
 NP,Nepal,7,AS199404,WHG-IN WHG Hosting Services Ltd,2,3.6
 NP,Nepal,8,AS204800,WHG-SGP WHG Hosting Services Ltd,2,3.6
@@ -989,6 +979,16 @@ VE,Venezuela,7,AS21980,"Dayco Telecom, C.A.",2,3.6
 VE,Venezuela,8,AS48254,TWENTYI 20i Limited,2,3.6
 VE,Venezuela,9,AS54113,"Fastly, Inc.",2,3.6
 VE,Venezuela,10,AS14061,"DigitalOcean, LLC",1,1.8
+BF,Burkina Faso,1,AS16276,OVH OVH SAS,12,21.8
+BF,Burkina Faso,2,AS327871,Agence Nationale de Promotion des TIC (ANPTIC),5,9.1
+BF,Burkina Faso,3,AS53589,PlanetHoster,5,9.1
+BF,Burkina Faso,4,AS25543,"ONATEL (Office National des Telecommunications, PTT)",4,7.3
+BF,Burkina Faso,5,AS29222,Infomaniak-AS Infomaniak Network SA,4,7.3
+BF,Burkina Faso,6,AS329744,IKA SOLUTION LIMTED,3,5.5
+BF,Burkina Faso,7,AS47583,AS-HOSTINGER Hostinger Operations UAB,3,5.5
+BF,Burkina Faso,8,AS13335,"Cloudflare, Inc.",2,3.6
+BF,Burkina Faso,9,AS16509,"Amazon.com, Inc.",2,3.6
+BF,Burkina Faso,10,AS210403,LWS Groupe LWS SARL,2,3.6
 CY,Cyprus,1,AS13335,"Cloudflare, Inc.",31,60.8
 CY,Cyprus,2,AS24940,HETZNER-AS Hetzner Online GmbH,4,7.8
 CY,Cyprus,3,AS15169,Google LLC,2,3.9
@@ -1079,16 +1079,6 @@ AO,Angola,7,AS24768,ALMOUROLTEC ALMOUROLTEC SERVICOS DE INFORMATICA E INTERNET L
 AO,Angola,8,AS34762,COMBELL-AS Combell NV,2,4.5
 AO,Angola,9,AS51167,CONTABO Contabo GmbH,2,4.5
 AO,Angola,10,AS8075,Microsoft Corporation,2,4.5
-MU,Mauritius,1,AS13335,"Cloudflare, Inc.",12,27.3
-MU,Mauritius,2,AS23889,Mauritius Telecom Ltd,4,9.1
-MU,Mauritius,3,AS60781,LEASEWEB-NL-AMS-01 LeaseWeb Netherlands B.V.,3,6.8
-MU,Mauritius,4,AS16509,"Amazon.com, Inc.",2,4.5
-MU,Mauritius,5,AS20473,"The Constant Company, LLC",2,4.5
-MU,Mauritius,6,AS53589,PlanetHoster,2,4.5
-MU,Mauritius,7,AS11042,NETWORK TRANSIT HOLDINGS LLC,1,2.3
-MU,Mauritius,8,AS14061,"DigitalOcean, LLC",1,2.3
-MU,Mauritius,9,AS15169,,1,2.3
-MU,Mauritius,10,AS16276,OVH OVH SAS,1,2.3
 MC,Monaco,1,AS6758,AS6758 Monaco Telecom S.A.,25,58.1
 MC,Monaco,2,AS16276,OVH OVH SAS,8,18.6
 MC,Monaco,3,AS30148,Sucuri,2,4.7
@@ -1099,6 +1089,26 @@ MC,Monaco,7,AS211349,MAINCARE-AS Maincare Solutions SAS,1,2.3
 MC,Monaco,8,AS21409,IKOULA Ikoula Net SAS,1,2.3
 MC,Monaco,9,AS47583,AS-HOSTINGER Hostinger Operations UAB,1,2.3
 MC,Monaco,10,AS54113,"Fastly, Inc.",1,2.3
+MU,Mauritius,1,AS13335,"Cloudflare, Inc.",12,27.9
+MU,Mauritius,2,AS23889,Mauritius Telecom Ltd,4,9.3
+MU,Mauritius,3,AS60781,LEASEWEB-NL-AMS-01 LeaseWeb Netherlands B.V.,3,7.0
+MU,Mauritius,4,AS16509,"Amazon.com, Inc.",2,4.7
+MU,Mauritius,5,AS20473,"The Constant Company, LLC",2,4.7
+MU,Mauritius,6,AS53589,PlanetHoster,2,4.7
+MU,Mauritius,7,AS11042,NETWORK TRANSIT HOLDINGS LLC,1,2.3
+MU,Mauritius,8,AS14061,"DigitalOcean, LLC",1,2.3
+MU,Mauritius,9,AS15169,,1,2.3
+MU,Mauritius,10,AS16276,OVH OVH SAS,1,2.3
+XK,Kosovo,1,AS13335,"Cloudflare, Inc.",14,34.1
+XK,Kosovo,2,AS21246,IPKO-AS IPKO Telecommunications LLC,5,12.2
+XK,Kosovo,3,AS16509,"Amazon.com, Inc.",3,7.3
+XK,Kosovo,4,AS21499,GODADDY-SXB Host Europe GmbH,2,4.9
+XK,Kosovo,5,AS22612,"Namecheap, Inc.",2,4.9
+XK,Kosovo,6,AS47583,AS-HOSTINGER Hostinger Operations UAB,2,4.9
+XK,Kosovo,7,AS8661,PTK Telekomi i Kosoves SH.A.,2,4.9
+XK,Kosovo,8,AS14061,"DigitalOcean, LLC",1,2.4
+XK,Kosovo,9,AS15440,"Baltneta UAB ""Baltnetos komunikacijos""",1,2.4
+XK,Kosovo,10,AS16276,OVH OVH SAS,1,2.4
 AL,Albania,1,AS13335,"Cloudflare, Inc.",14,34.1
 AL,Albania,2,AS5576,AKSHI Agjencia Kombetare Shoqerise se Informacionit,4,9.8
 AL,Albania,3,AS197706,Keminet Keminet SHPK,3,7.3
@@ -1119,16 +1129,6 @@ JO,Jordan,7,AS35656,JUNet Jordanian Universities Network L.L.C.,2,4.9
 JO,Jordan,8,AS51167,CONTABO Contabo GmbH,2,4.9
 JO,Jordan,9,AS8376,Jordan Data Communications Company LLC,2,4.9
 JO,Jordan,10,AS16276,OVH OVH SAS,1,2.4
-XK,Kosovo,1,AS13335,"Cloudflare, Inc.",14,34.1
-XK,Kosovo,2,AS21246,IPKO-AS IPKO Telecommunications LLC,5,12.2
-XK,Kosovo,3,AS16509,"Amazon.com, Inc.",3,7.3
-XK,Kosovo,4,AS21499,GODADDY-SXB Host Europe GmbH,2,4.9
-XK,Kosovo,5,AS22612,"Namecheap, Inc.",2,4.9
-XK,Kosovo,6,AS47583,AS-HOSTINGER Hostinger Operations UAB,2,4.9
-XK,Kosovo,7,AS8661,PTK Telekomi i Kosoves SH.A.,2,4.9
-XK,Kosovo,8,AS14061,"DigitalOcean, LLC",1,2.4
-XK,Kosovo,9,AS15440,"Baltneta UAB ""Baltnetos komunikacijos""",1,2.4
-XK,Kosovo,10,AS16276,OVH OVH SAS,1,2.4
 OM,Oman,1,AS201684,ODPASN Oman Data Park SAOC,14,35.0
 OM,Oman,2,AS13335,"Cloudflare, Inc.",10,25.0
 OM,Oman,3,AS209576,data2cloud Duqm Data Centre SAOC,3,7.5
@@ -1139,26 +1139,6 @@ OM,Oman,7,AS204170,awasr Awaser Oman LLC,1,2.5
 OM,Oman,8,AS28885,OMANTEL-NAP-AS Oman Telecommunications Company (S.A.O.G),1,2.5
 OM,Oman,9,AS32244,"Liquid Web, L.L.C",1,2.5
 OM,Oman,10,AS34788,NMM-AS Neue Medien Muennich GmbH,1,2.5
-HN,Honduras,1,AS13335,"Cloudflare, Inc.",7,18.4
-HN,Honduras,2,AS46606,Unified Layer,7,18.4
-HN,Honduras,3,AS47583,AS-HOSTINGER Hostinger Operations UAB,4,10.5
-HN,Honduras,4,AS19871,"Network Solutions, LLC",2,5.3
-HN,Honduras,5,AS40021,Contabo Inc.,2,5.3
-HN,Honduras,6,AS14061,"DigitalOcean, LLC",1,2.6
-HN,Honduras,7,AS14618,"Amazon.com, Inc.",1,2.6
-HN,Honduras,8,AS16276,OVH OVH SAS,1,2.6
-HN,Honduras,9,AS16509,"Amazon.com, Inc.",1,2.6
-HN,Honduras,10,AS19551,Incapsula Inc,1,2.6
-MG,Madagascar,1,AS16276,OVH OVH SAS,10,26.3
-MG,Madagascar,2,AS37054,Telecom Malagasy,5,13.2
-MG,Madagascar,3,AS13335,"Cloudflare, Inc.",4,10.5
-MG,Madagascar,4,AS47583,AS-HOSTINGER Hostinger Operations UAB,4,10.5
-MG,Madagascar,5,AS50474,O2SWITCH O2SWITCH SAS,4,10.5
-MG,Madagascar,6,AS53589,PlanetHoster,3,7.9
-MG,Madagascar,7,AS24940,HETZNER-AS Hetzner Online GmbH,2,5.3
-MG,Madagascar,8,AS16509,"Amazon.com, Inc.",1,2.6
-MG,Madagascar,9,AS197695,"AS-REGRU ""Domain names registrar REG.RU"", Ltd",1,2.6
-MG,Madagascar,10,AS203476,GANDI-AS-2 GANDI SAS,1,2.6
 PA,Panama,1,AS13335,"Cloudflare, Inc.",7,18.4
 PA,Panama,2,AS47583,AS-HOSTINGER Hostinger Operations UAB,4,10.5
 PA,Panama,3,AS11556,Cable & Wireless Panama,3,7.9
@@ -1179,6 +1159,26 @@ TG,Togo,7,AS14061,"DigitalOcean, LLC",2,5.3
 TG,Togo,8,AS50474,O2SWITCH O2SWITCH SAS,2,5.3
 TG,Togo,9,AS53589,PlanetHoster,2,5.3
 TG,Togo,10,AS16509,"Amazon.com, Inc.",1,2.6
+HN,Honduras,1,AS13335,"Cloudflare, Inc.",7,18.4
+HN,Honduras,2,AS46606,Unified Layer,7,18.4
+HN,Honduras,3,AS47583,AS-HOSTINGER Hostinger Operations UAB,4,10.5
+HN,Honduras,4,AS19871,"Network Solutions, LLC",2,5.3
+HN,Honduras,5,AS40021,Contabo Inc.,2,5.3
+HN,Honduras,6,AS14061,"DigitalOcean, LLC",1,2.6
+HN,Honduras,7,AS14618,"Amazon.com, Inc.",1,2.6
+HN,Honduras,8,AS16276,OVH OVH SAS,1,2.6
+HN,Honduras,9,AS16509,"Amazon.com, Inc.",1,2.6
+HN,Honduras,10,AS19551,Incapsula Inc,1,2.6
+MG,Madagascar,1,AS16276,OVH OVH SAS,10,26.3
+MG,Madagascar,2,AS37054,Telecom Malagasy,5,13.2
+MG,Madagascar,3,AS13335,"Cloudflare, Inc.",4,10.5
+MG,Madagascar,4,AS47583,AS-HOSTINGER Hostinger Operations UAB,4,10.5
+MG,Madagascar,5,AS50474,O2SWITCH O2SWITCH SAS,4,10.5
+MG,Madagascar,6,AS53589,PlanetHoster,3,7.9
+MG,Madagascar,7,AS24940,HETZNER-AS Hetzner Online GmbH,2,5.3
+MG,Madagascar,8,AS16509,"Amazon.com, Inc.",1,2.6
+MG,Madagascar,9,AS197695,"AS-REGRU ""Domain names registrar REG.RU"", Ltd",1,2.6
+MG,Madagascar,10,AS203476,GANDI-AS-2 GANDI SAS,1,2.6
 LI,Liechtenstein,1,AS25581,GMG GMG AG,8,21.6
 LI,Liechtenstein,2,AS16509,"Amazon.com, Inc.",7,18.9
 LI,Liechtenstein,3,AS24940,HETZNER-AS Hetzner Online GmbH,6,16.2
@@ -1209,16 +1209,6 @@ ET,Ethiopia,7,AS51713,WHG-LON WHG Hosting Services Ltd,2,5.7
 ET,Ethiopia,8,AS197695,"AS-REGRU ""Domain names registrar REG.RU"", Ltd",1,2.9
 ET,Ethiopia,9,AS31898,Oracle Corporation,1,2.9
 ET,Ethiopia,10,AS35425,BYTEMARK-AS Iomart Managed Services Limited,1,2.9
-AW,Aruba,1,AS16509,"Amazon.com, Inc.",8,23.5
-AW,Aruba,2,AS13335,"Cloudflare, Inc.",7,20.6
-AW,Aruba,3,AS30148,Sucuri,5,14.7
-AW,Aruba,4,AS11816,SERVICIO DI TELECOMUNICACION DI ARUBA (SETAR) N.V.,4,11.8
-AW,Aruba,5,AS14061,"DigitalOcean, LLC",1,2.9
-AW,Aruba,6,AS15169,Google LLC,1,2.9
-AW,Aruba,7,AS20473,"The Constant Company, LLC",1,2.9
-AW,Aruba,8,AS209242,"CLOUDFLARESPECTRUM - Cloudflare London, LLC, US",1,2.9
-AW,Aruba,9,AS22612,"Namecheap, Inc.",1,2.9
-AW,Aruba,10,AS29873,"Newfold Digital, Inc.",1,2.9
 BM,Bermuda,1,AS13335,"Cloudflare, Inc.",4,11.8
 BM,Bermuda,2,AS15169,Google LLC,3,8.8
 BM,Bermuda,3,AS32244,"Liquid Web, L.L.C",3,8.8
@@ -1229,9 +1219,29 @@ BM,Bermuda,7,AS396982,Google LLC,2,5.9
 BM,Bermuda,8,AS14618,"Amazon.com, Inc.",1,2.9
 BM,Bermuda,9,AS16276,OVH OVH SAS,1,2.9
 BM,Bermuda,10,AS209242,"CLOUDFLARESPECTRUM Cloudflare London, LLC",1,2.9
+AW,Aruba,1,AS16509,"Amazon.com, Inc.",8,23.5
+AW,Aruba,2,AS13335,"Cloudflare, Inc.",7,20.6
+AW,Aruba,3,AS30148,Sucuri,5,14.7
+AW,Aruba,4,AS11816,SERVICIO DI TELECOMUNICACION DI ARUBA (SETAR) N.V.,4,11.8
+AW,Aruba,5,AS14061,"DigitalOcean, LLC",1,2.9
+AW,Aruba,6,AS15169,Google LLC,1,2.9
+AW,Aruba,7,AS20473,"The Constant Company, LLC",1,2.9
+AW,Aruba,8,AS209242,"CLOUDFLARESPECTRUM - Cloudflare London, LLC, US",1,2.9
+AW,Aruba,9,AS22612,"Namecheap, Inc.",1,2.9
+AW,Aruba,10,AS29873,"Newfold Digital, Inc.",1,2.9
+MR,Mauritania,1,AS13335,"Cloudflare, Inc.",7,20.6
+MR,Mauritania,2,AS29544,Mauritanian Telecommunication Company,5,14.7
+MR,Mauritania,3,AS29222,Infomaniak-AS Infomaniak Network SA,4,11.8
+MR,Mauritania,4,AS16509,"Amazon.com, Inc.",2,5.9
+MR,Mauritania,5,AS53589,PlanetHoster,2,5.9
+MR,Mauritania,6,AS14061,"DigitalOcean, LLC",1,2.9
+MR,Mauritania,7,AS16276,OVH OVH SAS,1,2.9
+MR,Mauritania,8,AS204800,WHG-SGP WHG Hosting Services Ltd,1,2.9
+MR,Mauritania,9,AS209242,"CLOUDFLARESPECTRUM Cloudflare London, LLC",1,2.9
+MR,Mauritania,10,AS209341,WHG-FRA WHG Hosting Services Ltd,1,2.9
 RW,Rwanda,1,AS37228,KT RWANDA NETWORK Ltd,13,38.2
 RW,Rwanda,2,AS13335,"Cloudflare, Inc.",6,17.6
-RW,Rwanda,3,AS46606,"UNIFIEDLAYER-AS-1 - Unified Layer, US",2,5.9
+RW,Rwanda,3,AS46606,Unified Layer,2,5.9
 RW,Rwanda,4,AS51167,CONTABO Contabo GmbH,2,5.9
 RW,Rwanda,5,AS14555,LiquidNet US LLC,1,2.9
 RW,Rwanda,6,AS209242,"CLOUDFLARESPECTRUM Cloudflare London, LLC",1,2.9
@@ -1239,16 +1249,6 @@ RW,Rwanda,7,AS24940,HETZNER-AS Hetzner Online GmbH,1,2.9
 RW,Rwanda,8,AS29873,"Newfold Digital, Inc.",1,2.9
 RW,Rwanda,9,AS37061,Safaricom Limited,1,2.9
 RW,Rwanda,10,AS395092,Shock Hosting LLC,1,2.9
-ML,Mali,1,AS30985,Orange Mali SA,6,18.2
-ML,Mali,2,AS13335,"Cloudflare, Inc.",4,12.1
-ML,Mali,3,AS210403,LWS Groupe LWS SARL,3,9.1
-ML,Mali,4,AS53589,PlanetHoster,3,9.1
-ML,Mali,5,AS328284,Société Malienne de Transmission et de Diffusion,2,6.1
-ML,Mali,6,AS36864,AFRIBONE MALI SA,2,6.1
-ML,Mali,7,AS40021,Contabo Inc.,2,6.1
-ML,Mali,8,AS12876,AS12876 Scaleway SAS,1,3.0
-ML,Mali,9,AS14061,"DigitalOcean, LLC",1,3.0
-ML,Mali,10,AS16276,OVH OVH SAS,1,3.0
 SC,Seychelles,1,AS13335,"Cloudflare, Inc.",7,21.2
 SC,Seychelles,2,AS15169,Google LLC,5,15.2
 SC,Seychelles,3,AS47583,AS-HOSTINGER Hostinger Operations UAB,3,9.1
@@ -1259,6 +1259,16 @@ SC,Seychelles,7,AS133104,Instra Corporation Pty Ltd,1,3.0
 SC,Seychelles,8,AS15694,ATMAN-ISP-AS Atman Sp. z o.o.,1,3.0
 SC,Seychelles,9,AS16276,OVH OVH SAS,1,3.0
 SC,Seychelles,10,AS19853,OrangeHost,1,3.0
+ML,Mali,1,AS30985,Orange Mali SA,6,18.2
+ML,Mali,2,AS13335,"Cloudflare, Inc.",4,12.1
+ML,Mali,3,AS210403,LWS Groupe LWS SARL,3,9.1
+ML,Mali,4,AS53589,PlanetHoster,3,9.1
+ML,Mali,5,AS328284,Société Malienne de Transmission et de Diffusion,2,6.1
+ML,Mali,6,AS36864,AFRIBONE MALI SA,2,6.1
+ML,Mali,7,AS40021,Contabo Inc.,2,6.1
+ML,Mali,8,AS12876,AS12876 Scaleway SAS,1,3.0
+ML,Mali,9,AS14061,"DigitalOcean, LLC",1,3.0
+ML,Mali,10,AS16276,OVH OVH SAS,1,3.0
 KY,Cayman Islands,1,AS14061,"DigitalOcean, LLC",8,25.0
 KY,Cayman Islands,2,AS13335,"Cloudflare, Inc.",5,15.6
 KY,Cayman Islands,3,AS396982,Google LLC,4,12.5
@@ -1287,16 +1297,6 @@ SM,San Marino,5,AS16509,"Amazon.com, Inc.",1,3.1
 SM,San Marino,6,AS199325,SEMPLIFY Semplify Srl,1,3.1
 SM,San Marino,7,AS52030,SERVERPLAN-AS Server Plan S.r.l.,1,3.1
 SM,San Marino,8,AS60087,ASSUPERNOVA Netsons s.r.l.,1,3.1
-PF,French Polynesia,1,AS9471,ONATI,7,22.6
-PF,French Polynesia,2,AS13335,"Cloudflare, Inc.",6,19.4
-PF,French Polynesia,3,AS16276,OVH OVH SAS,6,19.4
-PF,French Polynesia,4,AS15169,Google LLC,4,12.9
-PF,French Polynesia,5,AS16509,"Amazon.com, Inc.",2,6.5
-PF,French Polynesia,6,AS50474,O2SWITCH O2SWITCH SAS,2,6.5
-PF,French Polynesia,7,AS24940,HETZNER-AS Hetzner Online GmbH,1,3.2
-PF,French Polynesia,8,AS50624,OUTSCALE Outscale SASU,1,3.2
-PF,French Polynesia,9,AS53831,"Squarespace, Inc.",1,3.2
-PF,French Polynesia,10,AS54113,"Fastly, Inc.",1,3.2
 GM,The Gambia,1,AS14618,"Amazon.com, Inc.",6,19.4
 GM,The Gambia,2,AS13335,"Cloudflare, Inc.",5,16.1
 GM,The Gambia,3,AS48254,TWENTYI 20i Limited,4,12.9
@@ -1317,36 +1317,16 @@ KW,Kuwait,7,AS46844,Sharktech,2,6.5
 KW,Kuwait,8,AS47583,"AS-HOSTINGER - Hostinger International Limited, CY",2,6.5
 KW,Kuwait,9,AS8075,Microsoft Corporation,2,6.5
 KW,Kuwait,10,AS14670,WHG-USE1 WHG Hosting Services Ltd,1,3.2
-MR,Mauritania,1,AS13335,"Cloudflare, Inc.",7,22.6
-MR,Mauritania,2,AS29544,Mauritanian Telecommunication Company,5,16.1
-MR,Mauritania,3,AS29222,Infomaniak-AS Infomaniak Network SA,4,12.9
-MR,Mauritania,4,AS14061,"DigitalOcean, LLC",1,3.2
-MR,Mauritania,5,AS16276,OVH OVH SAS,1,3.2
-MR,Mauritania,6,AS16509,"Amazon.com, Inc.",1,3.2
-MR,Mauritania,7,AS204800,WHG-SGP WHG Hosting Services Ltd,1,3.2
-MR,Mauritania,8,AS209242,"CLOUDFLARESPECTRUM Cloudflare London, LLC",1,3.2
-MR,Mauritania,9,AS209341,WHG-FRA WHG Hosting Services Ltd,1,3.2
-MR,Mauritania,10,AS31898,Oracle Corporation,1,3.2
-BS,The Bahamas,1,AS13335,"Cloudflare, Inc.",4,13.3
-BS,The Bahamas,2,AS31898,Oracle Corporation,3,10.0
-BS,The Bahamas,3,AS396982,Google LLC,3,10.0
-BS,The Bahamas,4,AS58182,wix_com Wix.com Ltd.,3,10.0
-BS,The Bahamas,5,AS209242,"CLOUDFLARESPECTRUM Cloudflare London, LLC",2,6.7
-BS,The Bahamas,6,AS14061,"DigitalOcean, LLC",1,3.3
-BS,The Bahamas,7,AS14618,"Amazon.com, Inc.",1,3.3
-BS,The Bahamas,8,AS15146,Cable Bahamas,1,3.3
-BS,The Bahamas,9,AS16509,"Amazon.com, Inc.",1,3.3
-BS,The Bahamas,10,AS27647,"Weebly, Inc.",1,3.3
-CV,Cabo Verde,1,AS327862,NOSi EPE,15,50.0
-CV,Cabo Verde,2,AS15169,Google LLC,3,10.0
-CV,Cabo Verde,3,AS13335,"Cloudflare, Inc.",2,6.7
-CV,Cabo Verde,4,AS16509,"Amazon.com, Inc.",2,6.7
-CV,Cabo Verde,5,AS31034,ARUBA-ASN Aruba S.p.A.,1,3.3
-CV,Cabo Verde,6,AS3320,DTAG Deutsche Telekom AG,1,3.3
-CV,Cabo Verde,7,AS37517,"CABO VERDE TELECOM, S.A",1,3.3
-CV,Cabo Verde,8,AS46606,Unified Layer,1,3.3
-CV,Cabo Verde,9,AS48635,CLDIN-NL Your Hosting B.V.,1,3.3
-CV,Cabo Verde,10,AS54641,"InMotion Hosting, Inc.",1,3.3
+PF,French Polynesia,1,AS9471,ONATI,7,22.6
+PF,French Polynesia,2,AS13335,"Cloudflare, Inc.",6,19.4
+PF,French Polynesia,3,AS16276,OVH OVH SAS,6,19.4
+PF,French Polynesia,4,AS15169,Google LLC,4,12.9
+PF,French Polynesia,5,AS16509,"Amazon.com, Inc.",2,6.5
+PF,French Polynesia,6,AS50474,O2SWITCH O2SWITCH SAS,2,6.5
+PF,French Polynesia,7,AS24940,HETZNER-AS Hetzner Online GmbH,1,3.2
+PF,French Polynesia,8,AS50624,OUTSCALE Outscale SASU,1,3.2
+PF,French Polynesia,9,AS53831,"Squarespace, Inc.",1,3.2
+PF,French Polynesia,10,AS54113,"Fastly, Inc.",1,3.2
 MW,Malawi,1,AS51713,WHG-LON WHG Hosting Services Ltd,5,16.7
 MW,Malawi,2,AS19318,"Interserver, Inc",3,10.0
 MW,Malawi,3,AS36913,TELEKOM NETWORKS MALAWI LTD,3,10.0
@@ -1357,6 +1337,26 @@ MW,Malawi,7,AS13335,"Cloudflare, Inc.",1,3.3
 MW,Malawi,8,AS14061,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",1,3.3
 MW,Malawi,9,AS14555,LiquidNet US LLC,1,3.3
 MW,Malawi,10,AS15169,"GOOGLE - Google LLC, US",1,3.3
+PR,Puerto Rico,1,AS16509,"Amazon.com, Inc.",5,16.7
+PR,Puerto Rico,2,AS396982,Google LLC,3,10.0
+PR,Puerto Rico,3,AS398101,"GoDaddy.com, LLC",3,10.0
+PR,Puerto Rico,4,AS58182,"wix_com - Wix.com Ltd., IL",3,10.0
+PR,Puerto Rico,5,AS8075,Microsoft Corporation,3,10.0
+PR,Puerto Rico,6,AS209242,"CLOUDFLARESPECTRUM Cloudflare London, LLC",2,6.7
+PR,Puerto Rico,7,AS63410,PrivateSystems Networks,2,6.7
+PR,Puerto Rico,8,AS14061,"DigitalOcean, LLC",1,3.3
+PR,Puerto Rico,9,AS14670,WHG-USE1 WHG Hosting Services Ltd,1,3.3
+PR,Puerto Rico,10,AS15169,Google LLC,1,3.3
+CV,Republic of Cabo Verde,1,AS327862,NOSi EPE,15,50.0
+CV,Republic of Cabo Verde,2,AS15169,Google LLC,3,10.0
+CV,Republic of Cabo Verde,3,AS13335,"Cloudflare, Inc.",2,6.7
+CV,Republic of Cabo Verde,4,AS16509,"Amazon.com, Inc.",2,6.7
+CV,Republic of Cabo Verde,5,AS31034,ARUBA-ASN Aruba S.p.A.,1,3.3
+CV,Republic of Cabo Verde,6,AS3320,DTAG Deutsche Telekom AG,1,3.3
+CV,Republic of Cabo Verde,7,AS37517,"CABO VERDE TELECOM, S.A",1,3.3
+CV,Republic of Cabo Verde,8,AS46606,Unified Layer,1,3.3
+CV,Republic of Cabo Verde,9,AS48635,CLDIN-NL Your Hosting B.V.,1,3.3
+CV,Republic of Cabo Verde,10,AS54641,"InMotion Hosting, Inc.",1,3.3
 MM,Myanmar,1,AS13335,"Cloudflare, Inc.",13,43.3
 MM,Myanmar,2,AS14061,"DigitalOcean, LLC",2,6.7
 MM,Myanmar,3,AS29222,Infomaniak-AS Infomaniak Network SA,2,6.7

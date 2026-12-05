@@ -1,6 +1,6 @@
 # Public-sector web hosting: tier 2 (indicative)
 
-**Coverage first:** as of 2026-12-04, 140,791 tier-2 domains were found in 230 country groups, and 136,149 (96.7%) have a hosting network measured. The rest could not be measured (the lookup got no answer); coverage differs a little by country, see `share_measured_pct`. 138 country groups have 30 or more measured domains, so only those are published.
+**Coverage first:** as of 2026-12-04, 140,796 tier-2 domains were found in 229 country groups, and 136,149 (96.7%) have a hosting network measured. The rest could not be measured (the lookup got no answer); coverage differs a little by country, see `share_measured_pct`. 138 country groups have 30 or more measured domains, so only those are published.
 
 ## What tier 2 is
 
@@ -14,11 +14,11 @@ On 2026-12-04, 200 measured tier-2 domains drawn at random were looked up again 
 
 ## Files
 
-- `data/tier2-countries.csv`: one row per country (all 230), with `status` = `published`, `too_few_to_say` or `not_a_country`.
+- `data/tier2-countries.csv`: one row per country (all 229), with `status` = `published`, `too_few_to_say` or `not_a_country`.
 - `data/tier2-networks.csv`: for published countries, the ten biggest hosting networks and their share of that country's measured tier-2 domains.
 - `data/tier2.json`: the same, in one file, with the metadata.
 
-The columns mean the same as in `countries.csv` of the suffix tier, except `tier2_domains_found` (domains in tier 2 for that country). Different spellings of one country (for example "Russia" and "Russian Federation", or "Moldova" and "Republic of Moldova") are united under one ISO 3166-1 code (`country_code`) and one name, the same name the suffix tier uses, so the two tiers join on `country_code` (it is empty only for territories without an ISO code). Labels that are not a single country (regions, multi-country groups, unrecognised names) are folded into one row, `(other: regional or multi-country labels, unrecognised names)`, which carries counts only (`not_a_country`) and no shares. The country is DomainScope's own assignment.
+The columns mean the same as in `countries.csv` of the suffix tier, except `tier2_domains_found` (domains in tier 2 for that country). A country is identified by the ISO 3166-1 code DomainScope holds for the domain (`country_code`, alpha-2); only where a domain has none is its country name matched to a code. Different spellings of one country (for example "Russia" and "Russian Federation", or "Moldova" and "Republic of Moldova") therefore end up in one row with one name, the same name the suffix tier uses, so the two tiers join on `country_code` (empty only for a few territories without an ISO code). Labels that are not a single country (regions, multi-country groups, unrecognised names) are folded into one row, `(other: regional or multi-country labels, unrecognised names)`, which carries counts only (`not_a_country`) and no shares. The country is DomainScope's own assignment.
 
 ## Read the numbers with care
 
@@ -43,8 +43,8 @@ The columns mean the same as in `countries.csv` of the suffix tier, except `tier
 | Austria | 1,341 of 1,371 | 30.9% | 4.0% |
 | Azerbaijan | 109 of 112 | 46.8% | 38.5% |
 | Bangladesh | 191 of 197 | 30.4% | 28.3% |
-| Belarus | 1,025 of 1,029 | 1.0% | 0.6% |
-| Belgium | 1,354 of 1,399 | 19.6% | 12.0% |
+| Belarus | 1,026 of 1,030 | 1.0% | 0.6% |
+| Belgium | 1,355 of 1,400 | 19.6% | 12.0% |
 | Benin | 75 of 75 | 17.3% | 17.3% |
 | Bermuda | 34 of 35 | 26.5% | 26.5% |
 | Bolivia | 48 of 49 | 31.2% | 25.0% |
@@ -52,7 +52,6 @@ The columns mean the same as in `countries.csv` of the suffix tier, except `tier
 | Brazil | 1,662 of 1,698 | 31.2% | 31.2% |
 | Bulgaria | 639 of 660 | 19.1% | 15.3% |
 | Burkina Faso | 55 of 56 | 7.3% | 3.6% |
-| Cabo Verde | 30 of 31 | 16.7% | 6.7% |
 | Cameroon | 101 of 104 | 8.9% | 6.9% |
 | Canada | 3,726 of 3,823 | 44.0% | 28.3% |
 | Cayman Islands | 32 of 33 | 31.2% | 12.5% |
@@ -61,29 +60,29 @@ The columns mean the same as in `countries.csv` of the suffix tier, except `tier
 | Colombia | 430 of 445 | 25.8% | 20.9% |
 | Costa Rica | 49 of 52 | 24.5% | 20.4% |
 | Croatia | 1,007 of 1,025 | 9.6% | 6.8% |
-| Cyprus | 51 of 51 | 62.7% | 62.7% |
+| Cyprus | 51 of 52 | 62.7% | 62.7% |
 | Czechia | 3,279 of 3,393 | 6.0% | 2.4% |
 | Côte d'Ivoire | 139 of 143 | 14.4% | 17.3% |
-| Democratic Republic of the Congo | 91 of 93 | 17.6% | 15.4% |
-| Denmark | 725 of 739 | 22.2% | 10.1% |
+| Democratic Republic of the Congo | 95 of 97 | 17.9% | 15.8% |
+| Denmark | 725 of 740 | 22.2% | 10.1% |
 | Dominican Republic | 49 of 51 | 53.1% | 40.8% |
 | Ecuador | 61 of 63 | 32.8% | 29.5% |
 | Egypt | 100 of 106 | 25.0% | 20.0% |
 | Estonia | 349 of 354 | 42.4% | 34.7% |
 | Ethiopia | 35 of 37 | 17.1% | 14.3% |
 | European Union | 96 of 99 | 31.2% | 15.6% |
-| Faroe Islands | 69 of 70 | 50.7% | 4.3% |
+| Faeroe Islands | 69 of 70 | 50.7% | 4.3% |
 | Finland | 714 of 733 | 23.2% | 27.5% |
-| France | 14,759 of 15,184 | 6.7% | 4.8% |
+| France | 14,757 of 15,184 | 6.7% | 4.8% |
 | French Polynesia | 31 of 32 | 25.8% | 19.4% |
-| Georgia | 100 of 104 | 16.0% | 11.0% |
+| Georgia | 98 of 102 | 16.3% | 11.2% |
 | Germany | 11,160 of 11,405 | 3.9% | 3.4% |
 | Ghana | 73 of 77 | 26.0% | 23.3% |
 | Greece | 765 of 777 | 25.6% | 14.6% |
 | Greenland | 32 of 32 | 34.4% | 25.0% |
 | Guatemala | 48 of 48 | 33.3% | 25.0% |
 | Honduras | 38 of 42 | 26.3% | 26.3% |
-| Hong Kong | 108 of 114 | 39.8% | 30.6% |
+| Hong Kong | 109 of 115 | 40.4% | 30.3% |
 | Hungary | 1,627 of 1,646 | 4.6% | 2.9% |
 | Iceland | 195 of 201 | 69.7% | 40.5% |
 | India | 4,323 of 4,431 | 21.1% | 14.2% |
@@ -110,8 +109,8 @@ The columns mean the same as in `countries.csv` of the suffix tier, except `tier
 | Malaysia | 311 of 321 | 34.1% | 29.9% |
 | Mali | 33 of 33 | 15.2% | 12.1% |
 | Malta | 47 of 49 | 57.4% | 53.2% |
-| Mauritania | 31 of 34 | 29.0% | 29.0% |
-| Mauritius | 44 of 44 | 36.4% | 25.0% |
+| Mauritania | 34 of 37 | 29.4% | 26.5% |
+| Mauritius | 43 of 43 | 37.2% | 25.6% |
 | Mexico | 734 of 757 | 26.0% | 23.0% |
 | Moldova | 408 of 414 | 8.6% | 6.9% |
 | Monaco | 43 of 44 | 4.7% | 9.3% |
@@ -132,9 +131,11 @@ The columns mean the same as in `countries.csv` of the suffix tier, except `tier
 | Panama | 38 of 39 | 31.6% | 23.7% |
 | Peru | 176 of 178 | 17.6% | 14.8% |
 | Philippines | 366 of 394 | 35.0% | 30.1% |
-| Poland | 3,095 of 3,145 | 3.6% | 3.4% |
+| Poland | 3,095 of 3,146 | 3.6% | 3.4% |
 | Portugal | 1,070 of 1,094 | 10.5% | 7.2% |
+| Puerto Rico | 30 of 30 | 33.3% | 33.3% |
 | Qatar | 46 of 46 | 54.3% | 28.3% |
+| Republic of Cabo Verde | 30 of 31 | 16.7% | 6.7% |
 | Romania | 3,333 of 3,361 | 7.7% | 6.5% |
 | Russia | 6,676 of 6,758 | 1.3% | 1.0% |
 | Rwanda | 34 of 37 | 20.6% | 14.7% |
@@ -151,19 +152,18 @@ The columns mean the same as in `countries.csv` of the suffix tier, except `tier
 | Spain | 6,566 of 6,939 | 7.9% | 5.3% |
 | Sri Lanka | 114 of 118 | 25.4% | 22.8% |
 | Sweden | 1,022 of 1,038 | 9.3% | 11.7% |
-| Switzerland | 3,423 of 3,473 | 5.9% | 6.2% |
+| Switzerland | 3,424 of 3,474 | 5.9% | 6.2% |
 | Taiwan | 216 of 220 | 34.7% | 27.8% |
 | Tajikistan | 62 of 65 | 3.2% | 3.2% |
 | Thailand | 392 of 416 | 31.4% | 25.0% |
-| The Bahamas | 30 of 30 | 26.7% | 30.0% |
 | The Gambia | 31 of 31 | 41.9% | 12.9% |
 | Togo | 38 of 39 | 18.4% | 21.1% |
 | Tunisia | 65 of 68 | 9.2% | 9.2% |
-| Turkey | 1,110 of 1,147 | 18.1% | 15.5% |
-| Ukraine | 576 of 594 | 20.7% | 20.0% |
+| Turkey | 1,112 of 1,150 | 18.2% | 15.6% |
+| Ukraine | 577 of 595 | 20.6% | 19.9% |
 | United Arab Emirates | 226 of 231 | 47.3% | 33.6% |
 | United Kingdom | 3,357 of 3,467 | 41.1% | 24.9% |
-| United States | 25,123 of 26,469 | 44.4% | 30.9% |
+| United States | 25,118 of 26,464 | 44.4% | 30.9% |
 | Uruguay | 161 of 167 | 9.3% | 6.2% |
 | Uzbekistan | 273 of 277 | 7.3% | 7.0% |
 | Venezuela | 55 of 59 | 36.4% | 36.4% |

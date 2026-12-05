@@ -1,42 +1,42 @@
 country_code,country,status,tier2_domains_found,domains_measured,share_measured_pct,big3_us_networks_pct,behind_cdn_pct
-US,United States,published,26469,25123,94.9,44.4,30.9
-FR,France,published,15184,14759,97.2,6.7,4.8
+US,United States,published,26464,25118,94.9,44.4,30.9
+FR,France,published,15184,14757,97.2,6.7,4.8
 DE,Germany,published,11405,11160,97.9,3.9,3.4
 RU,Russia,published,6758,6676,98.8,1.3,1.0
 ES,Spain,published,6939,6566,94.6,7.9,5.3
 JP,Japan,published,5292,5200,98.3,9.8,6.4
 IN,India,published,4431,4323,97.6,21.1,14.2
 CA,Canada,published,3823,3726,97.5,44.0,28.3
-CH,Switzerland,published,3473,3423,98.6,5.9,6.2
+CH,Switzerland,published,3474,3424,98.6,5.9,6.2
 GB,United Kingdom,published,3467,3357,96.8,41.1,24.9
 RO,Romania,published,3361,3333,99.2,7.7,6.5
 CZ,Czechia,published,3393,3279,96.6,6.0,2.4
-PL,Poland,published,3145,3095,98.4,3.6,3.4
+PL,Poland,published,3146,3095,98.4,3.6,3.4
 IT,Italy,published,2398,2363,98.5,14.0,7.1
 NL,Netherlands,published,1758,1732,98.5,21.8,8.0
 BR,Brazil,published,1698,1662,97.9,31.2,31.2
 HU,Hungary,published,1646,1627,98.8,4.6,2.9
 SK,Slovakia,published,1475,1462,99.1,3.7,2.6
 ID,Indonesia,published,1865,1417,76.0,39.0,29.7
-BE,Belgium,published,1399,1354,96.8,19.6,12.0
+BE,Belgium,published,1400,1355,96.8,19.6,12.0
 AT,Austria,published,1371,1341,97.8,30.9,4.0
 KR,South Korea,published,1178,1156,98.1,8.8,7.2
-TR,Turkey,published,1147,1110,96.8,18.1,15.5
+TR,Turkey,published,1150,1112,96.7,18.2,15.6
 PT,Portugal,published,1094,1070,97.8,10.5,7.2
-BY,Belarus,published,1029,1025,99.6,1.0,0.6
+BY,Belarus,published,1030,1026,99.6,1.0,0.6
 SE,Sweden,published,1038,1022,98.5,9.3,11.7
 HR,Croatia,published,1025,1007,98.2,9.6,6.8
 AU,Australia,published,914,886,96.9,57.2,45.3
 CL,Chile,published,892,881,98.8,25.2,15.1
 GR,Greece,published,777,765,98.5,25.6,14.6
 MX,Mexico,published,757,734,97.0,26.0,23.0
-DK,Denmark,published,739,725,98.1,22.2,10.1
+DK,Denmark,published,740,725,98.0,22.2,10.1
 FI,Finland,published,733,714,97.4,23.2,27.5
 VN,Vietnam,published,712,700,98.3,13.4,11.6
 CN,China,published,792,676,85.4,3.7,1.9
 BG,Bulgaria,published,660,639,96.8,19.1,15.3
 NO,Norway,published,650,638,98.2,28.7,30.3
-UA,Ukraine,published,594,576,97.0,20.7,20.0
+UA,Ukraine,published,595,577,97.0,20.6,19.9
 RS,Serbia,published,585,568,97.1,6.5,5.6
 SI,Slovenia,published,490,482,98.4,5.0,3.9
 IR,Iran,published,483,474,98.1,0.6,0.8
@@ -53,10 +53,10 @@ EE,Estonia,published,354,349,98.6,42.4,34.7
 MY,Malaysia,published,321,311,96.9,34.1,29.9
 NG,Nigeria,published,314,305,97.1,25.2,22.0
 PK,Pakistan,published,302,293,97.0,28.0,24.2
-ZA,South Africa,published,274,273,99.6,20.1,13.2
 UZ,Uzbekistan,published,277,273,98.6,7.3,7.0
-LV,Latvia,published,230,226,98.3,21.7,14.2
+ZA,South Africa,published,274,273,99.6,20.1,13.2
 AE,United Arab Emirates,published,231,226,97.8,47.3,33.6
+LV,Latvia,published,230,226,98.3,21.7,14.2
 NZ,New Zealand,published,227,220,96.9,57.3,37.3
 TW,Taiwan,published,220,216,98.2,34.7,27.8
 LU,Luxembourg,published,214,212,99.1,12.3,15.1
@@ -75,19 +75,19 @@ SG,Singapore,published,127,120,94.5,60.8,58.3
 LK,Sri Lanka,published,118,114,96.6,25.4,22.8
 ME,Montenegro,published,112,110,98.2,20.9,15.5
 AZ,Azerbaijan,published,112,109,97.3,46.8,38.5
-HK,Hong Kong,published,114,108,94.7,39.8,30.6
+HK,Hong Kong,published,115,109,94.8,40.4,30.3
 CM,Cameroon,published,104,101,97.1,8.9,6.9
-GE,Georgia,published,104,100,96.2,16.0,11.0
 EG,Egypt,published,106,100,94.3,25.0,20.0
+GE,Georgia,published,102,98,96.1,16.3,11.2
 SN,Senegal,published,101,98,97.0,16.3,14.3
 EU,European Union,published,99,96,97.0,31.2,15.6
-CD,Democratic Republic of the Congo,published,93,91,97.8,17.6,15.4
+CD,Democratic Republic of the Congo,published,97,95,97.9,17.9,15.8
 ZW,Zimbabwe,published,85,83,97.6,28.9,20.5
 MK,North Macedonia,published,78,78,100.0,21.8,17.9
 BJ,Benin,published,75,75,100.0,17.3,17.3
 GH,Ghana,published,77,73,94.8,26.0,23.3
 KG,Kyrgyzstan,published,70,70,100.0,12.9,12.9
-FO,Faroe Islands,published,70,69,98.6,50.7,4.3
+FO,Faeroe Islands,published,70,69,98.6,50.7,4.3
 TN,Tunisia,published,68,65,95.6,9.2,9.2
 TJ,Tajikistan,published,65,62,95.4,3.2,3.2
 EC,Ecuador,published,63,61,96.8,32.8,29.5
@@ -95,10 +95,10 @@ MN,Mongolia,published,61,61,100.0,27.9,26.2
 YE,Yemen,published,61,60,98.4,35.0,28.3
 IQ,Iraq,published,62,58,93.5,56.9,39.7
 PS,Palestine,published,60,57,95.0,29.8,24.6
-BF,Burkina Faso,published,56,55,98.2,7.3,3.6
 NP,Nepal,published,59,55,93.2,20.0,23.6
 VE,Venezuela,published,59,55,93.2,36.4,36.4
-CY,Cyprus,published,51,51,100.0,62.7,62.7
+BF,Burkina Faso,published,56,55,98.2,7.3,3.6
+CY,Cyprus,published,52,51,98.1,62.7,62.7
 CR,Costa Rica,published,52,49,94.2,24.5,20.4
 DO,Dominican Republic,published,51,49,96.1,53.1,40.8
 BO,Bolivia,published,49,48,98.0,31.2,25.0
@@ -107,125 +107,124 @@ MT,Malta,published,49,47,95.9,57.4,53.2
 QA,Qatar,published,46,46,100.0,54.3,28.3
 AD,Andorra,published,46,45,97.8,24.4,17.8
 AO,Angola,published,45,44,97.8,22.7,15.9
-MU,Mauritius,published,44,44,100.0,36.4,25.0
 MC,Monaco,published,44,43,97.7,4.7,9.3
+MU,Mauritius,published,43,43,100.0,37.2,25.6
+XK,Kosovo,published,44,41,93.2,41.5,41.5
 AL,Albania,published,41,41,100.0,41.5,43.9
 JO,Jordan,published,41,41,100.0,43.9,29.3
-XK,Kosovo,published,44,41,93.2,41.5,41.5
 OM,Oman,published,44,40,90.9,25.0,22.5
-HN,Honduras,published,42,38,90.5,26.3,26.3
-MG,Madagascar,published,38,38,100.0,13.2,10.5
 PA,Panama,published,39,38,97.4,31.6,23.7
 TG,Togo,published,39,38,97.4,18.4,21.1
+HN,Honduras,published,42,38,90.5,26.3,26.3
+MG,Madagascar,published,38,38,100.0,13.2,10.5
 LI,Liechtenstein,published,37,37,100.0,21.6,0.0
 JM,Jamaica,published,40,36,90.0,30.6,25.0
 ET,Ethiopia,published,37,35,94.6,17.1,14.3
-AW,Aruba,published,35,34,97.1,47.1,20.6
 BM,Bermuda,published,35,34,97.1,26.5,26.5
+AW,Aruba,published,35,34,97.1,47.1,20.6
+MR,Mauritania,published,37,34,91.9,29.4,26.5
 RW,Rwanda,published,37,34,91.9,20.6,14.7
-ML,Mali,published,33,33,100.0,15.2,12.1
 SC,Seychelles,published,34,33,97.1,24.2,21.2
+ML,Mali,published,33,33,100.0,15.2,12.1
 KY,Cayman Islands,published,33,32,97.0,31.2,12.5
 GL,Greenland,published,32,32,100.0,34.4,25.0
 SM,San Marino,published,33,32,97.0,9.4,3.1
-PF,French Polynesia,published,32,31,96.9,25.8,19.4
 GM,The Gambia,published,31,31,100.0,41.9,12.9
 KW,Kuwait,published,34,31,91.2,29.0,25.8
-MR,Mauritania,published,34,31,91.2,29.0,29.0
-BS,The Bahamas,published,30,30,100.0,26.7,30.0
-CV,Cabo Verde,published,31,30,96.8,16.7,6.7
+PF,French Polynesia,published,32,31,96.9,25.8,19.4
 MW,Malawi,published,32,30,93.8,6.7,6.7
+PR,Puerto Rico,published,30,30,100.0,33.3,33.3
+CV,Republic of Cabo Verde,published,31,30,96.8,16.7,6.7
 MM,Myanmar,published,34,30,88.2,46.7,50.0
 NA,Namibia,published,30,30,100.0,0.0,3.3
-,"(other: regional or multi-country labels, unrecognised names)",not_a_country,132,125,94.7,,
+,"(other: regional or multi-country labels, unrecognised names)",not_a_country,119,112,94.1,,
+CW,Curaçao,too_few_to_say,29,25,86.2,,
+BS,Bahamas,too_few_to_say,29,29,100.0,,
 LY,Libya,too_few_to_say,29,26,89.7,,
 NC,New Caledonia,too_few_to_say,29,29,100.0,,
 CG,Republic of the Congo,too_few_to_say,28,27,96.4,,
-CW,Curaçao,too_few_to_say,28,24,85.7,,
 BH,Bahrain,too_few_to_say,26,25,96.2,,
-KH,Cambodia,too_few_to_say,26,23,88.5,,
 FJ,Fiji,too_few_to_say,26,25,96.2,,
+KH,Cambodia,too_few_to_say,26,23,88.5,,
 TT,Trinidad and Tobago,too_few_to_say,26,26,100.0,,
 BZ,Belize,too_few_to_say,25,24,96.0,,
-PR,Puerto Rico,too_few_to_say,25,25,100.0,,
-GA,Gabon,too_few_to_say,24,24,100.0,,
 JE,Jersey,too_few_to_say,24,23,95.8,,
 SY,Syria,too_few_to_say,24,24,100.0,,
+GA,Gabon,too_few_to_say,24,24,100.0,,
+BB,Barbados,too_few_to_say,23,20,87.0,,
+GN,Guinea,too_few_to_say,23,22,95.7,,
 UG,Uganda,too_few_to_say,23,23,100.0,,
-AG,Antigua and Barbuda,too_few_to_say,22,21,95.5,,
-BB,Barbados,too_few_to_say,22,19,86.4,,
 IM,Isle of Man,too_few_to_say,22,22,100.0,,
 LB,Lebanon,too_few_to_say,22,20,90.9,,
-NE,Niger,too_few_to_say,22,22,100.0,,
 SR,Suriname,too_few_to_say,22,21,95.5,,
+AG,Antigua and Barbuda,too_few_to_say,22,21,95.5,,
+NE,Niger,too_few_to_say,22,22,100.0,,
 TZ,Tanzania,too_few_to_say,22,22,100.0,,
 TD,Chad,too_few_to_say,21,21,100.0,,
+GG,Guernsey,too_few_to_say,20,19,95.0,,
+PY,Paraguay,too_few_to_say,20,20,100.0,,
 BI,Burundi,too_few_to_say,20,19,95.0,,
 GD,Grenada,too_few_to_say,20,20,100.0,,
-GN,Guinea,too_few_to_say,20,19,95.0,,
-PY,Paraguay,too_few_to_say,20,20,100.0,,
-GG,Guernsey,too_few_to_say,19,18,94.7,,
+SO,Somalia,too_few_to_say,20,20,100.0,,
 KN,Saint Kitts and Nevis,too_few_to_say,19,19,100.0,,
 DJ,Djibouti,too_few_to_say,17,16,94.1,,
-GW,Guinea-Bissau,too_few_to_say,17,16,94.1,,
 MV,Maldives,too_few_to_say,17,16,94.1,,
-SO,Somalia,too_few_to_say,17,17,100.0,,
-SV,El Salvador,too_few_to_say,16,16,100.0,,
 HT,Haiti,too_few_to_say,16,16,100.0,,
 LR,Liberia,too_few_to_say,16,13,81.2,,
+SV,El Salvador,too_few_to_say,16,16,100.0,,
 BT,Bhutan,too_few_to_say,15,13,86.7,,
 SD,Sudan,too_few_to_say,15,15,100.0,,
 KM,Comoros,too_few_to_say,14,13,92.9,,
 CU,Cuba,too_few_to_say,14,12,85.7,,
+GW,Guinea-Bissau,too_few_to_say,14,13,92.9,,
+PG,Papua New Guinea,too_few_to_say,13,12,92.3,,
 GY,Guyana,too_few_to_say,13,13,100.0,,
+LC,Saint Lucia,too_few_to_say,13,12,92.3,,
 NI,Nicaragua,too_few_to_say,13,13,100.0,,
 PW,Palau,too_few_to_say,13,13,100.0,,
-PG,Papua New Guinea,too_few_to_say,13,12,92.3,,
-LC,Saint Lucia,too_few_to_say,13,12,92.3,,
 SL,Sierra Leone,too_few_to_say,13,11,84.6,,
-AF,Afghanistan,too_few_to_say,12,11,91.7,,
 DM,Dominica,too_few_to_say,12,12,100.0,,
-TL,Timor-Leste,too_few_to_say,12,12,100.0,,
 FM,Federated States of Micronesia,too_few_to_say,12,12,100.0,,
+AF,Afghanistan,too_few_to_say,12,11,91.7,,
 LA,Laos,too_few_to_say,12,12,100.0,,
+TL,Timor-Leste,too_few_to_say,12,12,100.0,,
 ZM,Zambia,too_few_to_say,12,11,91.7,,
+GQ,Equatorial Guinea,too_few_to_say,11,11,100.0,,
+VA,Vatican,too_few_to_say,11,11,100.0,,
+TC,Turks and Caicos Islands,too_few_to_say,11,10,90.9,,
 AX,Åland Islands,too_few_to_say,11,9,81.8,,
 BW,Botswana,too_few_to_say,11,11,100.0,,
-GQ,Equatorial Guinea,too_few_to_say,11,11,100.0,,
-VA,Vatican City,too_few_to_say,11,11,100.0,,
+SS,South Sudan,too_few_to_say,10,9,90.0,,
 VG,British Virgin Islands,too_few_to_say,10,10,100.0,,
-TC,Turks and Caicos Islands,too_few_to_say,10,9,90.0,,
 CF,Central African Republic,too_few_to_say,9,9,100.0,,
-ST,São Tomé and Príncipe,too_few_to_say,9,9,100.0,,
-AI,Anguilla,too_few_to_say,8,8,100.0,,
+SX,Sint Maarten,too_few_to_say,9,9,100.0,,
+ST,São Tomé and Principe,too_few_to_say,9,9,100.0,,
 MH,Marshall Islands,too_few_to_say,8,8,100.0,,
 VC,Saint Vincent and the Grenadines,too_few_to_say,8,8,100.0,,
+AI,Anguilla,too_few_to_say,8,8,100.0,,
 WS,Samoa,too_few_to_say,8,8,100.0,,
-SX,Sint Maarten,too_few_to_say,8,8,100.0,,
-SS,South Sudan,too_few_to_say,8,7,87.5,,
-BN,Brunei,too_few_to_say,7,7,100.0,,
-,Somaliland,too_few_to_say,7,6,85.7,,
+BN,Brunei Darussalam,too_few_to_say,7,7,100.0,,
 MO,Macao,too_few_to_say,6,6,100.0,,
+MZ,Mozambique,too_few_to_say,6,6,100.0,,
 VU,Vanuatu,too_few_to_say,6,6,100.0,,
-AS,American Samoa,too_few_to_say,5,4,80.0,,
-MZ,Mozambique,too_few_to_say,5,5,100.0,,
 NU,Niue,too_few_to_say,5,5,100.0,,
-,Turkish Republic of Northern Cyprus,too_few_to_say,5,4,80.0,,
+AS,American Samoa,too_few_to_say,5,4,80.0,,
 MS,Montserrat,too_few_to_say,4,4,100.0,,
+SB,Solomon Islands,too_few_to_say,4,3,75.0,,
 TV,Tuvalu,too_few_to_say,4,4,100.0,,
 ER,Eritrea,too_few_to_say,3,3,100.0,,
-SZ,Eswatini,too_few_to_say,3,3,100.0,,
-SB,Solomon Islands,too_few_to_say,3,3,100.0,,
+,Somaliland,too_few_to_say,3,3,100.0,,
+SZ,Kingdom of eSwatini,too_few_to_say,3,3,100.0,,
+,Turkish Republic of Northern Cyprus,too_few_to_say,2,2,100.0,,
+WF,Wallis and Futuna Islands,too_few_to_say,2,2,100.0,,
 CK,Cook Islands,too_few_to_say,2,2,100.0,,
 LS,Lesotho,too_few_to_say,2,2,100.0,,
-TO,Tonga,too_few_to_say,2,2,100.0,,
 TM,Turkmenistan,too_few_to_say,2,2,100.0,,
-WF,Wallis and Futuna,too_few_to_say,2,2,100.0,,
+TO,Tonga,too_few_to_say,2,2,100.0,,
 ,Alderney,too_few_to_say,1,1,100.0,,
-FK,Falkland Islands,too_few_to_say,1,1,100.0,,
-KI,Kiribati,too_few_to_say,1,1,100.0,,
-NR,Nauru,too_few_to_say,1,1,100.0,,
-KP,North Korea,too_few_to_say,1,1,100.0,,
-MP,Northern Mariana Islands,too_few_to_say,1,1,100.0,,
-MF,Saint Martin,too_few_to_say,1,1,100.0,,
+FK,Falkland Islands / Malvinas,too_few_to_say,1,1,100.0,,
 EH,Western Sahara,too_few_to_say,1,1,100.0,,
+KI,Kiribati,too_few_to_say,1,1,100.0,,
+MP,Northern Mariana Islands,too_few_to_say,1,1,100.0,,
+NR,Nauru,too_few_to_say,1,1,100.0,,
+KP,Dem. Rep. Korea,too_few_to_say,1,1,100.0,,

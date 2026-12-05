@@ -9,20 +9,20 @@
   "definition": "Domains without an official government suffix for which two separate automated classifications by DomainScope agree that the domain is a public body. Indicative; not verified by hand.",
   "min_measured_to_publish": 30,
   "summary": {
-    "tier2_domains_found": 140791,
+    "tier2_domains_found": 140796,
     "domains_measured": 136149,
     "share_measured_pct": 96.7,
-    "country_groups": 230,
+    "country_groups": 229,
     "countries_published": 138,
-    "domains_measured_in_published_countries": 134882
+    "domains_measured_in_published_countries": 134886
   },
   "countries": [
     {
       "country_code": "US",
       "country": "United States",
       "status": "published",
-      "tier2_domains_found": 26469,
-      "domains_measured": 25123,
+      "tier2_domains_found": 26464,
+      "domains_measured": 25118,
       "share_measured_pct": 94.9,
       "big3_us_networks_pct": 44.4,
       "behind_cdn_pct": 30.9,
@@ -52,7 +52,7 @@
           "rank": 4,
           "asn": "AS209242",
           "network": "CLOUDFLARESPECTRUM Cloudflare London, LLC",
-          "domains": 1499,
+          "domains": 1498,
           "share_pct": 6.0
         },
         {
@@ -66,7 +66,7 @@
           "rank": 6,
           "asn": "AS58182",
           "network": "wix_com Wix.com Ltd.",
-          "domains": 1088,
+          "domains": 1087,
           "share_pct": 4.3
         },
         {
@@ -80,14 +80,14 @@
           "rank": 8,
           "asn": "AS8075",
           "network": "Microsoft Corporation",
-          "domains": 786,
+          "domains": 784,
           "share_pct": 3.1
         },
         {
           "rank": 9,
           "asn": "AS396982",
           "network": "Google LLC",
-          "domains": 769,
+          "domains": 768,
           "share_pct": 3.1
         },
         {
@@ -104,7 +104,7 @@
       "country": "France",
       "status": "published",
       "tier2_domains_found": 15184,
-      "domains_measured": 14759,
+      "domains_measured": 14757,
       "share_measured_pct": 97.2,
       "big3_us_networks_pct": 6.7,
       "behind_cdn_pct": 4.8,
@@ -148,7 +148,7 @@
           "rank": 6,
           "asn": "AS16509",
           "network": "Amazon.com, Inc.",
-          "domains": 445,
+          "domains": 444,
           "share_pct": 3.0
         },
         {
@@ -677,8 +677,8 @@
       "country_code": "CH",
       "country": "Switzerland",
       "status": "published",
-      "tier2_domains_found": 3473,
-      "domains_measured": 3423,
+      "tier2_domains_found": 3474,
+      "domains_measured": 3424,
       "share_measured_pct": 98.6,
       "big3_us_networks_pct": 5.9,
       "behind_cdn_pct": 6.2,
@@ -1005,7 +1005,7 @@
       "country_code": "PL",
       "country": "Poland",
       "status": "published",
-      "tier2_domains_found": 3145,
+      "tier2_domains_found": 3146,
       "domains_measured": 3095,
       "share_measured_pct": 98.4,
       "big3_us_networks_pct": 3.6,
@@ -1579,8 +1579,8 @@
       "country_code": "BE",
       "country": "Belgium",
       "status": "published",
-      "tier2_domains_found": 1399,
-      "domains_measured": 1354,
+      "tier2_domains_found": 1400,
+      "domains_measured": 1355,
       "share_measured_pct": 96.8,
       "big3_us_networks_pct": 19.6,
       "behind_cdn_pct": 12.0,
@@ -1603,8 +1603,8 @@
           "rank": 3,
           "asn": "AS34762",
           "network": "COMBELL-AS Combell NV",
-          "domains": 133,
-          "share_pct": 9.8
+          "domains": 134,
+          "share_pct": 9.9
         },
         {
           "rank": 4,
@@ -1632,7 +1632,7 @@
           "asn": "AS15383",
           "network": "Paradigm",
           "domains": 86,
-          "share_pct": 6.4
+          "share_pct": 6.3
         },
         {
           "rank": 8,
@@ -1825,11 +1825,11 @@
       "country_code": "TR",
       "country": "Turkey",
       "status": "published",
-      "tier2_domains_found": 1147,
-      "domains_measured": 1110,
-      "share_measured_pct": 96.8,
-      "big3_us_networks_pct": 18.1,
-      "behind_cdn_pct": 15.5,
+      "tier2_domains_found": 1150,
+      "domains_measured": 1112,
+      "share_measured_pct": 96.7,
+      "big3_us_networks_pct": 18.2,
+      "behind_cdn_pct": 15.6,
       "top_networks": [
         {
           "rank": 1,
@@ -1850,7 +1850,7 @@
           "asn": "AS9121",
           "network": "TTNet Turk Telekomunikasyon Anonim Sirketi",
           "domains": 85,
-          "share_pct": 7.7
+          "share_pct": 7.6
         },
         {
           "rank": 4,
@@ -1864,7 +1864,7 @@
           "asn": "AS42807",
           "network": "AEROTEK-AS CIZGI TELEKOMUNIKASYON ANONIM SIRKETI",
           "domains": 55,
-          "share_pct": 5.0
+          "share_pct": 4.9
         },
         {
           "rank": 6,
@@ -1891,7 +1891,7 @@
           "rank": 9,
           "asn": "AS47583",
           "network": "AS-HOSTINGER Hostinger Operations UAB",
-          "domains": 24,
+          "domains": 25,
           "share_pct": 2.2
         },
         {
@@ -1989,8 +1989,8 @@
       "country_code": "BY",
       "country": "Belarus",
       "status": "published",
-      "tier2_domains_found": 1029,
-      "domains_measured": 1025,
+      "tier2_domains_found": 1030,
+      "domains_measured": 1026,
       "share_measured_pct": 99.6,
       "big3_us_networks_pct": 1.0,
       "behind_cdn_pct": 0.6,
@@ -2563,9 +2563,9 @@
       "country_code": "DK",
       "country": "Denmark",
       "status": "published",
-      "tier2_domains_found": 739,
+      "tier2_domains_found": 740,
       "domains_measured": 725,
-      "share_measured_pct": 98.1,
+      "share_measured_pct": 98.0,
       "big3_us_networks_pct": 22.2,
       "behind_cdn_pct": 10.1,
       "top_networks": [
@@ -3055,18 +3055,18 @@
       "country_code": "UA",
       "country": "Ukraine",
       "status": "published",
-      "tier2_domains_found": 594,
-      "domains_measured": 576,
+      "tier2_domains_found": 595,
+      "domains_measured": 577,
       "share_measured_pct": 97.0,
-      "big3_us_networks_pct": 20.7,
-      "behind_cdn_pct": 20.0,
+      "big3_us_networks_pct": 20.6,
+      "behind_cdn_pct": 19.9,
       "top_networks": [
         {
           "rank": 1,
           "asn": "AS13335",
           "network": "Cloudflare, Inc.",
           "domains": 104,
-          "share_pct": 18.1
+          "share_pct": 18.0
         },
         {
           "rank": 2,
@@ -3105,17 +3105,17 @@
         },
         {
           "rank": 7,
-          "asn": "AS396982",
-          "network": "Google LLC",
+          "asn": "AS197695",
+          "network": "AS-REGRU \"Domain names registrar REG.RU\", Ltd",
           "domains": 13,
           "share_pct": 2.3
         },
         {
           "rank": 8,
-          "asn": "AS197695",
-          "network": "AS-REGRU \"Domain names registrar REG.RU\", Ltd",
-          "domains": 12,
-          "share_pct": 2.1
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 13,
+          "share_pct": 2.3
         },
         {
           "rank": 9,
@@ -4446,88 +4446,6 @@
       ]
     },
     {
-      "country_code": "ZA",
-      "country": "South Africa",
-      "status": "published",
-      "tier2_domains_found": 274,
-      "domains_measured": 273,
-      "share_measured_pct": 99.6,
-      "big3_us_networks_pct": 20.1,
-      "behind_cdn_pct": 13.2,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS37153",
-          "network": "Xneelo (Pty) Ltd",
-          "domains": 73,
-          "share_pct": 26.7
-        },
-        {
-          "rank": 2,
-          "asn": "AS37611",
-          "network": "AFRIHOST SP (PTY) LTD",
-          "domains": 33,
-          "share_pct": 12.1
-        },
-        {
-          "rank": 3,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 29,
-          "share_pct": 10.6
-        },
-        {
-          "rank": 4,
-          "asn": "AS327979",
-          "network": "DIAMATRIX C.C",
-          "domains": 21,
-          "share_pct": 7.7
-        },
-        {
-          "rank": 5,
-          "asn": "AS8075",
-          "network": "Microsoft Corporation",
-          "domains": 13,
-          "share_pct": 4.8
-        },
-        {
-          "rank": 6,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 12,
-          "share_pct": 4.4
-        },
-        {
-          "rank": 7,
-          "asn": "AS3741",
-          "network": "Dimension Data",
-          "domains": 8,
-          "share_pct": 2.9
-        },
-        {
-          "rank": 8,
-          "asn": "AS24940",
-          "network": "HETZNER-AS Hetzner Online GmbH",
-          "domains": 7,
-          "share_pct": 2.6
-        },
-        {
-          "rank": 9,
-          "asn": "AS14061",
-          "network": "DigitalOcean, LLC",
-          "domains": 5,
-          "share_pct": 1.8
-        },
-        {
-          "rank": 10,
-          "asn": "AS328364",
-          "network": "Host Africa (Pty) Ltd",
-          "domains": 4,
-          "share_pct": 1.5
-        }
-      ]
-    },
-    {
       "country_code": "UZ",
       "country": "Uzbekistan",
       "status": "published",
@@ -4610,84 +4528,84 @@
       ]
     },
     {
-      "country_code": "LV",
-      "country": "Latvia",
+      "country_code": "ZA",
+      "country": "South Africa",
       "status": "published",
-      "tier2_domains_found": 230,
-      "domains_measured": 226,
-      "share_measured_pct": 98.3,
-      "big3_us_networks_pct": 21.7,
-      "behind_cdn_pct": 14.2,
+      "tier2_domains_found": 274,
+      "domains_measured": 273,
+      "share_measured_pct": 99.6,
+      "big3_us_networks_pct": 20.1,
+      "behind_cdn_pct": 13.2,
       "top_networks": [
         {
           "rank": 1,
-          "asn": "AS8194",
-          "network": "VITA VAS \"Latvijas Valsts radio un televizijas centrs\"",
-          "domains": 47,
-          "share_pct": 20.8
+          "asn": "AS37153",
+          "network": "Xneelo (Pty) Ltd",
+          "domains": 73,
+          "share_pct": 26.7
         },
         {
           "rank": 2,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 39,
-          "share_pct": 17.3
+          "asn": "AS37611",
+          "network": "AFRIHOST SP (PTY) LTD",
+          "domains": 33,
+          "share_pct": 12.1
         },
         {
           "rank": 3,
-          "asn": "AS12578",
-          "network": "APOLLO-AS SIA Tet",
-          "domains": 22,
-          "share_pct": 9.7
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 29,
+          "share_pct": 10.6
         },
         {
           "rank": 4,
-          "asn": "AS43513",
-          "network": "NANO-AS Sia Nano IT",
-          "domains": 12,
-          "share_pct": 5.3
+          "asn": "AS327979",
+          "network": "DIAMATRIX C.C",
+          "domains": 21,
+          "share_pct": 7.7
         },
         {
           "rank": 5,
-          "asn": "AS12443",
-          "network": "Finance Department of Riga State City Municipality",
-          "domains": 9,
-          "share_pct": 4.0
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 13,
+          "share_pct": 4.8
         },
         {
           "rank": 6,
-          "asn": "AS60781",
-          "network": "LEASEWEB-NL-AMS-01 LeaseWeb Netherlands B.V.",
-          "domains": 9,
-          "share_pct": 4.0
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 12,
+          "share_pct": 4.4
         },
         {
           "rank": 7,
-          "asn": "AS5518",
-          "network": "TET_LV SIA Tet",
+          "asn": "AS3741",
+          "network": "Dimension Data",
           "domains": 8,
-          "share_pct": 3.5
+          "share_pct": 2.9
         },
         {
           "rank": 8,
-          "asn": "AS201547",
-          "network": "LNB National Library of Latvia",
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
           "domains": 7,
-          "share_pct": 3.1
+          "share_pct": 2.6
         },
         {
           "rank": 9,
-          "asn": "AS8075",
-          "network": "Microsoft Corporation",
-          "domains": 7,
-          "share_pct": 3.1
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 5,
+          "share_pct": 1.8
         },
         {
           "rank": 10,
-          "asn": "AS12993",
-          "network": "DEAC-AS Sabiedriba ar ierobezotu atbildibu DELSKA Latvia",
-          "domains": 6,
-          "share_pct": 2.7
+          "asn": "AS328364",
+          "network": "Host Africa (Pty) Ltd",
+          "domains": 4,
+          "share_pct": 1.5
         }
       ]
     },
@@ -4768,6 +4686,88 @@
           "rank": 10,
           "asn": "AS47583",
           "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 6,
+          "share_pct": 2.7
+        }
+      ]
+    },
+    {
+      "country_code": "LV",
+      "country": "Latvia",
+      "status": "published",
+      "tier2_domains_found": 230,
+      "domains_measured": 226,
+      "share_measured_pct": 98.3,
+      "big3_us_networks_pct": 21.7,
+      "behind_cdn_pct": 14.2,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS8194",
+          "network": "VITA VAS \"Latvijas Valsts radio un televizijas centrs\"",
+          "domains": 47,
+          "share_pct": 20.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 39,
+          "share_pct": 17.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS12578",
+          "network": "APOLLO-AS SIA Tet",
+          "domains": 22,
+          "share_pct": 9.7
+        },
+        {
+          "rank": 4,
+          "asn": "AS43513",
+          "network": "NANO-AS Sia Nano IT",
+          "domains": 12,
+          "share_pct": 5.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS12443",
+          "network": "Finance Department of Riga State City Municipality",
+          "domains": 9,
+          "share_pct": 4.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS60781",
+          "network": "LEASEWEB-NL-AMS-01 LeaseWeb Netherlands B.V.",
+          "domains": 9,
+          "share_pct": 4.0
+        },
+        {
+          "rank": 7,
+          "asn": "AS5518",
+          "network": "TET_LV SIA Tet",
+          "domains": 8,
+          "share_pct": 3.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS201547",
+          "network": "LNB National Library of Latvia",
+          "domains": 7,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 7,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 10,
+          "asn": "AS12993",
+          "network": "DEAC-AS Sabiedriba ar ierobezotu atbildibu DELSKA Latvia",
           "domains": 6,
           "share_pct": 2.7
         }
@@ -5915,7 +5915,7 @@
         {
           "rank": 10,
           "asn": "AS36914",
-          "network": "Kenya Education Network - Kenya Education Network, KE",
+          "network": "Kenya Education Network",
           "domains": 4,
           "share_pct": 3.3
         }
@@ -6215,7 +6215,7 @@
         {
           "rank": 6,
           "asn": "AS47583",
-          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "network": "AS-HOSTINGER Hostinger International Limited",
           "domains": 4,
           "share_pct": 3.7
         },
@@ -6253,39 +6253,39 @@
       "country_code": "HK",
       "country": "Hong Kong",
       "status": "published",
-      "tier2_domains_found": 114,
-      "domains_measured": 108,
-      "share_measured_pct": 94.7,
-      "big3_us_networks_pct": 39.8,
-      "behind_cdn_pct": 30.6,
+      "tier2_domains_found": 115,
+      "domains_measured": 109,
+      "share_measured_pct": 94.8,
+      "big3_us_networks_pct": 40.4,
+      "behind_cdn_pct": 30.3,
       "top_networks": [
         {
           "rank": 1,
           "asn": "AS13335",
           "network": "Cloudflare, Inc.",
           "domains": 28,
-          "share_pct": 25.9
+          "share_pct": 25.7
         },
         {
           "rank": 2,
           "asn": "AS132203",
           "network": "Tencent Building, Kejizhongyi Avenue",
           "domains": 17,
-          "share_pct": 15.7
+          "share_pct": 15.6
         },
         {
           "rank": 3,
           "asn": "AS16509",
           "network": "Amazon.com, Inc.",
-          "domains": 7,
-          "share_pct": 6.5
+          "domains": 8,
+          "share_pct": 7.3
         },
         {
           "rank": 4,
           "asn": "AS8075",
           "network": "Microsoft Corporation",
           "domains": 7,
-          "share_pct": 6.5
+          "share_pct": 6.4
         },
         {
           "rank": 5,
@@ -6327,7 +6327,7 @@
           "asn": "AS10103",
           "network": "HK Broadband Network Ltd.",
           "domains": 2,
-          "share_pct": 1.9
+          "share_pct": 1.8
         }
       ]
     },
@@ -6414,88 +6414,6 @@
       ]
     },
     {
-      "country_code": "GE",
-      "country": "Georgia",
-      "status": "published",
-      "tier2_domains_found": 104,
-      "domains_measured": 100,
-      "share_measured_pct": 96.2,
-      "big3_us_networks_pct": 16.0,
-      "behind_cdn_pct": 11.0,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS47810",
-          "network": "Proservice Proservice LLC",
-          "domains": 17,
-          "share_pct": 17.0
-        },
-        {
-          "rank": 2,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 15,
-          "share_pct": 15.0
-        },
-        {
-          "rank": 3,
-          "asn": "AS198561",
-          "network": "FAS Legal Entity Under Public Law Financial Analytical Service",
-          "domains": 6,
-          "share_pct": 6.0
-        },
-        {
-          "rank": 4,
-          "asn": "AS20545",
-          "network": "GRENA-AS Georgian Research and Educational Networking Association (GRENA)",
-          "domains": 5,
-          "share_pct": 5.0
-        },
-        {
-          "rank": 5,
-          "asn": "AS57814",
-          "network": "Cloud9 Cloud 9 Ltd.",
-          "domains": 5,
-          "share_pct": 5.0
-        },
-        {
-          "rank": 6,
-          "asn": "AS9123",
-          "network": "TimeWeb-AS JSC \"TIMEWEB\"",
-          "domains": 5,
-          "share_pct": 5.0
-        },
-        {
-          "rank": 7,
-          "asn": "AS24940",
-          "network": "HETZNER-AS Hetzner Online GmbH",
-          "domains": 3,
-          "share_pct": 3.0
-        },
-        {
-          "rank": 8,
-          "asn": "AS35805",
-          "network": "SILKNET-AS JSC \"Silknet\"",
-          "domains": 3,
-          "share_pct": 3.0
-        },
-        {
-          "rank": 9,
-          "asn": "AS57473",
-          "network": "EMIS-AS Education Managment Information System \"EMIS\"",
-          "domains": 3,
-          "share_pct": 3.0
-        },
-        {
-          "rank": 10,
-          "asn": "AS16276",
-          "network": "OVH - OVH SAS, FR",
-          "domains": 2,
-          "share_pct": 2.0
-        }
-      ]
-    },
-    {
       "country_code": "EG",
       "country": "Egypt",
       "status": "published",
@@ -6574,6 +6492,88 @@
           "network": "Vodafone Data",
           "domains": 3,
           "share_pct": 3.0
+        }
+      ]
+    },
+    {
+      "country_code": "GE",
+      "country": "Georgia",
+      "status": "published",
+      "tier2_domains_found": 102,
+      "domains_measured": 98,
+      "share_measured_pct": 96.1,
+      "big3_us_networks_pct": 16.3,
+      "behind_cdn_pct": 11.2,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS47810",
+          "network": "Proservice Proservice LLC",
+          "domains": 17,
+          "share_pct": 17.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 15,
+          "share_pct": 15.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS198561",
+          "network": "FAS Legal Entity Under Public Law Financial Analytical Service",
+          "domains": 6,
+          "share_pct": 6.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS20545",
+          "network": "GRENA-AS Georgian Research and Educational Networking Association (GRENA)",
+          "domains": 5,
+          "share_pct": 5.1
+        },
+        {
+          "rank": 5,
+          "asn": "AS57814",
+          "network": "Cloud9 Cloud 9 Ltd.",
+          "domains": 5,
+          "share_pct": 5.1
+        },
+        {
+          "rank": 6,
+          "asn": "AS9123",
+          "network": "TimeWeb-AS JSC \"TIMEWEB\"",
+          "domains": 5,
+          "share_pct": 5.1
+        },
+        {
+          "rank": 7,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 3,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS35805",
+          "network": "SILKNET-AS JSC \"Silknet\"",
+          "domains": 3,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 9,
+          "asn": "AS57473",
+          "network": "EMIS-AS Education Managment Information System \"EMIS\"",
+          "domains": 3,
+          "share_pct": 3.1
+        },
+        {
+          "rank": 10,
+          "asn": "AS16276",
+          "network": "OVH - OVH SAS, FR",
+          "domains": 2,
+          "share_pct": 2.0
         }
       ]
     },
@@ -6745,81 +6745,81 @@
       "country_code": "CD",
       "country": "Democratic Republic of the Congo",
       "status": "published",
-      "tier2_domains_found": 93,
-      "domains_measured": 91,
-      "share_measured_pct": 97.8,
-      "big3_us_networks_pct": 17.6,
-      "behind_cdn_pct": 15.4,
+      "tier2_domains_found": 97,
+      "domains_measured": 95,
+      "share_measured_pct": 97.9,
+      "big3_us_networks_pct": 17.9,
+      "behind_cdn_pct": 15.8,
       "top_networks": [
         {
           "rank": 1,
           "asn": "AS13335",
           "network": "Cloudflare, Inc.",
-          "domains": 11,
-          "share_pct": 12.1
+          "domains": 12,
+          "share_pct": 12.6
         },
         {
           "rank": 2,
           "asn": "AS210403",
           "network": "LWS Groupe LWS SARL",
-          "domains": 8,
-          "share_pct": 8.8
+          "domains": 9,
+          "share_pct": 9.5
         },
         {
           "rank": 3,
           "asn": "AS24940",
           "network": "HETZNER-AS Hetzner Online GmbH",
           "domains": 8,
-          "share_pct": 8.8
+          "share_pct": 8.4
         },
         {
           "rank": 4,
           "asn": "AS328442",
           "network": "United SA",
           "domains": 7,
-          "share_pct": 7.7
+          "share_pct": 7.4
         },
         {
           "rank": 5,
           "asn": "AS47583",
           "network": "AS-HOSTINGER Hostinger Operations UAB",
           "domains": 6,
-          "share_pct": 6.6
+          "share_pct": 6.3
         },
         {
           "rank": 6,
-          "asn": "AS14555",
-          "network": "LiquidNet US LLC",
-          "domains": 4,
-          "share_pct": 4.4
+          "asn": "AS50474",
+          "network": "O2SWITCH O2SWITCH SAS",
+          "domains": 6,
+          "share_pct": 6.3
         },
         {
           "rank": 7,
-          "asn": "AS16276",
-          "network": "OVH OVH SAS",
+          "asn": "AS14555",
+          "network": "LiquidNet US LLC",
           "domains": 4,
-          "share_pct": 4.4
+          "share_pct": 4.2
         },
         {
           "rank": 8,
-          "asn": "AS50474",
-          "network": "O2SWITCH O2SWITCH SAS",
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
           "domains": 4,
-          "share_pct": 4.4
+          "share_pct": 4.2
         },
         {
           "rank": 9,
           "asn": "AS14061",
           "network": "DigitalOcean, LLC",
           "domains": 3,
-          "share_pct": 3.3
+          "share_pct": 3.2
         },
         {
           "rank": 10,
           "asn": "AS34762",
           "network": "COMBELL-AS Combell NV",
           "domains": 3,
-          "share_pct": 3.3
+          "share_pct": 3.2
         }
       ]
     },
@@ -7063,7 +7063,7 @@
         {
           "rank": 10,
           "asn": "AS47583",
-          "network": "AS-HOSTINGER Hostinger International Limited",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
           "domains": 2,
           "share_pct": 2.7
         }
@@ -7235,7 +7235,7 @@
     },
     {
       "country_code": "FO",
-      "country": "Faroe Islands",
+      "country": "Faeroe Islands",
       "status": "published",
       "tier2_domains_found": 70,
       "domains_measured": 69,
@@ -7890,88 +7890,6 @@
       ]
     },
     {
-      "country_code": "BF",
-      "country": "Burkina Faso",
-      "status": "published",
-      "tier2_domains_found": 56,
-      "domains_measured": 55,
-      "share_measured_pct": 98.2,
-      "big3_us_networks_pct": 7.3,
-      "behind_cdn_pct": 3.6,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS16276",
-          "network": "OVH OVH SAS",
-          "domains": 12,
-          "share_pct": 21.8
-        },
-        {
-          "rank": 2,
-          "asn": "AS327871",
-          "network": "Agence Nationale de Promotion des TIC (ANPTIC)",
-          "domains": 5,
-          "share_pct": 9.1
-        },
-        {
-          "rank": 3,
-          "asn": "AS53589",
-          "network": "PlanetHoster",
-          "domains": 5,
-          "share_pct": 9.1
-        },
-        {
-          "rank": 4,
-          "asn": "AS25543",
-          "network": "ONATEL (Office National des Telecommunications, PTT)",
-          "domains": 4,
-          "share_pct": 7.3
-        },
-        {
-          "rank": 5,
-          "asn": "AS29222",
-          "network": "Infomaniak-AS Infomaniak Network SA",
-          "domains": 4,
-          "share_pct": 7.3
-        },
-        {
-          "rank": 6,
-          "asn": "AS329744",
-          "network": "IKA SOLUTION LIMTED",
-          "domains": 3,
-          "share_pct": 5.5
-        },
-        {
-          "rank": 7,
-          "asn": "AS47583",
-          "network": "AS-HOSTINGER Hostinger Operations UAB",
-          "domains": 3,
-          "share_pct": 5.5
-        },
-        {
-          "rank": 8,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 2,
-          "share_pct": 3.6
-        },
-        {
-          "rank": 9,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 2,
-          "share_pct": 3.6
-        },
-        {
-          "rank": 10,
-          "asn": "AS210403",
-          "network": "LWS Groupe LWS SARL",
-          "domains": 2,
-          "share_pct": 3.6
-        }
-      ]
-    },
-    {
       "country_code": "NP",
       "country": "Nepal",
       "status": "published",
@@ -8012,7 +7930,7 @@
         {
           "rank": 5,
           "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
+          "network": "AMAZON-02 - Amazon.com, Inc., US",
           "domains": 2,
           "share_pct": 3.6
         },
@@ -8136,12 +8054,94 @@
       ]
     },
     {
+      "country_code": "BF",
+      "country": "Burkina Faso",
+      "status": "published",
+      "tier2_domains_found": 56,
+      "domains_measured": 55,
+      "share_measured_pct": 98.2,
+      "big3_us_networks_pct": 7.3,
+      "behind_cdn_pct": 3.6,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 12,
+          "share_pct": 21.8
+        },
+        {
+          "rank": 2,
+          "asn": "AS327871",
+          "network": "Agence Nationale de Promotion des TIC (ANPTIC)",
+          "domains": 5,
+          "share_pct": 9.1
+        },
+        {
+          "rank": 3,
+          "asn": "AS53589",
+          "network": "PlanetHoster",
+          "domains": 5,
+          "share_pct": 9.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS25543",
+          "network": "ONATEL (Office National des Telecommunications, PTT)",
+          "domains": 4,
+          "share_pct": 7.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS29222",
+          "network": "Infomaniak-AS Infomaniak Network SA",
+          "domains": 4,
+          "share_pct": 7.3
+        },
+        {
+          "rank": 6,
+          "asn": "AS329744",
+          "network": "IKA SOLUTION LIMTED",
+          "domains": 3,
+          "share_pct": 5.5
+        },
+        {
+          "rank": 7,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 3,
+          "share_pct": 5.5
+        },
+        {
+          "rank": 8,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 2,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 3.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS210403",
+          "network": "LWS Groupe LWS SARL",
+          "domains": 2,
+          "share_pct": 3.6
+        }
+      ]
+    },
+    {
       "country_code": "CY",
       "country": "Cyprus",
       "status": "published",
-      "tier2_domains_found": 51,
+      "tier2_domains_found": 52,
       "domains_measured": 51,
-      "share_measured_pct": 100.0,
+      "share_measured_pct": 98.1,
       "big3_us_networks_pct": 62.7,
       "behind_cdn_pct": 62.7,
       "top_networks": [
@@ -8874,88 +8874,6 @@
       ]
     },
     {
-      "country_code": "MU",
-      "country": "Mauritius",
-      "status": "published",
-      "tier2_domains_found": 44,
-      "domains_measured": 44,
-      "share_measured_pct": 100.0,
-      "big3_us_networks_pct": 36.4,
-      "behind_cdn_pct": 25.0,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 12,
-          "share_pct": 27.3
-        },
-        {
-          "rank": 2,
-          "asn": "AS23889",
-          "network": "Mauritius Telecom Ltd",
-          "domains": 4,
-          "share_pct": 9.1
-        },
-        {
-          "rank": 3,
-          "asn": "AS60781",
-          "network": "LEASEWEB-NL-AMS-01 LeaseWeb Netherlands B.V.",
-          "domains": 3,
-          "share_pct": 6.8
-        },
-        {
-          "rank": 4,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 2,
-          "share_pct": 4.5
-        },
-        {
-          "rank": 5,
-          "asn": "AS20473",
-          "network": "The Constant Company, LLC",
-          "domains": 2,
-          "share_pct": 4.5
-        },
-        {
-          "rank": 6,
-          "asn": "AS53589",
-          "network": "PlanetHoster",
-          "domains": 2,
-          "share_pct": 4.5
-        },
-        {
-          "rank": 7,
-          "asn": "AS11042",
-          "network": "NETWORK TRANSIT HOLDINGS LLC",
-          "domains": 1,
-          "share_pct": 2.3
-        },
-        {
-          "rank": 8,
-          "asn": "AS14061",
-          "network": "DigitalOcean, LLC",
-          "domains": 1,
-          "share_pct": 2.3
-        },
-        {
-          "rank": 9,
-          "asn": "AS15169",
-          "network": "",
-          "domains": 1,
-          "share_pct": 2.3
-        },
-        {
-          "rank": 10,
-          "asn": "AS16276",
-          "network": "OVH OVH SAS",
-          "domains": 1,
-          "share_pct": 2.3
-        }
-      ]
-    },
-    {
       "country_code": "MC",
       "country": "Monaco",
       "status": "published",
@@ -9034,6 +8952,170 @@
           "network": "Fastly, Inc.",
           "domains": 1,
           "share_pct": 2.3
+        }
+      ]
+    },
+    {
+      "country_code": "MU",
+      "country": "Mauritius",
+      "status": "published",
+      "tier2_domains_found": 43,
+      "domains_measured": 43,
+      "share_measured_pct": 100.0,
+      "big3_us_networks_pct": 37.2,
+      "behind_cdn_pct": 25.6,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 12,
+          "share_pct": 27.9
+        },
+        {
+          "rank": 2,
+          "asn": "AS23889",
+          "network": "Mauritius Telecom Ltd",
+          "domains": 4,
+          "share_pct": 9.3
+        },
+        {
+          "rank": 3,
+          "asn": "AS60781",
+          "network": "LEASEWEB-NL-AMS-01 LeaseWeb Netherlands B.V.",
+          "domains": 3,
+          "share_pct": 7.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 4.7
+        },
+        {
+          "rank": 5,
+          "asn": "AS20473",
+          "network": "The Constant Company, LLC",
+          "domains": 2,
+          "share_pct": 4.7
+        },
+        {
+          "rank": 6,
+          "asn": "AS53589",
+          "network": "PlanetHoster",
+          "domains": 2,
+          "share_pct": 4.7
+        },
+        {
+          "rank": 7,
+          "asn": "AS11042",
+          "network": "NETWORK TRANSIT HOLDINGS LLC",
+          "domains": 1,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 1,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS15169",
+          "network": "",
+          "domains": 1,
+          "share_pct": 2.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 1,
+          "share_pct": 2.3
+        }
+      ]
+    },
+    {
+      "country_code": "XK",
+      "country": "Kosovo",
+      "status": "published",
+      "tier2_domains_found": 44,
+      "domains_measured": 41,
+      "share_measured_pct": 93.2,
+      "big3_us_networks_pct": 41.5,
+      "behind_cdn_pct": 41.5,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 14,
+          "share_pct": 34.1
+        },
+        {
+          "rank": 2,
+          "asn": "AS21246",
+          "network": "IPKO-AS IPKO Telecommunications LLC",
+          "domains": 5,
+          "share_pct": 12.2
+        },
+        {
+          "rank": 3,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 3,
+          "share_pct": 7.3
+        },
+        {
+          "rank": 4,
+          "asn": "AS21499",
+          "network": "GODADDY-SXB Host Europe GmbH",
+          "domains": 2,
+          "share_pct": 4.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS22612",
+          "network": "Namecheap, Inc.",
+          "domains": 2,
+          "share_pct": 4.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 2,
+          "share_pct": 4.9
+        },
+        {
+          "rank": 7,
+          "asn": "AS8661",
+          "network": "PTK Telekomi i Kosoves SH.A.",
+          "domains": 2,
+          "share_pct": 4.9
+        },
+        {
+          "rank": 8,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 1,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 9,
+          "asn": "AS15440",
+          "network": "Baltneta UAB \"Baltnetos komunikacijos\"",
+          "domains": 1,
+          "share_pct": 2.4
+        },
+        {
+          "rank": 10,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 1,
+          "share_pct": 2.4
         }
       ]
     },
@@ -9202,88 +9284,6 @@
       ]
     },
     {
-      "country_code": "XK",
-      "country": "Kosovo",
-      "status": "published",
-      "tier2_domains_found": 44,
-      "domains_measured": 41,
-      "share_measured_pct": 93.2,
-      "big3_us_networks_pct": 41.5,
-      "behind_cdn_pct": 41.5,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 14,
-          "share_pct": 34.1
-        },
-        {
-          "rank": 2,
-          "asn": "AS21246",
-          "network": "IPKO-AS IPKO Telecommunications LLC",
-          "domains": 5,
-          "share_pct": 12.2
-        },
-        {
-          "rank": 3,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 3,
-          "share_pct": 7.3
-        },
-        {
-          "rank": 4,
-          "asn": "AS21499",
-          "network": "GODADDY-SXB Host Europe GmbH",
-          "domains": 2,
-          "share_pct": 4.9
-        },
-        {
-          "rank": 5,
-          "asn": "AS22612",
-          "network": "Namecheap, Inc.",
-          "domains": 2,
-          "share_pct": 4.9
-        },
-        {
-          "rank": 6,
-          "asn": "AS47583",
-          "network": "AS-HOSTINGER Hostinger Operations UAB",
-          "domains": 2,
-          "share_pct": 4.9
-        },
-        {
-          "rank": 7,
-          "asn": "AS8661",
-          "network": "PTK Telekomi i Kosoves SH.A.",
-          "domains": 2,
-          "share_pct": 4.9
-        },
-        {
-          "rank": 8,
-          "asn": "AS14061",
-          "network": "DigitalOcean, LLC",
-          "domains": 1,
-          "share_pct": 2.4
-        },
-        {
-          "rank": 9,
-          "asn": "AS15440",
-          "network": "Baltneta UAB \"Baltnetos komunikacijos\"",
-          "domains": 1,
-          "share_pct": 2.4
-        },
-        {
-          "rank": 10,
-          "asn": "AS16276",
-          "network": "OVH OVH SAS",
-          "domains": 1,
-          "share_pct": 2.4
-        }
-      ]
-    },
-    {
       "country_code": "OM",
       "country": "Oman",
       "status": "published",
@@ -9362,170 +9362,6 @@
           "network": "NMM-AS Neue Medien Muennich GmbH",
           "domains": 1,
           "share_pct": 2.5
-        }
-      ]
-    },
-    {
-      "country_code": "HN",
-      "country": "Honduras",
-      "status": "published",
-      "tier2_domains_found": 42,
-      "domains_measured": 38,
-      "share_measured_pct": 90.5,
-      "big3_us_networks_pct": 26.3,
-      "behind_cdn_pct": 26.3,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 7,
-          "share_pct": 18.4
-        },
-        {
-          "rank": 2,
-          "asn": "AS46606",
-          "network": "Unified Layer",
-          "domains": 7,
-          "share_pct": 18.4
-        },
-        {
-          "rank": 3,
-          "asn": "AS47583",
-          "network": "AS-HOSTINGER Hostinger Operations UAB",
-          "domains": 4,
-          "share_pct": 10.5
-        },
-        {
-          "rank": 4,
-          "asn": "AS19871",
-          "network": "Network Solutions, LLC",
-          "domains": 2,
-          "share_pct": 5.3
-        },
-        {
-          "rank": 5,
-          "asn": "AS40021",
-          "network": "Contabo Inc.",
-          "domains": 2,
-          "share_pct": 5.3
-        },
-        {
-          "rank": 6,
-          "asn": "AS14061",
-          "network": "DigitalOcean, LLC",
-          "domains": 1,
-          "share_pct": 2.6
-        },
-        {
-          "rank": 7,
-          "asn": "AS14618",
-          "network": "Amazon.com, Inc.",
-          "domains": 1,
-          "share_pct": 2.6
-        },
-        {
-          "rank": 8,
-          "asn": "AS16276",
-          "network": "OVH OVH SAS",
-          "domains": 1,
-          "share_pct": 2.6
-        },
-        {
-          "rank": 9,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 1,
-          "share_pct": 2.6
-        },
-        {
-          "rank": 10,
-          "asn": "AS19551",
-          "network": "Incapsula Inc",
-          "domains": 1,
-          "share_pct": 2.6
-        }
-      ]
-    },
-    {
-      "country_code": "MG",
-      "country": "Madagascar",
-      "status": "published",
-      "tier2_domains_found": 38,
-      "domains_measured": 38,
-      "share_measured_pct": 100.0,
-      "big3_us_networks_pct": 13.2,
-      "behind_cdn_pct": 10.5,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS16276",
-          "network": "OVH OVH SAS",
-          "domains": 10,
-          "share_pct": 26.3
-        },
-        {
-          "rank": 2,
-          "asn": "AS37054",
-          "network": "Telecom Malagasy",
-          "domains": 5,
-          "share_pct": 13.2
-        },
-        {
-          "rank": 3,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 4,
-          "share_pct": 10.5
-        },
-        {
-          "rank": 4,
-          "asn": "AS47583",
-          "network": "AS-HOSTINGER Hostinger Operations UAB",
-          "domains": 4,
-          "share_pct": 10.5
-        },
-        {
-          "rank": 5,
-          "asn": "AS50474",
-          "network": "O2SWITCH O2SWITCH SAS",
-          "domains": 4,
-          "share_pct": 10.5
-        },
-        {
-          "rank": 6,
-          "asn": "AS53589",
-          "network": "PlanetHoster",
-          "domains": 3,
-          "share_pct": 7.9
-        },
-        {
-          "rank": 7,
-          "asn": "AS24940",
-          "network": "HETZNER-AS Hetzner Online GmbH",
-          "domains": 2,
-          "share_pct": 5.3
-        },
-        {
-          "rank": 8,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 1,
-          "share_pct": 2.6
-        },
-        {
-          "rank": 9,
-          "asn": "AS197695",
-          "network": "AS-REGRU \"Domain names registrar REG.RU\", Ltd",
-          "domains": 1,
-          "share_pct": 2.6
-        },
-        {
-          "rank": 10,
-          "asn": "AS203476",
-          "network": "GANDI-AS-2 GANDI SAS",
-          "domains": 1,
-          "share_pct": 2.6
         }
       ]
     },
@@ -9688,6 +9524,170 @@
           "rank": 10,
           "asn": "AS16509",
           "network": "Amazon.com, Inc.",
+          "domains": 1,
+          "share_pct": 2.6
+        }
+      ]
+    },
+    {
+      "country_code": "HN",
+      "country": "Honduras",
+      "status": "published",
+      "tier2_domains_found": 42,
+      "domains_measured": 38,
+      "share_measured_pct": 90.5,
+      "big3_us_networks_pct": 26.3,
+      "behind_cdn_pct": 26.3,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 7,
+          "share_pct": 18.4
+        },
+        {
+          "rank": 2,
+          "asn": "AS46606",
+          "network": "Unified Layer",
+          "domains": 7,
+          "share_pct": 18.4
+        },
+        {
+          "rank": 3,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 4,
+          "share_pct": 10.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS19871",
+          "network": "Network Solutions, LLC",
+          "domains": 2,
+          "share_pct": 5.3
+        },
+        {
+          "rank": 5,
+          "asn": "AS40021",
+          "network": "Contabo Inc.",
+          "domains": 2,
+          "share_pct": 5.3
+        },
+        {
+          "rank": 6,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 1,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 7,
+          "asn": "AS14618",
+          "network": "Amazon.com, Inc.",
+          "domains": 1,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 8,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 1,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 1,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS19551",
+          "network": "Incapsula Inc",
+          "domains": 1,
+          "share_pct": 2.6
+        }
+      ]
+    },
+    {
+      "country_code": "MG",
+      "country": "Madagascar",
+      "status": "published",
+      "tier2_domains_found": 38,
+      "domains_measured": 38,
+      "share_measured_pct": 100.0,
+      "big3_us_networks_pct": 13.2,
+      "behind_cdn_pct": 10.5,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 10,
+          "share_pct": 26.3
+        },
+        {
+          "rank": 2,
+          "asn": "AS37054",
+          "network": "Telecom Malagasy",
+          "domains": 5,
+          "share_pct": 13.2
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 4,
+          "share_pct": 10.5
+        },
+        {
+          "rank": 4,
+          "asn": "AS47583",
+          "network": "AS-HOSTINGER Hostinger Operations UAB",
+          "domains": 4,
+          "share_pct": 10.5
+        },
+        {
+          "rank": 5,
+          "asn": "AS50474",
+          "network": "O2SWITCH O2SWITCH SAS",
+          "domains": 4,
+          "share_pct": 10.5
+        },
+        {
+          "rank": 6,
+          "asn": "AS53589",
+          "network": "PlanetHoster",
+          "domains": 3,
+          "share_pct": 7.9
+        },
+        {
+          "rank": 7,
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
+          "domains": 2,
+          "share_pct": 5.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 1,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 9,
+          "asn": "AS197695",
+          "network": "AS-REGRU \"Domain names registrar REG.RU\", Ltd",
+          "domains": 1,
+          "share_pct": 2.6
+        },
+        {
+          "rank": 10,
+          "asn": "AS203476",
+          "network": "GANDI-AS-2 GANDI SAS",
           "domains": 1,
           "share_pct": 2.6
         }
@@ -9940,88 +9940,6 @@
       ]
     },
     {
-      "country_code": "AW",
-      "country": "Aruba",
-      "status": "published",
-      "tier2_domains_found": 35,
-      "domains_measured": 34,
-      "share_measured_pct": 97.1,
-      "big3_us_networks_pct": 47.1,
-      "behind_cdn_pct": 20.6,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 8,
-          "share_pct": 23.5
-        },
-        {
-          "rank": 2,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 7,
-          "share_pct": 20.6
-        },
-        {
-          "rank": 3,
-          "asn": "AS30148",
-          "network": "Sucuri",
-          "domains": 5,
-          "share_pct": 14.7
-        },
-        {
-          "rank": 4,
-          "asn": "AS11816",
-          "network": "SERVICIO DI TELECOMUNICACION DI ARUBA (SETAR) N.V.",
-          "domains": 4,
-          "share_pct": 11.8
-        },
-        {
-          "rank": 5,
-          "asn": "AS14061",
-          "network": "DigitalOcean, LLC",
-          "domains": 1,
-          "share_pct": 2.9
-        },
-        {
-          "rank": 6,
-          "asn": "AS15169",
-          "network": "Google LLC",
-          "domains": 1,
-          "share_pct": 2.9
-        },
-        {
-          "rank": 7,
-          "asn": "AS20473",
-          "network": "The Constant Company, LLC",
-          "domains": 1,
-          "share_pct": 2.9
-        },
-        {
-          "rank": 8,
-          "asn": "AS209242",
-          "network": "CLOUDFLARESPECTRUM - Cloudflare London, LLC, US",
-          "domains": 1,
-          "share_pct": 2.9
-        },
-        {
-          "rank": 9,
-          "asn": "AS22612",
-          "network": "Namecheap, Inc.",
-          "domains": 1,
-          "share_pct": 2.9
-        },
-        {
-          "rank": 10,
-          "asn": "AS29873",
-          "network": "Newfold Digital, Inc.",
-          "domains": 1,
-          "share_pct": 2.9
-        }
-      ]
-    },
-    {
       "country_code": "BM",
       "country": "Bermuda",
       "status": "published",
@@ -10104,6 +10022,170 @@
       ]
     },
     {
+      "country_code": "AW",
+      "country": "Aruba",
+      "status": "published",
+      "tier2_domains_found": 35,
+      "domains_measured": 34,
+      "share_measured_pct": 97.1,
+      "big3_us_networks_pct": 47.1,
+      "behind_cdn_pct": 20.6,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 8,
+          "share_pct": 23.5
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 7,
+          "share_pct": 20.6
+        },
+        {
+          "rank": 3,
+          "asn": "AS30148",
+          "network": "Sucuri",
+          "domains": 5,
+          "share_pct": 14.7
+        },
+        {
+          "rank": 4,
+          "asn": "AS11816",
+          "network": "SERVICIO DI TELECOMUNICACION DI ARUBA (SETAR) N.V.",
+          "domains": 4,
+          "share_pct": 11.8
+        },
+        {
+          "rank": 5,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 1,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS15169",
+          "network": "Google LLC",
+          "domains": 1,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 7,
+          "asn": "AS20473",
+          "network": "The Constant Company, LLC",
+          "domains": 1,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 8,
+          "asn": "AS209242",
+          "network": "CLOUDFLARESPECTRUM - Cloudflare London, LLC, US",
+          "domains": 1,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 9,
+          "asn": "AS22612",
+          "network": "Namecheap, Inc.",
+          "domains": 1,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 10,
+          "asn": "AS29873",
+          "network": "Newfold Digital, Inc.",
+          "domains": 1,
+          "share_pct": 2.9
+        }
+      ]
+    },
+    {
+      "country_code": "MR",
+      "country": "Mauritania",
+      "status": "published",
+      "tier2_domains_found": 37,
+      "domains_measured": 34,
+      "share_measured_pct": 91.9,
+      "big3_us_networks_pct": 29.4,
+      "behind_cdn_pct": 26.5,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 7,
+          "share_pct": 20.6
+        },
+        {
+          "rank": 2,
+          "asn": "AS29544",
+          "network": "Mauritanian Telecommunication Company",
+          "domains": 5,
+          "share_pct": 14.7
+        },
+        {
+          "rank": 3,
+          "asn": "AS29222",
+          "network": "Infomaniak-AS Infomaniak Network SA",
+          "domains": 4,
+          "share_pct": 11.8
+        },
+        {
+          "rank": 4,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 5.9
+        },
+        {
+          "rank": 5,
+          "asn": "AS53589",
+          "network": "PlanetHoster",
+          "domains": 2,
+          "share_pct": 5.9
+        },
+        {
+          "rank": 6,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 1,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 7,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 1,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 8,
+          "asn": "AS204800",
+          "network": "WHG-SGP WHG Hosting Services Ltd",
+          "domains": 1,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 9,
+          "asn": "AS209242",
+          "network": "CLOUDFLARESPECTRUM Cloudflare London, LLC",
+          "domains": 1,
+          "share_pct": 2.9
+        },
+        {
+          "rank": 10,
+          "asn": "AS209341",
+          "network": "WHG-FRA WHG Hosting Services Ltd",
+          "domains": 1,
+          "share_pct": 2.9
+        }
+      ]
+    },
+    {
       "country_code": "RW",
       "country": "Rwanda",
       "status": "published",
@@ -10130,7 +10212,7 @@
         {
           "rank": 3,
           "asn": "AS46606",
-          "network": "UNIFIEDLAYER-AS-1 - Unified Layer, US",
+          "network": "Unified Layer",
           "domains": 2,
           "share_pct": 5.9
         },
@@ -10182,88 +10264,6 @@
           "network": "Shock Hosting LLC",
           "domains": 1,
           "share_pct": 2.9
-        }
-      ]
-    },
-    {
-      "country_code": "ML",
-      "country": "Mali",
-      "status": "published",
-      "tier2_domains_found": 33,
-      "domains_measured": 33,
-      "share_measured_pct": 100.0,
-      "big3_us_networks_pct": 15.2,
-      "behind_cdn_pct": 12.1,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS30985",
-          "network": "Orange Mali SA",
-          "domains": 6,
-          "share_pct": 18.2
-        },
-        {
-          "rank": 2,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 4,
-          "share_pct": 12.1
-        },
-        {
-          "rank": 3,
-          "asn": "AS210403",
-          "network": "LWS Groupe LWS SARL",
-          "domains": 3,
-          "share_pct": 9.1
-        },
-        {
-          "rank": 4,
-          "asn": "AS53589",
-          "network": "PlanetHoster",
-          "domains": 3,
-          "share_pct": 9.1
-        },
-        {
-          "rank": 5,
-          "asn": "AS328284",
-          "network": "Société Malienne de Transmission et de Diffusion",
-          "domains": 2,
-          "share_pct": 6.1
-        },
-        {
-          "rank": 6,
-          "asn": "AS36864",
-          "network": "AFRIBONE MALI SA",
-          "domains": 2,
-          "share_pct": 6.1
-        },
-        {
-          "rank": 7,
-          "asn": "AS40021",
-          "network": "Contabo Inc.",
-          "domains": 2,
-          "share_pct": 6.1
-        },
-        {
-          "rank": 8,
-          "asn": "AS12876",
-          "network": "AS12876 Scaleway SAS",
-          "domains": 1,
-          "share_pct": 3.0
-        },
-        {
-          "rank": 9,
-          "asn": "AS14061",
-          "network": "DigitalOcean, LLC",
-          "domains": 1,
-          "share_pct": 3.0
-        },
-        {
-          "rank": 10,
-          "asn": "AS16276",
-          "network": "OVH OVH SAS",
-          "domains": 1,
-          "share_pct": 3.0
         }
       ]
     },
@@ -10344,6 +10344,88 @@
           "rank": 10,
           "asn": "AS19853",
           "network": "OrangeHost",
+          "domains": 1,
+          "share_pct": 3.0
+        }
+      ]
+    },
+    {
+      "country_code": "ML",
+      "country": "Mali",
+      "status": "published",
+      "tier2_domains_found": 33,
+      "domains_measured": 33,
+      "share_measured_pct": 100.0,
+      "big3_us_networks_pct": 15.2,
+      "behind_cdn_pct": 12.1,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS30985",
+          "network": "Orange Mali SA",
+          "domains": 6,
+          "share_pct": 18.2
+        },
+        {
+          "rank": 2,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 4,
+          "share_pct": 12.1
+        },
+        {
+          "rank": 3,
+          "asn": "AS210403",
+          "network": "LWS Groupe LWS SARL",
+          "domains": 3,
+          "share_pct": 9.1
+        },
+        {
+          "rank": 4,
+          "asn": "AS53589",
+          "network": "PlanetHoster",
+          "domains": 3,
+          "share_pct": 9.1
+        },
+        {
+          "rank": 5,
+          "asn": "AS328284",
+          "network": "Société Malienne de Transmission et de Diffusion",
+          "domains": 2,
+          "share_pct": 6.1
+        },
+        {
+          "rank": 6,
+          "asn": "AS36864",
+          "network": "AFRIBONE MALI SA",
+          "domains": 2,
+          "share_pct": 6.1
+        },
+        {
+          "rank": 7,
+          "asn": "AS40021",
+          "network": "Contabo Inc.",
+          "domains": 2,
+          "share_pct": 6.1
+        },
+        {
+          "rank": 8,
+          "asn": "AS12876",
+          "network": "AS12876 Scaleway SAS",
+          "domains": 1,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 9,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 1,
+          "share_pct": 3.0
+        },
+        {
+          "rank": 10,
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
           "domains": 1,
           "share_pct": 3.0
         }
@@ -10582,88 +10664,6 @@
       ]
     },
     {
-      "country_code": "PF",
-      "country": "French Polynesia",
-      "status": "published",
-      "tier2_domains_found": 32,
-      "domains_measured": 31,
-      "share_measured_pct": 96.9,
-      "big3_us_networks_pct": 25.8,
-      "behind_cdn_pct": 19.4,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS9471",
-          "network": "ONATI",
-          "domains": 7,
-          "share_pct": 22.6
-        },
-        {
-          "rank": 2,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 6,
-          "share_pct": 19.4
-        },
-        {
-          "rank": 3,
-          "asn": "AS16276",
-          "network": "OVH OVH SAS",
-          "domains": 6,
-          "share_pct": 19.4
-        },
-        {
-          "rank": 4,
-          "asn": "AS15169",
-          "network": "Google LLC",
-          "domains": 4,
-          "share_pct": 12.9
-        },
-        {
-          "rank": 5,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 2,
-          "share_pct": 6.5
-        },
-        {
-          "rank": 6,
-          "asn": "AS50474",
-          "network": "O2SWITCH O2SWITCH SAS",
-          "domains": 2,
-          "share_pct": 6.5
-        },
-        {
-          "rank": 7,
-          "asn": "AS24940",
-          "network": "HETZNER-AS Hetzner Online GmbH",
-          "domains": 1,
-          "share_pct": 3.2
-        },
-        {
-          "rank": 8,
-          "asn": "AS50624",
-          "network": "OUTSCALE Outscale SASU",
-          "domains": 1,
-          "share_pct": 3.2
-        },
-        {
-          "rank": 9,
-          "asn": "AS53831",
-          "network": "Squarespace, Inc.",
-          "domains": 1,
-          "share_pct": 3.2
-        },
-        {
-          "rank": 10,
-          "asn": "AS54113",
-          "network": "Fastly, Inc.",
-          "domains": 1,
-          "share_pct": 3.2
-        }
-      ]
-    },
-    {
       "country_code": "GM",
       "country": "The Gambia",
       "status": "published",
@@ -10828,248 +10828,84 @@
       ]
     },
     {
-      "country_code": "MR",
-      "country": "Mauritania",
+      "country_code": "PF",
+      "country": "French Polynesia",
       "status": "published",
-      "tier2_domains_found": 34,
+      "tier2_domains_found": 32,
       "domains_measured": 31,
-      "share_measured_pct": 91.2,
-      "big3_us_networks_pct": 29.0,
-      "behind_cdn_pct": 29.0,
+      "share_measured_pct": 96.9,
+      "big3_us_networks_pct": 25.8,
+      "behind_cdn_pct": 19.4,
       "top_networks": [
         {
           "rank": 1,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
+          "asn": "AS9471",
+          "network": "ONATI",
           "domains": 7,
           "share_pct": 22.6
         },
         {
           "rank": 2,
-          "asn": "AS29544",
-          "network": "Mauritanian Telecommunication Company",
-          "domains": 5,
-          "share_pct": 16.1
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 6,
+          "share_pct": 19.4
         },
         {
           "rank": 3,
-          "asn": "AS29222",
-          "network": "Infomaniak-AS Infomaniak Network SA",
+          "asn": "AS16276",
+          "network": "OVH OVH SAS",
+          "domains": 6,
+          "share_pct": 19.4
+        },
+        {
+          "rank": 4,
+          "asn": "AS15169",
+          "network": "Google LLC",
           "domains": 4,
           "share_pct": 12.9
         },
         {
-          "rank": 4,
-          "asn": "AS14061",
-          "network": "DigitalOcean, LLC",
-          "domains": 1,
-          "share_pct": 3.2
-        },
-        {
           "rank": 5,
-          "asn": "AS16276",
-          "network": "OVH OVH SAS",
-          "domains": 1,
-          "share_pct": 3.2
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 6.5
         },
         {
           "rank": 6,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 1,
-          "share_pct": 3.2
+          "asn": "AS50474",
+          "network": "O2SWITCH O2SWITCH SAS",
+          "domains": 2,
+          "share_pct": 6.5
         },
         {
           "rank": 7,
-          "asn": "AS204800",
-          "network": "WHG-SGP WHG Hosting Services Ltd",
+          "asn": "AS24940",
+          "network": "HETZNER-AS Hetzner Online GmbH",
           "domains": 1,
           "share_pct": 3.2
         },
         {
           "rank": 8,
-          "asn": "AS209242",
-          "network": "CLOUDFLARESPECTRUM Cloudflare London, LLC",
+          "asn": "AS50624",
+          "network": "OUTSCALE Outscale SASU",
           "domains": 1,
           "share_pct": 3.2
         },
         {
           "rank": 9,
-          "asn": "AS209341",
-          "network": "WHG-FRA WHG Hosting Services Ltd",
+          "asn": "AS53831",
+          "network": "Squarespace, Inc.",
           "domains": 1,
           "share_pct": 3.2
         },
         {
           "rank": 10,
-          "asn": "AS31898",
-          "network": "Oracle Corporation",
+          "asn": "AS54113",
+          "network": "Fastly, Inc.",
           "domains": 1,
           "share_pct": 3.2
-        }
-      ]
-    },
-    {
-      "country_code": "BS",
-      "country": "The Bahamas",
-      "status": "published",
-      "tier2_domains_found": 30,
-      "domains_measured": 30,
-      "share_measured_pct": 100.0,
-      "big3_us_networks_pct": 26.7,
-      "behind_cdn_pct": 30.0,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 4,
-          "share_pct": 13.3
-        },
-        {
-          "rank": 2,
-          "asn": "AS31898",
-          "network": "Oracle Corporation",
-          "domains": 3,
-          "share_pct": 10.0
-        },
-        {
-          "rank": 3,
-          "asn": "AS396982",
-          "network": "Google LLC",
-          "domains": 3,
-          "share_pct": 10.0
-        },
-        {
-          "rank": 4,
-          "asn": "AS58182",
-          "network": "wix_com Wix.com Ltd.",
-          "domains": 3,
-          "share_pct": 10.0
-        },
-        {
-          "rank": 5,
-          "asn": "AS209242",
-          "network": "CLOUDFLARESPECTRUM Cloudflare London, LLC",
-          "domains": 2,
-          "share_pct": 6.7
-        },
-        {
-          "rank": 6,
-          "asn": "AS14061",
-          "network": "DigitalOcean, LLC",
-          "domains": 1,
-          "share_pct": 3.3
-        },
-        {
-          "rank": 7,
-          "asn": "AS14618",
-          "network": "Amazon.com, Inc.",
-          "domains": 1,
-          "share_pct": 3.3
-        },
-        {
-          "rank": 8,
-          "asn": "AS15146",
-          "network": "Cable Bahamas",
-          "domains": 1,
-          "share_pct": 3.3
-        },
-        {
-          "rank": 9,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 1,
-          "share_pct": 3.3
-        },
-        {
-          "rank": 10,
-          "asn": "AS27647",
-          "network": "Weebly, Inc.",
-          "domains": 1,
-          "share_pct": 3.3
-        }
-      ]
-    },
-    {
-      "country_code": "CV",
-      "country": "Cabo Verde",
-      "status": "published",
-      "tier2_domains_found": 31,
-      "domains_measured": 30,
-      "share_measured_pct": 96.8,
-      "big3_us_networks_pct": 16.7,
-      "behind_cdn_pct": 6.7,
-      "top_networks": [
-        {
-          "rank": 1,
-          "asn": "AS327862",
-          "network": "NOSi EPE",
-          "domains": 15,
-          "share_pct": 50.0
-        },
-        {
-          "rank": 2,
-          "asn": "AS15169",
-          "network": "Google LLC",
-          "domains": 3,
-          "share_pct": 10.0
-        },
-        {
-          "rank": 3,
-          "asn": "AS13335",
-          "network": "Cloudflare, Inc.",
-          "domains": 2,
-          "share_pct": 6.7
-        },
-        {
-          "rank": 4,
-          "asn": "AS16509",
-          "network": "Amazon.com, Inc.",
-          "domains": 2,
-          "share_pct": 6.7
-        },
-        {
-          "rank": 5,
-          "asn": "AS31034",
-          "network": "ARUBA-ASN Aruba S.p.A.",
-          "domains": 1,
-          "share_pct": 3.3
-        },
-        {
-          "rank": 6,
-          "asn": "AS3320",
-          "network": "DTAG Deutsche Telekom AG",
-          "domains": 1,
-          "share_pct": 3.3
-        },
-        {
-          "rank": 7,
-          "asn": "AS37517",
-          "network": "CABO VERDE TELECOM, S.A",
-          "domains": 1,
-          "share_pct": 3.3
-        },
-        {
-          "rank": 8,
-          "asn": "AS46606",
-          "network": "Unified Layer",
-          "domains": 1,
-          "share_pct": 3.3
-        },
-        {
-          "rank": 9,
-          "asn": "AS48635",
-          "network": "CLDIN-NL Your Hosting B.V.",
-          "domains": 1,
-          "share_pct": 3.3
-        },
-        {
-          "rank": 10,
-          "asn": "AS54641",
-          "network": "InMotion Hosting, Inc.",
-          "domains": 1,
-          "share_pct": 3.3
         }
       ]
     },
@@ -11150,6 +10986,170 @@
           "rank": 10,
           "asn": "AS15169",
           "network": "GOOGLE - Google LLC, US",
+          "domains": 1,
+          "share_pct": 3.3
+        }
+      ]
+    },
+    {
+      "country_code": "PR",
+      "country": "Puerto Rico",
+      "status": "published",
+      "tier2_domains_found": 30,
+      "domains_measured": 30,
+      "share_measured_pct": 100.0,
+      "big3_us_networks_pct": 33.3,
+      "behind_cdn_pct": 33.3,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 5,
+          "share_pct": 16.7
+        },
+        {
+          "rank": 2,
+          "asn": "AS396982",
+          "network": "Google LLC",
+          "domains": 3,
+          "share_pct": 10.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS398101",
+          "network": "GoDaddy.com, LLC",
+          "domains": 3,
+          "share_pct": 10.0
+        },
+        {
+          "rank": 4,
+          "asn": "AS58182",
+          "network": "wix_com - Wix.com Ltd., IL",
+          "domains": 3,
+          "share_pct": 10.0
+        },
+        {
+          "rank": 5,
+          "asn": "AS8075",
+          "network": "Microsoft Corporation",
+          "domains": 3,
+          "share_pct": 10.0
+        },
+        {
+          "rank": 6,
+          "asn": "AS209242",
+          "network": "CLOUDFLARESPECTRUM Cloudflare London, LLC",
+          "domains": 2,
+          "share_pct": 6.7
+        },
+        {
+          "rank": 7,
+          "asn": "AS63410",
+          "network": "PrivateSystems Networks",
+          "domains": 2,
+          "share_pct": 6.7
+        },
+        {
+          "rank": 8,
+          "asn": "AS14061",
+          "network": "DigitalOcean, LLC",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS14670",
+          "network": "WHG-USE1 WHG Hosting Services Ltd",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS15169",
+          "network": "Google LLC",
+          "domains": 1,
+          "share_pct": 3.3
+        }
+      ]
+    },
+    {
+      "country_code": "CV",
+      "country": "Republic of Cabo Verde",
+      "status": "published",
+      "tier2_domains_found": 31,
+      "domains_measured": 30,
+      "share_measured_pct": 96.8,
+      "big3_us_networks_pct": 16.7,
+      "behind_cdn_pct": 6.7,
+      "top_networks": [
+        {
+          "rank": 1,
+          "asn": "AS327862",
+          "network": "NOSi EPE",
+          "domains": 15,
+          "share_pct": 50.0
+        },
+        {
+          "rank": 2,
+          "asn": "AS15169",
+          "network": "Google LLC",
+          "domains": 3,
+          "share_pct": 10.0
+        },
+        {
+          "rank": 3,
+          "asn": "AS13335",
+          "network": "Cloudflare, Inc.",
+          "domains": 2,
+          "share_pct": 6.7
+        },
+        {
+          "rank": 4,
+          "asn": "AS16509",
+          "network": "Amazon.com, Inc.",
+          "domains": 2,
+          "share_pct": 6.7
+        },
+        {
+          "rank": 5,
+          "asn": "AS31034",
+          "network": "ARUBA-ASN Aruba S.p.A.",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 6,
+          "asn": "AS3320",
+          "network": "DTAG Deutsche Telekom AG",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 7,
+          "asn": "AS37517",
+          "network": "CABO VERDE TELECOM, S.A",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 8,
+          "asn": "AS46606",
+          "network": "Unified Layer",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 9,
+          "asn": "AS48635",
+          "network": "CLDIN-NL Your Hosting B.V.",
+          "domains": 1,
+          "share_pct": 3.3
+        },
+        {
+          "rank": 10,
+          "asn": "AS54641",
+          "network": "InMotion Hosting, Inc.",
           "domains": 1,
           "share_pct": 3.3
         }
@@ -11323,9 +11323,25 @@
       "country_code": "",
       "country": "(other: regional or multi-country labels, unrecognised names)",
       "status": "not_a_country",
-      "tier2_domains_found": 132,
-      "domains_measured": 125,
-      "share_measured_pct": 94.7
+      "tier2_domains_found": 119,
+      "domains_measured": 112,
+      "share_measured_pct": 94.1
+    },
+    {
+      "country_code": "CW",
+      "country": "Curaçao",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 29,
+      "domains_measured": 25,
+      "share_measured_pct": 86.2
+    },
+    {
+      "country_code": "BS",
+      "country": "Bahamas",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 29,
+      "domains_measured": 29,
+      "share_measured_pct": 100.0
     },
     {
       "country_code": "LY",
@@ -11352,16 +11368,16 @@
       "share_measured_pct": 96.4
     },
     {
-      "country_code": "CW",
-      "country": "Curaçao",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 28,
-      "domains_measured": 24,
-      "share_measured_pct": 85.7
-    },
-    {
       "country_code": "BH",
       "country": "Bahrain",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 26,
+      "domains_measured": 25,
+      "share_measured_pct": 96.2
+    },
+    {
+      "country_code": "FJ",
+      "country": "Fiji",
       "status": "too_few_to_say",
       "tier2_domains_found": 26,
       "domains_measured": 25,
@@ -11374,14 +11390,6 @@
       "tier2_domains_found": 26,
       "domains_measured": 23,
       "share_measured_pct": 88.5
-    },
-    {
-      "country_code": "FJ",
-      "country": "Fiji",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 26,
-      "domains_measured": 25,
-      "share_measured_pct": 96.2
     },
     {
       "country_code": "TT",
@@ -11400,22 +11408,6 @@
       "share_measured_pct": 96.0
     },
     {
-      "country_code": "PR",
-      "country": "Puerto Rico",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 25,
-      "domains_measured": 25,
-      "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "GA",
-      "country": "Gabon",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 24,
-      "domains_measured": 24,
-      "share_measured_pct": 100.0
-    },
-    {
       "country_code": "JE",
       "country": "Jersey",
       "status": "too_few_to_say",
@@ -11432,28 +11424,36 @@
       "share_measured_pct": 100.0
     },
     {
+      "country_code": "GA",
+      "country": "Gabon",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 24,
+      "domains_measured": 24,
+      "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "BB",
+      "country": "Barbados",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 23,
+      "domains_measured": 20,
+      "share_measured_pct": 87.0
+    },
+    {
+      "country_code": "GN",
+      "country": "Guinea",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 23,
+      "domains_measured": 22,
+      "share_measured_pct": 95.7
+    },
+    {
       "country_code": "UG",
       "country": "Uganda",
       "status": "too_few_to_say",
       "tier2_domains_found": 23,
       "domains_measured": 23,
       "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "AG",
-      "country": "Antigua and Barbuda",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 22,
-      "domains_measured": 21,
-      "share_measured_pct": 95.5
-    },
-    {
-      "country_code": "BB",
-      "country": "Barbados",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 22,
-      "domains_measured": 19,
-      "share_measured_pct": 86.4
     },
     {
       "country_code": "IM",
@@ -11472,20 +11472,28 @@
       "share_measured_pct": 90.9
     },
     {
-      "country_code": "NE",
-      "country": "Niger",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 22,
-      "domains_measured": 22,
-      "share_measured_pct": 100.0
-    },
-    {
       "country_code": "SR",
       "country": "Suriname",
       "status": "too_few_to_say",
       "tier2_domains_found": 22,
       "domains_measured": 21,
       "share_measured_pct": 95.5
+    },
+    {
+      "country_code": "AG",
+      "country": "Antigua and Barbuda",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 22,
+      "domains_measured": 21,
+      "share_measured_pct": 95.5
+    },
+    {
+      "country_code": "NE",
+      "country": "Niger",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 22,
+      "domains_measured": 22,
+      "share_measured_pct": 100.0
     },
     {
       "country_code": "TZ",
@@ -11501,6 +11509,22 @@
       "status": "too_few_to_say",
       "tier2_domains_found": 21,
       "domains_measured": 21,
+      "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "GG",
+      "country": "Guernsey",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 20,
+      "domains_measured": 19,
+      "share_measured_pct": 95.0
+    },
+    {
+      "country_code": "PY",
+      "country": "Paraguay",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 20,
+      "domains_measured": 20,
       "share_measured_pct": 100.0
     },
     {
@@ -11520,28 +11544,12 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "GN",
-      "country": "Guinea",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 20,
-      "domains_measured": 19,
-      "share_measured_pct": 95.0
-    },
-    {
-      "country_code": "PY",
-      "country": "Paraguay",
+      "country_code": "SO",
+      "country": "Somalia",
       "status": "too_few_to_say",
       "tier2_domains_found": 20,
       "domains_measured": 20,
       "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "GG",
-      "country": "Guernsey",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 19,
-      "domains_measured": 18,
-      "share_measured_pct": 94.7
     },
     {
       "country_code": "KN",
@@ -11560,36 +11568,12 @@
       "share_measured_pct": 94.1
     },
     {
-      "country_code": "GW",
-      "country": "Guinea-Bissau",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 17,
-      "domains_measured": 16,
-      "share_measured_pct": 94.1
-    },
-    {
       "country_code": "MV",
       "country": "Maldives",
       "status": "too_few_to_say",
       "tier2_domains_found": 17,
       "domains_measured": 16,
       "share_measured_pct": 94.1
-    },
-    {
-      "country_code": "SO",
-      "country": "Somalia",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 17,
-      "domains_measured": 17,
-      "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "SV",
-      "country": "El Salvador",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 16,
-      "domains_measured": 16,
-      "share_measured_pct": 100.0
     },
     {
       "country_code": "HT",
@@ -11606,6 +11590,14 @@
       "tier2_domains_found": 16,
       "domains_measured": 13,
       "share_measured_pct": 81.2
+    },
+    {
+      "country_code": "SV",
+      "country": "El Salvador",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 16,
+      "domains_measured": 16,
+      "share_measured_pct": 100.0
     },
     {
       "country_code": "BT",
@@ -11640,12 +11632,36 @@
       "share_measured_pct": 85.7
     },
     {
+      "country_code": "GW",
+      "country": "Guinea-Bissau",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 14,
+      "domains_measured": 13,
+      "share_measured_pct": 92.9
+    },
+    {
+      "country_code": "PG",
+      "country": "Papua New Guinea",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 13,
+      "domains_measured": 12,
+      "share_measured_pct": 92.3
+    },
+    {
       "country_code": "GY",
       "country": "Guyana",
       "status": "too_few_to_say",
       "tier2_domains_found": 13,
       "domains_measured": 13,
       "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "LC",
+      "country": "Saint Lucia",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 13,
+      "domains_measured": 12,
+      "share_measured_pct": 92.3
     },
     {
       "country_code": "NI",
@@ -11664,22 +11680,6 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "PG",
-      "country": "Papua New Guinea",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 13,
-      "domains_measured": 12,
-      "share_measured_pct": 92.3
-    },
-    {
-      "country_code": "LC",
-      "country": "Saint Lucia",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 13,
-      "domains_measured": 12,
-      "share_measured_pct": 92.3
-    },
-    {
       "country_code": "SL",
       "country": "Sierra Leone",
       "status": "too_few_to_say",
@@ -11688,24 +11688,8 @@
       "share_measured_pct": 84.6
     },
     {
-      "country_code": "AF",
-      "country": "Afghanistan",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 12,
-      "domains_measured": 11,
-      "share_measured_pct": 91.7
-    },
-    {
       "country_code": "DM",
       "country": "Dominica",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 12,
-      "domains_measured": 12,
-      "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "TL",
-      "country": "Timor-Leste",
       "status": "too_few_to_say",
       "tier2_domains_found": 12,
       "domains_measured": 12,
@@ -11720,8 +11704,24 @@
       "share_measured_pct": 100.0
     },
     {
+      "country_code": "AF",
+      "country": "Afghanistan",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 12,
+      "domains_measured": 11,
+      "share_measured_pct": 91.7
+    },
+    {
       "country_code": "LA",
       "country": "Laos",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 12,
+      "domains_measured": 12,
+      "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "TL",
+      "country": "Timor-Leste",
       "status": "too_few_to_say",
       "tier2_domains_found": 12,
       "domains_measured": 12,
@@ -11734,6 +11734,30 @@
       "tier2_domains_found": 12,
       "domains_measured": 11,
       "share_measured_pct": 91.7
+    },
+    {
+      "country_code": "GQ",
+      "country": "Equatorial Guinea",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 11,
+      "domains_measured": 11,
+      "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "VA",
+      "country": "Vatican",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 11,
+      "domains_measured": 11,
+      "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "TC",
+      "country": "Turks and Caicos Islands",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 11,
+      "domains_measured": 10,
+      "share_measured_pct": 90.9
     },
     {
       "country_code": "AX",
@@ -11752,20 +11776,12 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "GQ",
-      "country": "Equatorial Guinea",
+      "country_code": "SS",
+      "country": "South Sudan",
       "status": "too_few_to_say",
-      "tier2_domains_found": 11,
-      "domains_measured": 11,
-      "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "VA",
-      "country": "Vatican City",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 11,
-      "domains_measured": 11,
-      "share_measured_pct": 100.0
+      "tier2_domains_found": 10,
+      "domains_measured": 9,
+      "share_measured_pct": 90.0
     },
     {
       "country_code": "VG",
@@ -11776,14 +11792,6 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "TC",
-      "country": "Turks and Caicos Islands",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 10,
-      "domains_measured": 9,
-      "share_measured_pct": 90.0
-    },
-    {
       "country_code": "CF",
       "country": "Central African Republic",
       "status": "too_few_to_say",
@@ -11792,19 +11800,19 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "ST",
-      "country": "São Tomé and Príncipe",
+      "country_code": "SX",
+      "country": "Sint Maarten",
       "status": "too_few_to_say",
       "tier2_domains_found": 9,
       "domains_measured": 9,
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "AI",
-      "country": "Anguilla",
+      "country_code": "ST",
+      "country": "São Tomé and Principe",
       "status": "too_few_to_say",
-      "tier2_domains_found": 8,
-      "domains_measured": 8,
+      "tier2_domains_found": 9,
+      "domains_measured": 9,
       "share_measured_pct": 100.0
     },
     {
@@ -11824,6 +11832,14 @@
       "share_measured_pct": 100.0
     },
     {
+      "country_code": "AI",
+      "country": "Anguilla",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 8,
+      "domains_measured": 8,
+      "share_measured_pct": 100.0
+    },
+    {
       "country_code": "WS",
       "country": "Samoa",
       "status": "too_few_to_say",
@@ -11832,40 +11848,24 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "SX",
-      "country": "Sint Maarten",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 8,
-      "domains_measured": 8,
-      "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "SS",
-      "country": "South Sudan",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 8,
-      "domains_measured": 7,
-      "share_measured_pct": 87.5
-    },
-    {
       "country_code": "BN",
-      "country": "Brunei",
+      "country": "Brunei Darussalam",
       "status": "too_few_to_say",
       "tier2_domains_found": 7,
       "domains_measured": 7,
       "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "",
-      "country": "Somaliland",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 7,
-      "domains_measured": 6,
-      "share_measured_pct": 85.7
     },
     {
       "country_code": "MO",
       "country": "Macao",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 6,
+      "domains_measured": 6,
+      "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "MZ",
+      "country": "Mozambique",
       "status": "too_few_to_say",
       "tier2_domains_found": 6,
       "domains_measured": 6,
@@ -11880,22 +11880,6 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "AS",
-      "country": "American Samoa",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 5,
-      "domains_measured": 4,
-      "share_measured_pct": 80.0
-    },
-    {
-      "country_code": "MZ",
-      "country": "Mozambique",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 5,
-      "domains_measured": 5,
-      "share_measured_pct": 100.0
-    },
-    {
       "country_code": "NU",
       "country": "Niue",
       "status": "too_few_to_say",
@@ -11904,8 +11888,8 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "",
-      "country": "Turkish Republic of Northern Cyprus",
+      "country_code": "AS",
+      "country": "American Samoa",
       "status": "too_few_to_say",
       "tier2_domains_found": 5,
       "domains_measured": 4,
@@ -11918,6 +11902,14 @@
       "tier2_domains_found": 4,
       "domains_measured": 4,
       "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "SB",
+      "country": "Solomon Islands",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 4,
+      "domains_measured": 3,
+      "share_measured_pct": 75.0
     },
     {
       "country_code": "TV",
@@ -11936,19 +11928,35 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "SZ",
-      "country": "Eswatini",
+      "country_code": "",
+      "country": "Somaliland",
       "status": "too_few_to_say",
       "tier2_domains_found": 3,
       "domains_measured": 3,
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "SB",
-      "country": "Solomon Islands",
+      "country_code": "SZ",
+      "country": "Kingdom of eSwatini",
       "status": "too_few_to_say",
       "tier2_domains_found": 3,
       "domains_measured": 3,
+      "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "",
+      "country": "Turkish Republic of Northern Cyprus",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 2,
+      "domains_measured": 2,
+      "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "WF",
+      "country": "Wallis and Futuna Islands",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 2,
+      "domains_measured": 2,
       "share_measured_pct": 100.0
     },
     {
@@ -11968,14 +11976,6 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "TO",
-      "country": "Tonga",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 2,
-      "domains_measured": 2,
-      "share_measured_pct": 100.0
-    },
-    {
       "country_code": "TM",
       "country": "Turkmenistan",
       "status": "too_few_to_say",
@@ -11984,8 +11984,8 @@
       "share_measured_pct": 100.0
     },
     {
-      "country_code": "WF",
-      "country": "Wallis and Futuna",
+      "country_code": "TO",
+      "country": "Tonga",
       "status": "too_few_to_say",
       "tier2_domains_found": 2,
       "domains_measured": 2,
@@ -12001,7 +12001,15 @@
     },
     {
       "country_code": "FK",
-      "country": "Falkland Islands",
+      "country": "Falkland Islands / Malvinas",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 1,
+      "domains_measured": 1,
+      "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "EH",
+      "country": "Western Sahara",
       "status": "too_few_to_say",
       "tier2_domains_found": 1,
       "domains_measured": 1,
@@ -12010,6 +12018,14 @@
     {
       "country_code": "KI",
       "country": "Kiribati",
+      "status": "too_few_to_say",
+      "tier2_domains_found": 1,
+      "domains_measured": 1,
+      "share_measured_pct": 100.0
+    },
+    {
+      "country_code": "MP",
+      "country": "Northern Mariana Islands",
       "status": "too_few_to_say",
       "tier2_domains_found": 1,
       "domains_measured": 1,
@@ -12025,31 +12041,7 @@
     },
     {
       "country_code": "KP",
-      "country": "North Korea",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 1,
-      "domains_measured": 1,
-      "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "MP",
-      "country": "Northern Mariana Islands",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 1,
-      "domains_measured": 1,
-      "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "MF",
-      "country": "Saint Martin",
-      "status": "too_few_to_say",
-      "tier2_domains_found": 1,
-      "domains_measured": 1,
-      "share_measured_pct": 100.0
-    },
-    {
-      "country_code": "EH",
-      "country": "Western Sahara",
+      "country": "Dem. Rep. Korea",
       "status": "too_few_to_say",
       "tier2_domains_found": 1,
       "domains_measured": 1,
